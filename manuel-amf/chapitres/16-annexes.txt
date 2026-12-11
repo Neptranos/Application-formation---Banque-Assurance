@@ -8,6 +8,8 @@
 |---|---|
 | 120 questions, 3 propositions, 2 heures | Format de l'examen certifié |
 | 56 / 64 | Questions sur les thèmes 1 à 6 / 7 à 12 |
+| 14 / 6 / 3 / 2 / 6 / 25 / 21 / 25 / 7 / 3 / 2 / 6 | Questions par thème, de 1 à 12 |
+| 15 | Questions sur la finance durable (§ 8.7) |
 | 33 A (≥ 27 justes) / 87 C (≥ 70 justes) | Catégories et seuils (80 % dans chaque catégorie, sans compensation) |
 | 6 mois | Délai pour faire vérifier ses connaissances après la prise de fonction |
 | 1er juillet 2010 | Entrée en vigueur du dispositif ; clause du grand-père |
@@ -119,9 +121,18 @@
 | 5 / 10 / 40 % ; 35 % ; 100 % (6 émissions, 30 % max) ; 20 % | Diversification des OPCVM |
 | 5 % / 10 % | Risque de contrepartie OTC d'un OPCVM / avec un établissement de crédit |
 | 2 outils au moins (16 avril 2026) | Outils de gestion de la liquidité des fonds ouverts |
-| 5 ans ; 5 à 10 % | Blocage du PEE ; part solidaire du fonds solidaire |
+| 5 ans ; 5 à 10 % (jusqu'à 15 %) | Blocage du PEE ; part solidaire du fonds solidaire |
 | 10 mars 2021 ; 80 % | Application de SFDR ; noms de fonds ESG |
 | 30 % (1er mars 2024) | Sélectivité du label ISR |
+| 6 objectifs ; CA, CapEx, OpEx | Taxonomie : objectifs environnementaux ; indicateurs d'alignement |
+| − 30 % / − 50 % ; − 7 % par an | Indices CTB / PAB : intensité carbone ; trajectoire de décarbonation |
+| 85 % ; 21 décembre 2024 | Obligations vertes européennes (EuGB) : part alignée ; application |
+| 2 juillet 2026 | Règlement sur les notations ESG (agrément ESMA) |
+| > 1 000 salariés et > 450 M€ | Champ de la CSRD après Omnibus I (2026) |
+| 5 000 en France / 10 000 dans le monde | Devoir de vigilance (loi de 2017) |
+| 20 caractères | Identifiant LEI (« pas de LEI, pas de transaction ») |
+| 20 000 € | Indemnisation minimale des investisseurs (directive 97/9) |
+| 45 jours | Déclaration de la cessation des paiements |
 | 1 000 au 31/12/1987 ; 15 % | Base et plafond de pondération du CAC 40 |
 | 7 h 15 – 9 h – 17 h 30 – 17 h 35 – 17 h 40 | Séance d'Euronext Paris |
 | A > 1 Md€ ; B 150 M€ – 1 Md€ ; C < 150 M€ | Compartiments d'Euronext Paris |
@@ -315,7 +326,7 @@
 
 Ce manuel a été rédigé à partir des sources suivantes, recoupées entre elles :
 
-- le **programme officiel** : instruction AMF **DOC-2010-09** (conditions de certification et programme en 12 thèmes), articles **313-7-1 à 313-7-3** du règlement général de l'AMF, doctrine AMF relative à la vérification des connaissances ; programmes publiés par des organismes certifiés et des écoles (ESBanque, Cnam, Lefebvre Dalloz, AFG Formation) ;
+- le **programme officiel** : instruction AMF **DOC-2010-09** (conditions de certification et programme en 12 thèmes, annexe 1 dans sa version du 14 septembre 2026), articles **313-7-1 à 313-7-3** du règlement général de l'AMF, doctrine AMF relative à la vérification des connaissances ; programmes publiés par des organismes certifiés et des écoles (ESBanque, Cnam, Lefebvre Dalloz, AFG Formation) ;
 - les **textes** : code monétaire et financier, code civil (capacité, régimes de protection), code pénal (blanchiment, corruption, secret professionnel), code général des impôts, règlement général de l'AMF ; règlements et directives européens (MIF 2 / MiFIR, MAR, PRIIPs, Prospectus et Listing Act, UCITS et AIFM, directive 2024/927, MMF, EMIR, CSDR, SFTR, MiCA, TFR, SFDR, Taxonomie, vente à découvert, CRR / CRD, BRRD, DORA, paquet anti-blanchiment de 2024, financement participatif 2020/1503) ; lois Sapin 2, Waserman, Eckert, PACTE, Attractivité, loi de finances et loi de financement de la sécurité sociale pour 2026 ;
 - les **publications des autorités** : AMF, ACPR, Banque de France, ESMA, Commission européenne, Tracfin, FGDR, Agence française anticorruption, CNIL, administration fiscale ;
 - les **ouvrages de préparation** reconnus (notamment *Réussir l'examen AMF*, Pearson, et *Préparation à l'examen certifié par l'AMF*, Dunod) et les manuels de référence en finance de marché, droit financier et analyse financière ;
@@ -324,8 +335,14 @@ Ce manuel a été rédigé à partir des sources suivantes, recoupées entre ell
 ### Limites à connaître
 
 - Les **questions réelles** de l'examen sont **confidentielles** : tous les QCM et examens blancs de ce manuel sont **originaux**, construits pour couvrir le programme dans l'esprit des épreuves.
-- La **grille officielle détaillée** (sujets de chaque thème et leur classement A ou C) n'a pas pu être consultée directement lors de la rédaction ; les étiquettes A et C des QCM sont une **estimation**. Les poids par thème (14, 6, 3, 2, 6, 25 et 6 questions pour les thèmes 1 à 6 et 12) proviennent des programmes publiés par un organisme certifié ; la répartition entre les thèmes 7 à 11 retenue dans les examens blancs (18, 12, 11, 7, 10) est une hypothèse.
-- La réglementation **évolue en permanence**. Le manuel est à jour des textes connus en **octobre 2026**. Les évolutions annoncées mais pas encore applicables sont signalées (J+1 en 2027, règles européennes anti-blanchiment en 2027, révision de SFDR, stratégie européenne pour l'investissement de détail). Avant l'examen, vérifiez les règles en vigueur sur le site de l'AMF et auprès de votre organisme certificateur.
+- La **grille officielle** (annexe 1 de l'instruction DOC-2010-09, version du 14 septembre 2026) a été suivie paragraphe par paragraphe : catégories A et C, nombre de questions par paragraphe, couverture du programme (voir l'annexe 6). Elle fixe le poids des sujets, pas le libellé des questions, qui reste confidentiel.
+- La réglementation **évolue en permanence**. Le manuel est à jour des textes connus en **décembre 2026**. Les évolutions annoncées mais pas encore applicables sont signalées (J+1 en 2027, règles européennes anti-blanchiment en 2027, révision de SFDR, stratégie européenne pour l'investissement de détail). Avant l'examen, vérifiez les règles en vigueur sur le site de l'AMF et auprès de votre organisme certificateur.
 - Certains chiffres de marché (horaires, seuils de réservation, critères d'éligibilité au SRD, taux de la taxe sur les transactions financières) relèvent des règles des entreprises de marché ou des lois de finances annuelles et peuvent être modifiés.
 
 > Méthode de révision conseillée : un thème par jour ; relecture des encadrés « À retenir », « Piège d'examen » et des fiches « L'essentiel » ; QCM sans regarder la correction ; carnet d'erreurs ; puis les trois examens blancs en conditions réelles. Visez au moins **90 %** de réussite à l'entraînement avant de vous présenter.
+
+## Annexe 6 — Correspondance avec le programme officiel
+
+Ce tableau reprend chaque paragraphe de l'annexe 1 de l'instruction DOC-2010-09 (version du 14 septembre 2026), avec sa catégorie, le nombre de questions qui lui est consacré à l'examen, un résumé de son contenu et le nombre de QCM d'entraînement de ce manuel qui s'y rattachent (hors examens blancs). Les numéros de paragraphe sont ceux de la grille officielle ; certains numéros (1.4, 1.6, 1.7, 8.3) n'y figurent pas.
+
+[[CORRESPONDANCE]]

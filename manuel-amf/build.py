@@ -13,9 +13,10 @@ Syntaxe des sources (blocs séparés par une ligne vide) :
   [[CORRIGE]]  grille et explications des questions ?! qui précèdent
   **gras**, *italique* en ligne.
 
-Les propositions des QCM sont mélangées de façon déterministe (graine = texte de
-la question) pour répartir les bonnes réponses. Le script vérifie la cohérence
-des QCM et affiche des statistiques par chapitre.
+L'ordre des propositions est celui des sources : les bonnes réponses y sont
+réparties équitablement entre a, b et c, et les propositions chiffrées sont
+classées par ordre croissant. Le script vérifie la cohérence des QCM (paragraphe
+officiel, quotas des examens blancs) et affiche des statistiques par chapitre.
 
 Usage : python3 build.py  →  Manuel-Certification-AMF.pdf
 """
@@ -456,7 +457,7 @@ def qcm(lignes, contexte, examen=False):
         Compteur.erreurs.append(f"{contexte} — question en double : {question[:70]}")
     Compteur.vus.add(cle)
     lettre, _, expl = corr[1:].partition(" ")
-    reps, lettre = melanger(question, reps, lettre.strip())
+    lettre = lettre.strip()
     Compteur.stats[(contexte, "examen" if examen else "qcm", categorie)] += 1
     if not examen:
         Compteur.entrainement[paragraphe] += 1

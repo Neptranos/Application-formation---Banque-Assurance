@@ -6,7 +6,7 @@ Un client qui confie son épargne à un établissement financier ne peut pas vé
 
 Le fondement est le **règlement général de l'AMF** (RGAMF), aux articles **313-7-1 à 313-7-3** pour les prestataires de services d'investissement (banques, entreprises d'investissement), avec des dispositions équivalentes pour les sociétés de gestion de portefeuille et, depuis 2017, pour les conseillers en investissements financiers (CIF). Ces articles appliquent eux-mêmes une exigence européenne : la directive MIF 2 impose aux établissements de s'assurer que leurs collaborateurs disposent des connaissances et compétences nécessaires.
 
-c> L'AMF ne fait pas passer l'examen elle-même. Elle **certifie** des examens organisés par des organismes extérieurs (écoles, organismes de formation, associations professionnelles) selon un cahier des charges : son **instruction DOC-2010-09**. L'annexe de cette instruction fixe le **programme officiel**, en **12 thèmes**. Tous les organismes certifiés puisent dans une **base de questions commune**, validée par l'AMF : quel que soit l'organisme choisi, le niveau exigé est le même.
+c> L'AMF ne fait pas passer l'examen elle-même. Elle **certifie** des examens organisés par des organismes extérieurs (écoles, organismes de formation, associations professionnelles) selon un cahier des charges : son **instruction DOC-2010-09**. Son annexe 1 (version modifiée le **14 septembre 2026**) fixe le **programme officiel** : **12 thèmes**, découpés en **51 paragraphes**, avec pour chacun le **nombre de questions** posées à l'examen et sa **catégorie** (A ou C). Tous les organismes certifiés puisent dans une **base de questions commune**, validée par l'AMF : quel que soit l'organisme choisi, le niveau exigé est le même.
 
 ## Qui doit être certifié
 
@@ -46,37 +46,38 @@ Le collaborateur qui prend l'une de ces fonctions dispose d'un **délai de six m
 i> Concrètement, il faut au moins **27 bonnes réponses sur 33** en catégorie A (26/33 = 78,8 % : échec) et au moins **70 bonnes réponses sur 87** en catégorie C (69/87 = 79,3 % : échec).
 Vous pouvez donc vous tromper au maximum **6 fois** sur les questions A et **17 fois** sur les questions C.
 
-c> Les catégories A et C ne correspondent pas aux deux parties de l'examen. Chaque **sujet** du programme officiel est classé A ou C par l'AMF. Les sujets A, « indispensables », portent surtout sur la réglementation et la relation avec le client : règles de bonne conduite, connaissance du client, déontologie, lutte contre le blanchiment, abus de marché. La contrainte la plus forte est donc la catégorie A : avec seulement 33 questions, chaque erreur coûte 3 points de pourcentage.
+c> Les catégories A et C ne correspondent pas aux deux parties de l'examen. Chaque **paragraphe** du programme officiel est classé A ou C par l'AMF. Les 33 questions A portent exclusivement sur : la **déontologie et la conformité** (thème 2, 6 questions), la **sécurité financière** (thème 3, 3 questions), les **abus de marché** (thème 4, 2 questions), la **commercialisation** (§ 5.1, 4 questions), la **connaissance et la catégorisation du client** (§ 6.1.1, 5 questions), l'**information des clients** (§ 6.2, 5 questions), l'**adéquation et le caractère approprié** (§ 6.3, 3 questions), la **meilleure exécution** (§ 6.4, 3 questions) et les **ordres et la séance de bourse** (§ 9.2, 2 questions). Tout le reste est de catégorie C. La contrainte la plus forte est donc la catégorie A : avec seulement 33 questions, chaque erreur coûte 3 points de pourcentage.
 
 !> Méfiez-vous des supports anciens. Avant la réforme, l'examen comptait 100 questions, avec des seuils de 85 % en A et 75 % en C. Certains sites présentent aussi d'autres répartitions (par exemple 56 A / 64 C, en confondant les deux parties et les deux catégories). La règle à retenir : 120 questions, 33 A et 87 C, 80 % dans chaque catégorie, sans compensation.
 
 ## Les 12 thèmes et leur poids
 
-| N° | Thème | Partie | Poids indicatif |
-|---|---|---|---|
-| 1 | Cadre institutionnel et réglementaire français, européen et international | Réglementaire | environ 14 questions |
-| 2 | Déontologie, conformité et organisation déontologique des établissements | Réglementaire | environ 6 questions |
-| 3 | Sécurité financière (blanchiment, financement du terrorisme, corruption, sanctions financières) | Réglementaire | environ 3 questions |
-| 4 | Réglementation « abus de marché » | Réglementaire | environ 2 questions |
-| 5 | Commercialisation d'instruments financiers, démarchage, vente à distance et conseil | Réglementaire | environ 6 questions |
-| 6 | Relations avec les clients | Réglementaire | environ **25 questions** |
-| 7 | Instruments financiers, crypto-actifs et leurs risques | Technique | part des 58 questions des thèmes 7 à 11 (probablement le plus lourd) |
-| 8 | Gestion collective / gestion pour compte de tiers | Technique | part des 58 questions des thèmes 7 à 11 |
-| 9 | Fonctionnement et organisation des marchés | Technique | part des 58 questions des thèmes 7 à 11 |
-| 10 | Post-marché et infrastructures de marché | Technique | part des 58 questions des thèmes 7 à 11 |
-| 11 | Émissions et opérations sur titres | Technique | part des 58 questions des thèmes 7 à 11 |
-| 12 | Bases comptables et financières (y compris fiscalité) | Technique | environ 6 questions |
+| N° | Thème | Partie | Questions | dont A |
+|---|---|---|---|---|
+| 1 | Cadre institutionnel et réglementaire français, européen et international | 1re | **14** | 0 |
+| 2 | Déontologie, conformité et organisation déontologique des établissements | 1re | **6** | 6 |
+| 3 | Sécurité financière (blanchiment, financement du terrorisme, corruption, sanctions financières) | 1re | **3** | 3 |
+| 4 | Réglementation « abus de marché » | 1re | **2** | 2 |
+| 5 | Commercialisation d'instruments financiers, démarchage, vente à distance et conseil | 1re | **6** | 4 |
+| 6 | Relations avec les clients | 1re | **25** | 16 |
+| 7 | Instruments financiers, crypto-actifs et leurs risques | 2e | **21** | 0 |
+| 8 | Gestion collective et gestion pour compte de tiers, dont **finance durable** (15 questions) | 2e | **25** | 0 |
+| 9 | Fonctionnement et organisation des marchés | 2e | **7** | 2 |
+| 10 | Post-marché et infrastructures de marché | 2e | **3** | 0 |
+| 11 | Émissions et opérations sur titres | 2e | **2** | 0 |
+| 12 | Bases comptables, financières et fiscales | 2e | **6** | 0 |
+| | **Total** | | **120** | **33** |
 
-Les poids des thèmes 1 à 6 et 12 sont ceux qu'annonce un organisme certifié (Lefebvre Dalloz) ; leur total, 56, correspond bien à la première partie de l'examen. La répartition fine entre les thèmes 7 à 11 n'est pas publiée.
+Source : annexe 1 de l'instruction AMF DOC-2010-09, version du 14 septembre 2026. Le détail paragraphe par paragraphe figure dans l'annexe « Correspondance avec le programme officiel », à la fin du manuel.
 
 > Trois enseignements pour vos révisions :
-> - le **thème 6** (relations avec les clients) pèse à lui seul plus d'un cinquième de l'examen et concentre une grande partie des questions A : c'est le chapitre à connaître par cœur ;
-> - le **thème 1** (cadre institutionnel) est le deuxième thème réglementaire : des questions faciles à gagner si l'on connaît bien « qui fait quoi » ;
-> - les thèmes 3 et 4 pèsent peu en nombre, mais leurs questions sont souvent de catégorie A : une erreur y coûte cher.
+> - le **thème 6** (relations avec les clients) pèse à lui seul plus d'un cinquième de l'examen et concentre **16 des 33 questions A** : c'est le chapitre à connaître par cœur ;
+> - la **finance durable** (§ 8.7) représente à elle seule **15 questions**, plus que tout le thème 1 : son chapitre dédié mérite autant de soin que les chapitres réglementaires ;
+> - les thèmes 2, 3 et 4 pèsent peu en nombre, mais **toutes** leurs questions sont de catégorie A : une erreur y coûte cher.
 
 ## Ne pas confondre avec l'examen « finance durable »
 
-Depuis 2022, l'AMF certifie aussi un **examen distinct consacré à la finance durable** (60 questions, seuil de 80 %), destiné notamment aux conseillers qui présentent des produits durables. Il ne remplace pas l'examen général et n'en dispense pas. Les notions de finance durable du programme général sont traitées dans ce manuel (thèmes 5, 6 et 8).
+Depuis 2022, l'AMF certifie aussi un **examen distinct consacré à la finance durable** (60 questions, seuil de 80 %), destiné notamment aux conseillers qui présentent des produits durables. Il ne remplace pas l'examen général et n'en dispense pas. La finance durable fait toutefois partie du programme général (§ 8.7, 15 questions) : elle est traitée dans le chapitre « Thème 8 (suite) — Finance durable », ainsi que dans les thèmes 5 et 6 (préférences de durabilité du client).
 
 ## Comment utiliser ce manuel
 
@@ -98,7 +99,7 @@ Chaque chapitre correspond à un thème officiel et suit la même structure :
 | **Piège d'examen** | Les confusions et formulations qui font perdre des points |
 | **Mémo** | Un moyen mnémotechnique |
 
-Dans les QCM, l'étiquette **A** ou **C** indique la catégorie probable de la question. L'AMF ne publie pas la catégorie de chaque question : ce classement est une estimation fondée sur la nature du sujet. Il permet de repérer les connaissances « indispensables ».
+Chaque QCM porte une étiquette **A** ou **C** suivie du **paragraphe du programme officiel** auquel il se rattache (par exemple « A § 6.3 »). La catégorie découle directement de ce paragraphe, tel que l'AMF le classe dans sa grille : vous savez ainsi, pour chaque question, si elle relève des connaissances « indispensables ».
 
 ## Méthode de travail recommandée
 
@@ -109,7 +110,7 @@ Dans les QCM, l'étiquette **A** ou **C** indique la catégorie probable de la q
 | 1 | Introduction, thème 1 (cadre institutionnel), thème 2 (déontologie) |
 | 2 | Thèmes 3 (sécurité financière), 4 (abus de marché), 5 (commercialisation) |
 | 3 | Thème 6 (relations avec les clients), en deux passages |
-| 4 | Thèmes 7 (instruments financiers) et 8 (gestion collective) |
+| 4 | Thèmes 7 (instruments financiers) et 8 (gestion collective, finance durable) |
 | 5 | Thèmes 9 (marchés), 10 (post-marché), 11 (émissions), 12 (comptabilité, fiscalité) |
 | 6 | Examen blanc n° 1, révision ciblée des erreurs, examen blanc n° 2, révision, examen blanc n° 3 |
 
@@ -142,5 +143,5 @@ Ce manuel s'appuie sur les textes officiels (Code monétaire et financier, règl
 Trois limites sont assumées et signalées honnêtement :
 
 - les **questions réelles de l'examen sont confidentielles** : la base commune n'est accessible qu'aux organismes certifiés. Les QCM de ce manuel sont **originaux**, construits sur le programme officiel et le style des épreuves ; aucun « sujet tombé » n'est reproduit ;
-- la **grille officielle détaillée** (les sujets de chaque thème et leur catégorie A ou C) n'a pas pu être consultée directement lors de la rédaction : le découpage des chapitres suit les intitulés officiels des 12 thèmes et les programmes publiés par les organismes certifiés ;
-- la réglementation **évolue en permanence**. Les montants, seuils et taux sont à jour des textes connus en **octobre 2026** ; les évolutions annoncées mais pas encore applicables (passage au règlement-livraison à J+1 le 11 octobre 2027, nouvelles règles européennes de lutte contre le blanchiment en juillet 2027…) sont signalées comme telles. Avant l'examen, vérifiez auprès de votre organisme certificateur la version du référentiel en vigueur.
+- le manuel suit la **grille officielle** (annexe 1 de l'instruction DOC-2010-09, version du 14 septembre 2026) : chaque paragraphe du programme est couvert, chaque QCM est rattaché à son paragraphe, et les trois examens blancs respectent exactement le nombre de questions par paragraphe. La grille fixe le **poids** des sujets ; le **contenu précis** des questions de la base commune reste, lui, inconnu ;
+- la réglementation **évolue en permanence**. Les montants, seuils et taux sont à jour des textes connus en **décembre 2026** ; les évolutions annoncées mais pas encore applicables (passage au règlement-livraison à J+1 le 11 octobre 2027, nouvelles règles européennes de lutte contre le blanchiment en juillet 2027…) sont signalées comme telles. Avant l'examen, vérifiez auprès de votre organisme certificateur la version du référentiel en vigueur.
