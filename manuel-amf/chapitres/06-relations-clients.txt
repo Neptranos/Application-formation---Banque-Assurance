@@ -783,3 +783,135 @@ a) du droit de la concurrence et de l'Autorité de la concurrence
 b) du médiateur de l'AMF
 c) de Tracfin
 =a C'est l'un des volets de l'environnement général de protection des clients.
+
+?? [6.6] Un mineur de 14 ans souhaite vendre les actions qu'il a reçues en donation. L'ordre est donné :
+a) par le mineur seul
+b) par ses administrateurs légaux, dans les conditions prévues pour les actes de disposition
+c) par la banque d'office
+=b Le mineur non émancipé est représenté.
+
+?? [6.6] Un mineur émancipé :
+a) a la pleine capacité pour les actes de la vie civile
+b) reste sous administration légale
+c) ne peut pas ouvrir de compte-titres
+=a L'émancipation lui confère la capacité.
+
+?? [6.6] En curatelle renforcée :
+a) le curateur perçoit les revenus de la personne et règle ses dépenses
+b) la personne agit seule pour tous ses placements
+c) la personne est représentée par un tuteur
+=a L'excédent est déposé sur un compte ouvert au nom de la personne.
+
+?? [6.6] Un mandat de protection future prend effet :
+a) dès sa signature
+b) lorsque le mandant ne peut plus pourvoir seul à ses intérêts
+c) au décès du mandant
+=b Il permet d'organiser à l'avance sa propre protection.
+
+?? [6.6] L'usufruitier de titres démembrés souhaite les vendre. En principe :
+a) il peut les vendre seul
+b) l'accord du nu-propriétaire est nécessaire
+c) seul le nu-propriétaire peut les vendre
+=b L'usufruitier perçoit les revenus ; la vente suppose l'accord des deux.
+
+?? [6.8] Le site public permettant de rechercher les avoirs d'un compte inactif transférés à la Caisse des dépôts s'appelle :
+a) Ciclade
+b) Agira
+c) Géorisques
+=a Agira concerne la recherche de contrats d'assurance-vie.
+
+?? [6.6] Le juge des tutelles peut, lorsque le patrimoine du mineur le justifie, décider que certains actes de disposition seront soumis à :
+a) son autorisation préalable
+b) l'accord de la banque
+c) l'avis de l'AMF
+=a Il protège ainsi les intérêts du mineur.
+
+?? [6.6] Les actes accomplis par une personne placée sous sauvegarde de justice :
+a) peuvent être réduits ou annulés s'ils sont excessifs ou lésionnaires
+b) sont toujours nuls
+c) doivent être signés par un tuteur
+=a La personne conserve l'exercice de ses droits.
+
+?? [6.6] Un tuteur qui gère le portefeuille d'une personne protégée :
+a) peut réaliser des placements spéculatifs pour accroître le patrimoine
+b) doit gérer prudemment et obtenir l'autorisation du juge pour les actes de disposition
+c) n'a aucun compte à rendre
+=b Il rend compte chaque année de sa gestion.
+
+?? [6.6] Au décès de l'un des cotitulaires d'un compte indivis :
+a) le compte est bloqué
+b) le survivant continue de le faire fonctionner seul
+c) le compte devient un compte joint
+=a Toutes les opérations exigeaient déjà la signature de tous.
+
+?? [6.6] Une procuration sur compte-titres prend fin notamment :
+a) lorsque le mandant est placé sous tutelle
+b) à chaque fin de trimestre
+c) lorsque le mandataire passe un ordre
+=a Elle prend aussi fin au décès du mandant.
+
+?? [6.6] À l'ouverture d'un compte au nom d'une société, la banque vérifie notamment :
+a) les pouvoirs de la personne qui la représente, au vu d'un extrait Kbis récent et des statuts
+b) le casier judiciaire de tous les salariés
+c) les comptes de tous les clients de la société
+=a Elle identifie aussi les bénéficiaires effectifs.
+
+?? [6.8] Selon la loi Eckert, un compte de dépôt est réputé inactif après une période sans opération ni manifestation du titulaire de :
+a) 12 mois
+b) 5 ans
+c) 10 ans
+=a Le délai est de 5 ans pour les comptes-titres et d'épargne.
+
+?? [6.8] Les sommes transférées à la Caisse des dépôts au titre d'un compte inactif d'un titulaire vivant sont acquises à l'État :
+a) 20 ans après leur dépôt
+b) 5 ans après leur dépôt
+c) immédiatement
+=a 27 ans en cas de décès du titulaire.
+
+?? [6.6] Au décès d'un cotitulaire d'un compte joint, le fonctionnement du compte par le survivant peut être bloqué :
+a) par l'opposition d'un héritier
+b) par l'AMF
+c) jamais
+=a Sinon, le compte continue de fonctionner sous la signature du survivant.
+
+?? [6.6] La convention de compte-titres précise notamment :
+a) les conditions de résiliation et de transfert du compte
+b) la performance garantie
+c) le nom des autres clients
+=a Elle précise aussi les services, les tarifs et les comptes rendus.
+
+?? [6.6] Les deux parents, administrateurs légaux, ne parviennent pas à s'accorder sur un acte de disposition concernant les titres de leur enfant mineur. L'acte :
+a) doit être autorisé par le juge des tutelles
+b) est accompli par la banque
+c) est accompli par le parent le plus âgé
+=a Les actes de disposition requièrent l'accord des deux parents.
+
+?? [6.6] L'habilitation familiale peut être confiée par le juge :
+a) à un proche (descendant, ascendant, frère ou sœur, conjoint ou partenaire)
+b) au banquier de la personne
+c) à l'AMF
+=a Elle permet de représenter ou d'assister la personne.
+
+?? [6.6] Pendant une mesure de protection, les comptes de la personne protégée :
+a) restent ouverts à son nom, leur modification ou clôture supposant en principe l'autorisation du juge
+b) sont transférés au nom du tuteur
+c) sont obligatoirement clôturés
+=a L'établissement adapte leur fonctionnement à la mesure.
+
+?? [6.6] Le mandataire qui agit en vertu d'une procuration sur un compte-titres :
+a) fait l'objet des mêmes vérifications d'identité que le titulaire
+b) n'a pas à être identifié
+c) devient cotitulaire du compte
+=a Il agit au nom et pour le compte du titulaire, dans les limites du mandat.
+
+?? [6.8] La loi Eckert impose notamment aux banques, pour les comptes inactifs :
+a) d'informer le titulaire ou ses ayants droit et de plafonner les frais de tenue de compte
+b) de clôturer le compte dès le premier mois d'inactivité
+c) d'en informer l'AMF chaque mois
+=a Elles consultent aussi le répertoire national des personnes décédées.
+
+?? [6.6] Après le décès du titulaire d'un compte, certaines dépenses peuvent néanmoins être réglées sur ce compte, dans des limites réglementaires, notamment :
+a) les frais d'obsèques
+b) les achats d'actions par les héritiers
+c) les dépenses courantes du conjoint
+=a Les comptes individuels sont en principe bloqués jusqu'au règlement de la succession.

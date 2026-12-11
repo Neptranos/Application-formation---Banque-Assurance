@@ -769,3 +769,87 @@ a) cumule deux statuts, chacun avec ses propres règles, et indique au client à
 b) n'a besoin d'aucune immatriculation
 c) doit choisir un seul statut
 =a Les deux statuts sont immatriculés à l'ORIAS.
+
+?? [1.2.1] Les normes techniques de réglementation (RTS) relèvent, dans le processus Lamfalussy, du :
+a) niveau 1
+b) niveau 2
+c) niveau 4
+=b Elles sont adoptées par la Commission, le plus souvent sur projet des autorités européennes de surveillance.
+
+?? [1.2.1] L'Autorité bancaire européenne (EBA) a pour champ de compétence :
+a) les marchés financiers
+b) les banques
+c) l'assurance
+=b Les marchés relèvent de l'ESMA, l'assurance de l'EIOPA.
+
+?? [1.2.1] Le Conseil de résolution unique (CRU) est chargé :
+a) de la résolution des banques défaillantes de l'union bancaire
+b) de l'agrément des sociétés de gestion
+c) de la politique monétaire
+=a Il s'appuie sur le Fonds de résolution unique.
+
+?? [1.1] Pour alerter le public sur les sites et entités proposant des placements sans autorisation, l'AMF publie notamment :
+a) des listes noires
+b) la cote officielle
+c) le registre des bénéficiaires effectifs
+=a Elle peut aussi demander au juge le blocage de sites illicites.
+
+?? [1.2.1] Le passeport européen d'un prestataire agréé en France lui permet d'exercer notamment en :
+a) Norvège
+b) Suisse
+c) Royaume-Uni
+=a Il couvre l'Espace économique européen (Union, Islande, Liechtenstein, Norvège).
+
+?? [1.2.1] L'Autorité européenne des assurances et des pensions professionnelles (EIOPA) siège à :
+a) Paris
+b) Francfort
+c) Bruxelles
+=b L'ESMA et l'EBA siègent à Paris.
+
+?? [1.2.1] Le Comité européen du risque systémique (CERS) est adossé à :
+a) la Banque centrale européenne
+b) l'ESMA
+c) la Commission européenne
+=a Il est chargé de la surveillance macroprudentielle.
+
+?? [1.1] L'AMF est née en 2003 de la fusion de la COB, du Conseil des marchés financiers et du :
+a) Conseil de discipline de la gestion financière
+b) Comité des établissements de crédit
+c) Conseil national du crédit
+=a Loi de sécurité financière du 1er août 2003.
+
+?? [1.1] Les services de l'AMF peuvent mener une enquête :
+a) à l'égard de toute personne, notamment en matière d'abus de marché
+b) uniquement à l'égard des professionnels agréés
+c) uniquement sur autorisation du Parlement
+=a Les contrôles visent, eux, les professionnels régulés.
+
+?? [1.1] Les associations professionnelles comme l'AFG et l'AMAFI :
+a) élaborent des codes de déontologie et représentent leurs membres
+b) prononcent des sanctions pénales
+c) agréent les prestataires
+=a Elles sont consultées sur la réglementation.
+
+?? [1.2.2] Le Comité de Bâle sur le contrôle bancaire est hébergé par :
+a) la Banque des règlements internationaux
+b) le FMI
+c) la Commission européenne
+=a La BRI siège à Bâle.
+
+?? [1.2.1] L'ESMA supervise directement, dans l'Union européenne :
+a) les agences de notation
+b) toutes les banques
+c) les conseillers en investissements financiers
+=a Ainsi que les référentiels centraux.
+
+?? [1.2.1] Le mécanisme de surveillance unique, qui confie à la BCE la supervision des grandes banques de la zone euro, fonctionne depuis :
+a) novembre 2014
+b) janvier 1999
+c) juillet 2027
+=a C'est le premier pilier de l'union bancaire.
+
+?? [1.2.1] L'exigence « MREL » imposée aux banques vise à :
+a) disposer de fonds propres et de dettes capables d'absorber les pertes en cas de résolution
+b) limiter les frais bancaires
+c) garantir les dépôts jusqu'à 100 000 €
+=a Elle rend possible le renflouement interne sans argent public.

@@ -397,3 +397,87 @@ a) un teneur de compte-conservateur spécialisé
 b) l'URSSAF
 c) l'AMF
 =a Il enregistre les versements, arbitrages et déblocages.
+
+?? [10.2] Seuls ont un accès direct à une chambre de compensation :
+a) les membres compensateurs
+b) tous les investisseurs particuliers
+c) les émetteurs
+=a Les autres intermédiaires compensent par leur intermédiaire.
+
+?? [10.2] Le fonds de défaillance d'une chambre de compensation est alimenté :
+a) par les membres compensateurs
+b) par l'État
+c) par les émetteurs
+=a Il est mobilisé après les garanties du membre défaillant et une part des fonds propres de la CCP.
+
+?? [10.2] T2, le système de règlement brut en temps réel de l'Eurosystème, sert à :
+a) régler les paiements de gros montant en monnaie de banque centrale
+b) négocier les actions
+c) conserver les titres des particuliers
+=a Il a remplacé TARGET2 en mars 2023.
+
+?? [10.2] Le règlement SFTR impose la déclaration à des référentiels centraux :
+a) des opérations de financement sur titres (pensions, prêts-emprunts de titres)
+b) des transactions sur actions au comptant
+c) des souscriptions de parts d'OPCVM
+=a Les dérivés sont déclarés au titre d'EMIR.
+
+?? [10.2] L'intervention d'une contrepartie centrale réduit principalement :
+a) le risque de contrepartie entre les participants
+b) le risque de change
+c) le risque d'inflation
+=a Chaque participant n'est plus exposé qu'à la chambre.
+
+?? [10.2] Les appels de marge d'une chambre de compensation peuvent être :
+a) quotidiens, voire intrajournaliers
+b) seulement annuels
+c) seulement à l'échéance du contrat
+=a Ils couvrent les pertes latentes.
+
+?? [10.2] LCH SA, à Paris, reste une chambre de compensation importante notamment pour :
+a) les pensions livrées sur titres d'État
+b) les actions d'Euronext Paris
+c) les livrets d'épargne
+=a Les actions d'Euronext Paris sont compensées par Euronext Clearing.
+
+?? [10.2] Le règlement CSDR impose notamment :
+a) l'inscription en compte des valeurs mobilières négociées sur une plateforme de négociation
+b) la cotation des fonds monétaires
+c) la publication d'un DIC
+=a Il encadre aussi les dépositaires centraux et la discipline de règlement.
+
+?? [10.2] Dans une pension livrée, le cédant des titres :
+a) s'engage à les racheter à une date et à un prix fixés
+b) les vend définitivement
+c) n'a aucune obligation
+=a Économiquement, il emprunte des espèces en donnant des titres en garantie.
+
+?? [10.2] Dans la cascade de défaillance d'une chambre de compensation, le fonds de défaillance des membres non défaillants est mobilisé :
+a) après les garanties du membre défaillant et une part des fonds propres de la chambre
+b) en tout premier lieu
+c) jamais
+=a Le défaillant paie d'abord.
+
+?? [10.2] La plateforme T2S, lancée en 2015 et exploitée par l'Eurosystème :
+a) règle les opérations sur titres en monnaie de banque centrale
+b) négocie les actions
+c) émet les OAT
+=a Euroclear France y a migré en 2016.
+
+?? [10.2] Un suspens de règlement est :
+a) un défaut de livraison des titres ou de paiement à la date de règlement prévue
+b) une suspension de cotation
+c) un report de position SRD
+=a CSDR le sanctionne par des pénalités en espèces.
+
+?? [10.2] Entre la date de négociation et la date de dénouement, l'acheteur d'actions cotées :
+a) n'a qu'un droit à livraison, le vendeur restant propriétaire
+b) est déjà propriétaire des titres
+c) n'a aucun droit
+=a Le transfert de propriété résulte de l'inscription au compte de l'acheteur.
+
+?? [10.2] Dans un prêt de titres, l'emprunteur :
+a) remet des garanties au prêteur et lui rend des titres équivalents à l'échéance
+b) devient propriétaire définitif sans contrepartie
+c) n'a aucune obligation
+=a Le prêteur est rémunéré.

@@ -639,7 +639,7 @@ b) est désactivé et perd tout ou presque toute sa valeur
 c) est converti en action
 =b C'est son principal risque.
 
-?? [7.7] Pour les clients non professionnels, les CFD sont notamment soumis à :
+?? [6.9] Pour les clients non professionnels, les CFD sont notamment soumis à :
 a) une protection contre le solde négatif et un effet de levier plafonné
 b) une garantie du capital
 c) une interdiction totale en France
@@ -776,3 +776,129 @@ a) a été remplacé par le régime européen MiCA
 b) est obligatoire depuis 2024
 c) s'applique aux actions cotées
 =a MiCA impose la notification d'un livre blanc.
+
+?? [7.2] Le code ISIN d'une action française commence par :
+a) FR
+b) EU
+c) PA
+=a Le code ISIN compte 12 caractères.
+
+?? [7.2] Une société affiche un BPA de 4 € et verse un dividende de 1,60 € par action. Son taux de distribution est de :
+a) 40 %
+b) 1,6 %
+c) 250 %
+=a 1,60 / 4 = 40 %.
+
+?? [7.3] Le spread de crédit d'une obligation d'entreprise :
+a) rémunère le risque de défaut de l'émetteur par rapport à un emprunt d'État de même durée
+b) correspond aux frais de courtage
+c) est fixé par l'AMF
+=a Il augmente si la note de l'émetteur se dégrade.
+
+?? [7.7] Une option américaine peut être exercée :
+a) seulement à l'échéance
+b) à tout moment jusqu'à l'échéance
+c) seulement le premier jour
+=b L'option européenne ne s'exerce qu'à l'échéance.
+
+?? [7.7] La prime d'une option est de 7 € et sa valeur intrinsèque de 4 €. Sa valeur temps est de :
+a) 3 €
+b) 11 €
+c) 4 €
+=a Prime = valeur intrinsèque + valeur temps.
+
+?? [7.7] Le vendeur d'un put anticipe :
+a) une forte baisse du sous-jacent
+b) une stabilité ou une hausse du sous-jacent
+c) une hausse de la volatilité
+=b Il encaisse la prime et s'engage à acheter au prix d'exercice.
+
+?? [7.7] Une position sur un contrat future est généralement dénouée avant l'échéance :
+a) par une opération de sens inverse
+b) par la livraison physique obligatoire
+c) par l'abandon de la prime
+=a La position est alors soldée par la chambre de compensation.
+
+?? [7.2] En cas de liquidation d'une société, le boni de liquidation revient :
+a) aux actionnaires, après remboursement de tous les créanciers
+b) aux obligataires en priorité
+c) à l'État
+=a L'actionnaire est payé en dernier.
+
+?? [7.3] Une obligation remboursable in fine est remboursée :
+a) en une seule fois à l'échéance
+b) par annuités constantes
+c) par tirage au sort chaque année
+=a C'est le mode de remboursement le plus courant.
+
+?? [7.3] Une obligation de nominal 1 000 € verse un coupon annuel de 3,65 %. 100 jours se sont écoulés depuis le dernier coupon (année de 365 jours). Le coupon couru est de :
+a) 10 €
+b) 36,50 €
+c) 3,65 €
+=a 1 000 × 3,65 % × 100 / 365 = 10 €.
+
+?? [7.7] Un contrat forward se distingue d'un future notamment par :
+a) sa négociation de gré à gré, avec un risque de contrepartie
+b) sa standardisation
+c) l'intervention d'une chambre de compensation
+=a Le future est standardisé et compensé.
+
+?? [7.7] Un investisseur achète un future d'une valeur notionnelle de 50 000 € en déposant 5 000 € de garantie. Le sous-jacent monte de 2 %. Son gain représente, rapporté à sa mise :
+a) 2 %
+b) 20 %
+c) 10 %
+=b Gain de 1 000 € pour 5 000 € déposés : effet de levier de 10.
+
+?? [7.7] Un investisseur qui détient des actions et achète des puts sur ces mêmes actions cherche à :
+a) se protéger contre une baisse des cours
+b) amplifier ses gains en cas de hausse
+c) percevoir un revenu immédiat
+=a Le put fonctionne comme une assurance, dont le coût est la prime.
+
+?? [7.7] Toutes choses égales par ailleurs, plus le prix d'exercice d'un call est élevé :
+a) plus sa prime est élevée
+b) moins sa prime est élevée
+c) sa prime ne change pas
+=b Le droit d'acheter plus cher vaut moins.
+
+?? [7.7] Vendre un call sur une action que l'on détient (covered call) permet :
+a) d'encaisser une prime en renonçant à une partie de la hausse au-delà du prix d'exercice
+b) de se protéger totalement contre la baisse
+c) d'emprunter les titres
+=a La protection contre la baisse se limite au montant de la prime.
+
+?? [7.3] Une obligation à taux variable indexée sur l'€STR présente :
+a) une sensibilité au taux très faible
+b) une sensibilité au taux très forte
+c) un coupon fixe
+=a Son coupon s'ajuste aux taux du marché.
+
+?? [7.3] Une obligation remboursable en actions (ORA) s'apparente économiquement :
+a) à du capital différé
+b) à un dépôt bancaire
+c) à une option de vente
+=a Son remboursement en actions est obligatoire.
+
+?? [7.3] La dégradation de la note de crédit d'un émetteur entraîne en général :
+a) une hausse du spread exigé et une baisse du prix de ses obligations
+b) une baisse du spread
+c) une hausse automatique du coupon des obligations à taux fixe existantes
+=a Le coupon d'une obligation à taux fixe ne change pas.
+
+?? [7.7] Le détenteur d'une position acheteuse sur un future dont le cours baisse :
+a) doit verser des appels de marge
+b) reçoit des appels de marge
+c) n'est concerné qu'à l'échéance
+=a Les pertes latentes sont réglées chaque jour.
+
+?? [7.7] Un put de prix d'exercice 30 € alors que l'action cote 34 € est :
+a) en dehors de la monnaie
+b) dans la monnaie
+c) à la monnaie
+=a Sa valeur intrinsèque est nulle ; sa prime n'est faite que de valeur temps.
+
+?? [7.7] La perte maximale de l'acheteur d'un warrant est :
+a) le prix payé pour le warrant
+b) illimitée
+c) le double de sa mise
+=a Comme pour l'achat d'une option.

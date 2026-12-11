@@ -491,3 +491,51 @@ a) thématique
 b) indicielle
 c) à formule
 =a La gestion thématique peut porter sur une taille de sociétés, un secteur ou une zone géographique.
+
+?? [8.6] Une gestion indicielle (passive) consiste à :
+a) répliquer la performance d'un indice de référence au moindre coût
+b) chercher à battre largement son indice par une sélection de titres
+c) rechercher une performance absolue quelle que soit l'évolution des marchés
+=a C'est la gestion des ETF ; la recherche de performance absolue caractérise la gestion alternative.
+
+?? [8.2.1] Une SICAV ou un FCP peut être organisé en plusieurs compartiments :
+a) qui correspondent à des stratégies d'investissement distinctes au sein d'une même structure
+b) qui sont obligatoirement cotés
+c) qui ont chacun un dépositaire différent
+=a Chaque compartiment a son propre actif.
+
+?? [8.2.1] Un OPCVM ne peut placer plus de 20 % de son actif en dépôts auprès :
+a) d'un même établissement de crédit
+b) de la Banque de France
+c) de tous les établissements de crédit confondus
+=a C'est une règle de diversification du risque de contrepartie.
+
+?? [8.2.1] Les règles de fonctionnement d'un FCP figurent dans :
+a) son règlement
+b) ses statuts
+c) le règlement général de l'AMF seulement
+=a Une SICAV, qui est une société, a des statuts.
+
+?? [8.2.1] Un OPCVM de 200 M€ détient cinq lignes de plus de 5 % : 9 %, 8 %, 8 %, 7 % et 6 %. Au regard de la règle 5/10/40, il :
+a) la respecte (38 %)
+b) ne la respecte pas
+c) dépasse le plafond de 10 % par émetteur
+=a Aucune ligne ne dépasse 10 % et leur total est de 38 %.
+
+?? [8.2.1] Les parts de distribution d'un OPC :
+a) versent aux porteurs les revenus perçus par le fonds
+b) réinvestissent les revenus
+c) ne peuvent être détenues que par des sociétés
+=a Les parts de capitalisation réinvestissent les revenus.
+
+?? [8.2.1] Le risque de contrepartie d'un OPCVM sur un dérivé de gré à gré conclu avec un établissement de crédit est limité à :
+a) 10 % de son actif
+b) 35 % de son actif
+c) 50 % de son actif
+=a 5 % pour les autres contreparties.
+
+?? [8.2.1] Un OPCVM peut emprunter :
+a) à titre temporaire, dans la limite de 10 % de son actif
+b) sans limite
+c) jamais
+=a Les emprunts ne servent pas à faire levier.

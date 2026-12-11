@@ -462,3 +462,15 @@ a) sont deux documents distincts : le premier informe sur l'émetteur et l'offre
 b) sont le même document
 c) sont facultatifs pour les particuliers
 =a Les deux peuvent coexister pour un même produit.
+
+?? [6.9] Parmi les mesures d'encadrement des CFD vendus aux clients non professionnels figure :
+a) la clôture automatique de la position lorsque la marge du client tombe à un certain niveau
+b) la garantie du capital investi
+c) l'obligation de détenir le sous-jacent
+=a S'y ajoutent le plafonnement de l'effet de levier, la protection contre le solde négatif et l'avertissement sur le pourcentage de comptes perdants.
+
+?? [6.9] Un prestataire qui propose des CFD à des particuliers doit les avertir :
+a) du pourcentage de comptes de clients non professionnels qui perdent de l'argent sur ces produits
+b) de la notation de l'AMF
+c) du rendement garanti
+=a Ce pourcentage est souvent supérieur à 70 %.

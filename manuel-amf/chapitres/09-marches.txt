@@ -503,3 +503,75 @@ a) rassemble en un flux unique les données de transactions de toutes les platef
 b) conserve les titres des clients
 c) agrée les marchés réglementés
 =a C'est l'un des prestataires de services de communication de données.
+
+?? [9.1] En France, un marché réglementé est agréé :
+a) par le ministre chargé de l'Économie, sur proposition de l'AMF
+b) par l'ESMA
+c) par la BCE
+=a Il est géré par une entreprise de marché.
+
+?? [9.1] Une société cotée sur Euronext Paris dont la capitalisation est de 90 millions d'euros appartient au compartiment :
+a) A
+b) B
+c) C
+=c Compartiment C : moins de 150 M€.
+
+?? [9.1] Le CAC 40 est pondéré par :
+a) la capitalisation flottante des valeurs qui le composent
+b) le chiffre d'affaires des sociétés
+c) le nombre de salariés
+=a Le poids de chaque valeur est plafonné à 15 %.
+
+?? [9.2] Les valeurs peu liquides d'Euronext Paris cotées au fixing font l'objet de deux fixings quotidiens, à :
+a) 10 h 30 et 16 h 30
+b) 9 h 00 et 17 h 35
+c) 12 h 00 et 18 h 00
+=a Elles ne font pas l'objet d'une cotation en continu.
+
+?? [9.2] La fourchette (spread) d'un titre est :
+a) l'écart entre le meilleur prix à l'achat et le meilleur prix à la vente dans le carnet
+b) la variation du cours sur la journée
+c) la commission de l'intermédiaire
+=a Elle est étroite pour les valeurs liquides.
+
+?? [9.1] Les ordres des investisseurs parviennent au marché réglementé par l'intermédiaire :
+a) des membres du marché
+b) de l'AMF
+c) du dépositaire central
+=a Les membres sont des prestataires de services d'investissement.
+
+?? [9.4] Un teneur de marché :
+a) affiche en permanence des prix d'achat et de vente sur un titre
+b) contrôle les émetteurs
+c) tient les comptes des actionnaires
+=a Il apporte de la liquidité.
+
+?? [9.1] La composition du CAC 40 est revue :
+a) chaque trimestre
+b) chaque jour
+c) tous les cinq ans
+=a Par un comité indépendant d'Euronext.
+
+?? [9.2] Un ordre au marché sur une valeur très peu liquide expose surtout à un risque :
+a) d'exécution à un prix très éloigné du dernier cours
+b) de non-exécution
+c) d'annulation automatique
+=a L'ordre au marché garantit l'exécution, pas le prix.
+
+?? [9.1] Le régime des pas de cotation (ticks) harmonisé par MIF 2 dépend notamment :
+a) de la liquidité et du prix du titre
+b) de la nationalité de l'émetteur
+c) du nombre d'actionnaires
+=a Il limite la course à la micro-amélioration des prix.
+
+?? [9.2] Pendant la pré-ouverture, Euronext affiche :
+a) un cours théorique d'ouverture
+b) les transactions exécutées
+c) le cours de clôture
+=a Aucun ordre n'est exécuté avant le fixing.
+
+?? [9.1] La prorogation d'une position sur le SRD consiste à :
+a) la reporter sur la liquidation du mois suivant, moyennant des frais
+b) la clôturer immédiatement
+c) la convertir en actions nominatives
+=a Le client évite ainsi de régler ou livrer en fin de mois.

@@ -469,3 +469,21 @@ a) gratuit
 b) facturé selon le montant du litige
 c) réservé aux litiges de plus de 10 000 €
 =a Le professionnel doit lui communiquer les coordonnées du médiateur compétent.
+
+?? [2.2] Un négociateur de la salle des marchés souhaite acheter des actions pour son propre compte. Il doit :
+a) respecter la procédure de l'établissement sur les transactions personnelles (déclaration, autorisation éventuelle)
+b) passer l'ordre par un courtier extérieur pour éviter tout contrôle
+c) attendre la fin de l'année civile
+=a Les transactions personnelles des personnes concernées sont encadrées et enregistrées.
+
+?? [2.2] La part variable de la rémunération des conseillers doit notamment tenir compte :
+a) de critères qualitatifs, comme le respect des règles et la satisfaction des clients
+b) uniquement du volume de ventes de produits maison
+c) du nombre de clients ayant renoncé à une réclamation
+=a Elle ne doit pas inciter à des ventes inadaptées.
+
+?? [2.3] Lorsqu'un établissement dispose de son propre médiateur conventionné, le client qui a un litige sur ses placements :
+a) choisit entre ce médiateur et le médiateur de l'AMF, sans pouvoir saisir les deux
+b) doit saisir les deux successivement
+c) ne peut saisir aucun médiateur
+=a Le choix est définitif pour le litige concerné.

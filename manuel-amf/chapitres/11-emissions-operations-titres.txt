@@ -480,3 +480,147 @@ a) 3 mois suivant la clôture
 b) 4 mois suivant la clôture
 c) 6 mois suivant la clôture
 =b Le rapport semestriel doit l'être dans les 3 mois suivant la fin du semestre.
+
+?? [11.2] La construction d'un livre d'ordres (book building) consiste à :
+a) recueillir les intentions de souscription des investisseurs à différents niveaux de prix avant de fixer le prix
+b) tenir le registre des actionnaires nominatifs
+c) publier le carnet d'ordres d'Euronext
+=a Elle permet de fixer le prix au niveau de la demande réelle.
+
+?? [11.2] Dans une offre à prix minimal (OPM) :
+a) seul un prix minimal est fixé ; les ordres à un prix trop élevé sont éliminés
+b) le prix est fixé à l'avance
+c) il n'y a aucun prix
+=a Les autres ordres sont servis selon un taux de réduction.
+
+?? [11.2] Lors d'une stabilisation, la banque stabilisatrice ne peut acheter les titres à un prix supérieur :
+a) au prix de l'offre
+b) au plus haut historique
+c) au cours de clôture de la veille
+=a La stabilisation dure au plus 30 jours.
+
+?? [11.2] Depuis le 5 juin 2026, une offre au public de titres de moins de 12 M€ sur 12 mois :
+a) est en principe dispensée de prospectus, les États pouvant retenir un seuil de 5 M€
+b) exige toujours un prospectus approuvé
+c) est interdite
+=a Seuil européen harmonisé par le Listing Act.
+
+?? [11.2] Après un regroupement de 10 actions anciennes en 1 action nouvelle, une action qui cotait 2 € cote en théorie :
+a) 0,20 €
+b) 20 €
+c) 2 €
+=b La valeur du portefeuille est inchangée.
+
+?? [11.2] Un acompte sur dividende peut être versé :
+a) en cours d'exercice, sur la base d'un bilan certifié faisant apparaître un bénéfice distribuable
+b) librement par le directeur financier
+c) uniquement en actions
+=a Il est imputé sur le dividende de l'exercice.
+
+?? [11.2] Une offre publique de rachat d'actions (OPRA) est une offre :
+a) par laquelle une société propose de racheter ses propres actions
+b) obligatoire au-delà de 30 % du capital
+c) de retrait obligatoire
+=a Les actions rachetées sont en général annulées.
+
+?? [11.1] Dans une prise ferme, le risque que les titres ne trouvent pas preneur est supporté par :
+a) la banque
+b) l'émetteur
+c) l'AMF
+=a La banque a acheté les titres.
+
+?? [11.2] L'offre à prix ouvert (OPO) est destinée principalement :
+a) aux particuliers
+b) aux seuls investisseurs institutionnels
+c) aux salariés de l'émetteur
+=a Les institutionnels passent par le placement global.
+
+?? [11.2] L'option de surallocation est liée à :
+a) la stabilisation du cours après l'introduction
+b) la suppression du droit préférentiel de souscription
+c) l'offre publique de retrait
+=a Elle permet de servir une demande supérieure et de stabiliser le cours.
+
+?? [11.2] L'engagement de lock-up pris par les actionnaires historiques lors d'une introduction en bourse vise à :
+a) rassurer le marché en évitant des ventes massives après l'opération
+b) interdire aux nouveaux actionnaires de vendre
+c) garantir le cours
+=a Sa durée est souvent de 6 à 12 mois.
+
+?? [11.2] Le prospectus comporte :
+a) un résumé standardisé, destiné à faciliter la lecture par les investisseurs
+b) une garantie de performance
+c) l'avis de l'AMF sur l'opportunité d'investir
+=a L'approbation de l'AMF ne porte pas sur l'opportunité de l'investissement.
+
+?? [11.2] Une offre de titres adressée à 120 particuliers dans un seul État membre :
+a) est dispensée de prospectus
+b) exige un prospectus
+c) est interdite
+=a Moins de 150 personnes par État membre, hors investisseurs qualifiés.
+
+?? [11.2] La suppression du droit préférentiel de souscription relève de :
+a) l'assemblée générale extraordinaire
+b) l'AMF
+c) chaque actionnaire individuellement
+=a Elle peut s'accompagner d'un délai de priorité.
+
+?? [11.2] Dans une offre publique, le conseil d'administration de la société visée doit :
+a) émettre un avis motivé sur l'intérêt de l'offre
+b) accepter l'offre
+c) se dissoudre
+=a Pour la société, ses actionnaires et ses salariés.
+
+?? [11.1] Une OAT est dite « assimilable » parce que :
+a) une nouvelle tranche a les mêmes caractéristiques que les précédentes, ce qui accroît la liquidité de la ligne
+b) elle est convertible en actions
+c) elle est garantie par la BCE
+=a L'AFT émet régulièrement de nouvelles tranches d'OAT existantes.
+
+?? [11.2] Lors d'un placement institutionnel, la tournée de présentation de l'opération aux investisseurs s'appelle :
+a) un roadshow
+b) une adjudication
+c) un fixing
+=a Elle précède la construction du livre d'ordres.
+
+?? [11.1] Les obligataires d'une même émission sont groupés en une masse, défendue par :
+a) un représentant de la masse
+b) le président de l'AMF
+c) le commissaire aux comptes de l'émetteur
+=a L'assemblée des obligataires décide des modifications importantes.
+
+?? [11.2] Lors d'une introduction en bourse, un fonds d'investissement actionnaire peut céder une partie de ses titres. Il s'agit :
+a) d'une cession de titres existants, qui ne lève pas de fonds pour la société
+b) d'une augmentation de capital
+c) d'une offre publique de retrait
+=a Seule l'émission d'actions nouvelles apporte des fonds à la société.
+
+?? [11.2] La publication d'un supplément au prospectus est obligatoire en cas :
+a) de fait nouveau significatif, d'erreur ou d'inexactitude substantielle avant la clôture de l'offre
+b) de simple variation du cours de bourse
+c) de changement de conseiller de l'investisseur
+=a Les investisseurs disposent alors d'un droit de retrait de trois jours ouvrables.
+
+?? [11.2] Un prospectus approuvé par l'AMF peut être utilisé dans un autre État de l'Union :
+a) après notification à l'autorité de cet État (passeport)
+b) jamais
+c) après une nouvelle approbation complète
+=a Le passeport facilite les offres transfrontières.
+
+?? [11.1] Sur une plateforme de financement participatif, la simulation de la capacité à supporter des pertes d'un investisseur non averti est calculée sur :
+a) 10 % de son patrimoine net
+b) 100 % de son patrimoine net
+c) son revenu mensuel uniquement
+=a Elle complète le test de connaissances.
+
+?? [11.2] Un actionnaire qui ne souhaite pas participer à une augmentation de capital avec DPS :
+a) peut vendre ses droits préférentiels de souscription sur le marché
+b) perd toute compensation
+c) est obligé de souscrire
+=a La vente des droits compense la baisse théorique du cours.
+
+?? [11.2] Depuis 2019, les abstentions en assemblée générale :
+a) ne sont plus comptées comme des voix exprimées
+b) sont assimilées à des votes contre
+c) sont assimilées à des votes pour
+=a Elles ne pèsent plus contre les résolutions.

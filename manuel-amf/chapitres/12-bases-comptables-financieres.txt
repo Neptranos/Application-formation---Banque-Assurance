@@ -547,3 +547,69 @@ a) présente de façon complète son activité, ses comptes, ses risques et sa g
 b) est un document obligatoire pour toutes les PME
 c) remplace le prospectus pour toutes les opérations sans autre document
 =a Il facilite et accélère les approbations de prospectus.
+
+?? [12.3] Au décès de son titulaire, un PEA :
+a) est transmis aux héritiers avec son antériorité fiscale
+b) est clôturé
+c) est transformé en assurance-vie
+=b Thème 6 et 12. Un PEA ne peut avoir qu'un titulaire vivant.
+
+?? [12.3] Le transfert d'un PEA vers un autre établissement :
+a) entraîne sa clôture
+b) se fait sans clôture et conserve l'antériorité fiscale du plan
+c) est interdit
+=b Des frais de transfert peuvent être facturés dans les limites prévues.
+
+?? [12.1] 10 000 € placés à 2 % en intérêts composés pendant 2 ans deviennent :
+a) 10 400 €
+b) 10 404 €
+c) 10 200 €
+=b 10 000 × 1,02² = 10 404 €.
+
+?? [12.1] Une méthode de valorisation adaptée à une société holding ou à une foncière est :
+a) l'actif net réévalué
+b) le PER
+c) le taux de distribution
+=a Elle réévalue les actifs détenus et déduit les dettes.
+
+?? [12.3] Sont exclus de l'assiette de l'impôt sur la fortune immobilière :
+a) les actions de sociétés industrielles cotées
+b) les parts de SCPI
+c) un appartement mis en location
+=a Seul le patrimoine immobilier est taxable.
+
+?? [12.3] Le plafond de versements d'un PEA « jeune » est de :
+a) 20 000 €
+b) 75 000 €
+c) 150 000 €
+=a Il est réservé aux 18-25 ans rattachés au foyer fiscal de leurs parents.
+
+?? [12.1] Le résultat courant avant impôt est égal :
+a) au résultat d'exploitation augmenté du résultat financier
+b) à l'EBE diminué des impôts
+c) au chiffre d'affaires diminué des achats
+=a Viennent ensuite le résultat exceptionnel, la participation et l'impôt.
+
+?? [12.3] Un contribuable peut détenir :
+a) un seul PEA
+b) un PEA par établissement bancaire
+c) autant de PEA qu'il le souhaite
+=a Thème 6 et 12. Un couple marié ou pacsé peut détenir deux PEA, un par conjoint.
+
+?? [12.3] Le compte-titres ordinaire :
+a) n'est soumis à aucun plafond de versements
+b) est plafonné à 150 000 €
+c) est réservé aux actions européennes
+=a Thème 6 et 12. Il accepte tous les instruments financiers.
+
+?? [12.1] 50 000 € placés à 3 % en intérêts simples pendant 120 jours (base 360) rapportent :
+a) 500 €
+b) 1 500 €
+c) 450 €
+=a 50 000 × 3 % × 120 / 360 = 500 €.
+
+?? [12.1] Selon la règle de 72, un capital placé à 4 % par an double en environ :
+a) 18 ans
+b) 12 ans
+c) 25 ans
+=a 72 / 4 = 18.
