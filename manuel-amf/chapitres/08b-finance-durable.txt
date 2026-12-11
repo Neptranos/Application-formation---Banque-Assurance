@@ -1,0 +1,499 @@
+# Thème 8 (suite) — Finance durable
+
+o> À la fin de ce chapitre, vous saurez :
+- définir l'ISR, les critères ESG, la RSE, la double matérialité, les risques de durabilité et les incidences négatives ;
+- décrire les approches de gestion ISR : intégration ESG, exclusions, best-in-class, best-in-universe, best effort, thématique, impact, engagement actionnarial ;
+- maîtriser le cadre européen : Taxonomie, SFDR (et sa révision), indices climatiques, préférences de durabilité, noms de fonds, norme européenne des obligations vertes, notations ESG, CSRD, devoir de vigilance ;
+- présenter la finance verte (obligations vertes, fonds bas carbone, label Greenfin, risque climatique) et la finance solidaire (ESUS, fonds solidaires, titres associatifs, label Finansol) ;
+- connaître le label ISR et les règles contre l'écoblanchiment.
+Poids à l'examen : **15 questions** (paragraphe 8.7, catégorie C), soit **un huitième de l'examen** : c'est le paragraphe le plus lourd de tout le programme.
+
+## 1. Pourquoi une finance durable ?
+
+La finance oriente l'épargne vers les projets qu'elle choisit de financer. La **finance durable** vise à tenir compte, dans les décisions d'investissement, des enjeux **environnementaux** (climat, biodiversité, pollution), **sociaux** (droits humains, conditions de travail) et de **gouvernance** (éthique des dirigeants, équilibre des pouvoirs), pour deux raisons complémentaires :
+
+- **mieux gérer les risques** : une entreprise exposée au changement climatique ou à des scandales sociaux peut perdre de la valeur ;
+- **financer la transition** : orienter les capitaux vers une économie bas carbone et plus inclusive.
+
+| Repère | Contenu |
+|---|---|
+| **Accord de Paris** (2015) | Limiter le réchauffement « nettement en dessous de 2 °C » et poursuivre les efforts pour le limiter à 1,5 °C ; rendre les flux financiers compatibles avec cet objectif |
+| **Plan d'action de la Commission européenne** (2018) | Taxonomie, SFDR, indices climatiques, préférences de durabilité dans MIF 2 |
+| **Pacte vert pour l'Europe** (2019) | Neutralité climatique de l'Union en **2050** |
+| **Loi énergie-climat** (2019), article 29 | Les investisseurs institutionnels et sociétés de gestion français publient leur politique de prise en compte des critères ESG et des risques climatiques et de biodiversité |
+| **Omnibus de simplification** (2025-2026) | Allègement de la CSRD et du devoir de vigilance européen ; révision de SFDR en cours |
+
+## 2. Les notions de base
+
+| Notion | Définition |
+|---|---|
+| **ISR** (investissement socialement responsable) | Démarche qui intègre des critères **extra-financiers** (ESG) dans la sélection et la gestion des investissements, en plus des critères financiers |
+| **Critères ESG** | **E**nvironnement (émissions de CO₂, énergie, eau, déchets, biodiversité), **S**ocial (santé et sécurité, conditions de travail, droits humains, relations avec les clients et les fournisseurs), **G**ouvernance (indépendance du conseil, rémunération des dirigeants, éthique des affaires, lutte contre la corruption) |
+| **RSE** (responsabilité sociétale des entreprises) | Intégration volontaire, par l'**entreprise elle-même**, des préoccupations sociales et environnementales dans ses activités et ses relations avec ses parties prenantes |
+| **Risque de durabilité** | Événement environnemental, social ou de gouvernance qui pourrait avoir un impact négatif sur la **valeur** de l'investissement (sens « de l'extérieur vers l'entreprise ») |
+| **Incidences négatives** (PAI) | Effets négatifs des **investissements** sur les facteurs de durabilité (sens « de l'entreprise vers l'extérieur ») |
+| **Double matérialité** | Analyse combinant les deux sens : l'impact des enjeux de durabilité sur l'entreprise (matérialité financière) et l'impact de l'entreprise sur la société et l'environnement (matérialité d'impact) ; c'est le principe de la CSRD |
+
+c> La distinction entre **risque de durabilité** et **incidence négative** est essentielle et souvent testée. Une inondation qui détruit l'usine d'une entreprise est un **risque de durabilité** pour l'investisseur (sa valeur baisse). La pollution que cette entreprise rejette dans une rivière est une **incidence négative** de l'investissement (le dommage est subi par l'environnement).
+
+### Le risque climatique
+
+| Risque | Définition | Exemples |
+|---|---|---|
+| **Physique** | Dommages causés par les effets du changement climatique | Inondations, sécheresses, canicules, montée des eaux |
+| **De transition** | Pertes liées à l'adaptation vers une économie bas carbone | Nouvelles réglementations, taxe carbone, actifs « échoués » (réserves fossiles devenues inexploitables), évolution technologique et des préférences des clients |
+| **De responsabilité** | Mise en cause juridique des acteurs pour leur contribution au changement climatique | Contentieux climatiques |
+
+Les superviseurs (BCE, ACPR) réalisent des **tests de résistance climatiques** et demandent aux établissements d'intégrer ces risques dans leur gestion. Les recommandations de la **TCFD** (*Task Force on Climate-related Financial Disclosures*) ont inspiré les normes de publication : gouvernance, stratégie, gestion des risques, indicateurs et objectifs.
+
+## 3. Les approches de gestion ISR et ESG
+
+| Approche | Principe | Exemple |
+|---|---|---|
+| **Intégration ESG** | Prise en compte systématique de critères ESG dans l'analyse financière, sans exclusion automatique | Le gérant ajuste ses estimations de résultats selon l'exposition d'une entreprise aux risques climatiques |
+| **Exclusions normatives** | Exclusion des entreprises qui ne respectent pas des normes internationales | Violation des principes du Pacte mondial de l'ONU, armes controversées (mines antipersonnel, armes à sous-munitions) |
+| **Exclusions sectorielles** | Exclusion de secteurs jugés incompatibles avec la démarche | Charbon, tabac, jeux d'argent |
+| **Best-in-class** | Sélection des entreprises les mieux notées **au sein de chaque secteur**, sans exclure de secteur | Investir dans les pétroliers les mieux notés de leur secteur |
+| **Best-in-universe** | Sélection des entreprises les mieux notées **tous secteurs confondus** | Les secteurs globalement mal notés sont sous-représentés |
+| **Best effort** | Sélection des entreprises qui **progressent** le plus dans leurs pratiques ESG, même si leur note actuelle est moyenne | Une entreprise industrielle engagée dans une réduction rapide de ses émissions |
+| **Thématique** | Investissement dans des secteurs liés au développement durable | Énergies renouvelables, eau, santé, efficacité énergétique |
+| **Investissement à impact** | Rechercher, **intentionnellement**, un impact social ou environnemental positif **mesurable**, en plus d'un rendement financier ; on y associe souvent l'**additionnalité** (l'investissement permet un impact qui n'aurait pas eu lieu sans lui) | Fonds finançant des logements sociaux ou des centrales solaires dans des pays émergents, avec des indicateurs d'impact publiés |
+| **Engagement actionnarial** | Utiliser sa qualité d'actionnaire pour faire évoluer l'entreprise : **dialogue**, **vote** en assemblée générale, dépôt de résolutions, éventuellement désinvestissement en cas d'échec | Voter contre la réélection des administrateurs d'une entreprise sans plan climat |
+
+m> **Best-in-class = le meilleur de sa classe** (de son secteur) ; **best-in-universe = le meilleur de tout l'univers** ; **best effort = celui qui fait le plus d'efforts**.
+
+!> Le **best-in-class** n'exclut **aucun secteur** : un fonds best-in-class peut détenir des entreprises pétrolières (les mieux notées de leur secteur). C'est l'**exclusion sectorielle** qui écarte des secteurs entiers.
+
+### Les fonds bas carbone et les indices climatiques
+
+Le règlement européen sur les indices de référence a créé deux catégories d'**indices climatiques** :
+
+| Indice | Exigences principales |
+|---|---|
+| **Indice « transition climatique »** de l'Union (*Climate Transition Benchmark*, CTB) | Intensité carbone inférieure d'au moins **30 %** à celle de l'univers d'investissement, puis réduction d'au moins **7 % par an** |
+| **Indice « accord de Paris »** de l'Union (*Paris-Aligned Benchmark*, PAB) | Intensité carbone inférieure d'au moins **50 %**, puis réduction d'au moins **7 % par an** ; **exclusion** des entreprises tirant une part significative de leurs revenus du charbon, du pétrole ou du gaz |
+
+Les **fonds bas carbone** visent une empreinte carbone nettement inférieure à celle de leur indice de référence, souvent en répliquant un indice PAB ou CTB.
+
+## 4. Le cadre européen
+
+### La Taxonomie
+
+Le règlement **Taxonomie** (2020/852) est un **système de classification** des activités économiques « **durables sur le plan environnemental** ». Une activité est alignée sur la taxonomie si elle remplit quatre conditions :
+
+1. **contribuer substantiellement** à au moins l'un des **six objectifs** environnementaux ;
+2. **ne causer de préjudice important** à aucun des cinq autres (principe « **DNSH** », *do no significant harm*) ;
+3. respecter des **garanties sociales minimales** (principes directeurs de l'OCDE et de l'ONU, normes de l'OIT) ;
+4. respecter les **critères d'examen technique** fixés par la Commission (actes délégués).
+
+Les six objectifs : **atténuation** du changement climatique ; **adaptation** au changement climatique ; utilisation durable et protection des **ressources aquatiques et marines** ; transition vers une **économie circulaire** ; **prévention et réduction de la pollution** ; protection et restauration de la **biodiversité** et des écosystèmes.
+
+La taxonomie reconnaît aussi des activités **habilitantes** (qui permettent à d'autres de contribuer, comme la fabrication d'éoliennes) et **transitoires** (sans alternative bas carbone disponible, mais aux meilleures performances de leur secteur). Les entreprises concernées publient la part de leur **chiffre d'affaires**, de leurs **investissements** (CapEx) et de leurs **dépenses d'exploitation** (OpEx) alignée sur la taxonomie.
+
+!> La taxonomie ne dit **pas** ce qui est « interdit » ou « mauvais » : elle identifie ce qui est **vert**. Une activité non alignée n'est pas nécessairement nuisible ; elle peut simplement ne pas être couverte par les critères. Et la taxonomie actuelle ne porte que sur des objectifs **environnementaux** (pas de taxonomie sociale).
+
+### Le règlement SFDR
+
+Le règlement **SFDR** (2019/2088), applicable depuis le **10 mars 2021**, impose aux acteurs des marchés financiers (sociétés de gestion, assureurs, gérants sous mandat) et aux conseillers des obligations de **transparence** :
+
+| Niveau | Obligations |
+|---|---|
+| **Entité** | Politique d'intégration des risques de durabilité ; prise en compte (ou non) des **principales incidences négatives** (déclaration annuelle selon des indicateurs normalisés : émissions de gaz à effet de serre, biodiversité, eau, déchets, questions sociales…) ; politique de rémunération |
+| **Produit — article 6** | Tous les produits : comment les **risques de durabilité** sont intégrés, ou pourquoi ils ne sont pas pertinents |
+| **Produit — article 8** | Produits qui **promeuvent** des caractéristiques environnementales ou sociales, si les entreprises investies appliquent de **bonnes pratiques de gouvernance** |
+| **Produit — article 9** | Produits qui ont un **objectif d'investissement durable** |
+
+d> Un **investissement durable** au sens de SFDR est un investissement dans une activité économique qui **contribue** à un objectif environnemental ou social, à condition qu'il ne **cause pas de préjudice important** à aucun de ces objectifs et que l'entreprise applique des **pratiques de bonne gouvernance**.
+
+Les informations sont publiées dans la documentation précontractuelle (annexes normalisées au prospectus), dans les rapports périodiques et sur le site internet.
+
+!> SFDR est un règlement de **transparence**, pas un **label** : « article 8 » ou « article 9 » ne garantit pas un niveau donné de durabilité. Le 19 novembre 2026, le Parlement européen et le Conseil ont conclu un **accord provisoire** sur une révision (« SFDR 2.0 ») qui remplacera les articles 8 et 9 par **trois catégories** de produits — « **durable** », « **transition** » et « **ESG basics** » — exigeant chacune qu'au moins **70 %** des investissements soient alignés sur la stratégie revendiquée. Le texte doit encore être formellement adopté et ne s'appliquera qu'environ deux ans après sa publication : **à la date de ce manuel, le régime en vigueur reste celui des articles 6, 8 et 9.**
+
+### Les préférences de durabilité des clients
+
+Depuis le **2 août 2022**, les conseillers en investissement (MIF 2) et les distributeurs de produits d'assurance-vie (DDA) recueillent les **préférences en matière de durabilité** de leurs clients (part minimale d'investissements alignés sur la taxonomie, part minimale d'investissements durables au sens de SFDR, prise en compte des principales incidences négatives), après les autres critères d'adéquation (thème 5).
+
+### Les noms de fonds et l'écoblanchiment
+
+d> L'**écoblanchiment** (*greenwashing*) consiste à présenter un produit ou une entreprise comme plus respectueux de l'environnement ou plus durable qu'il ne l'est réellement.
+
+Pour le combattre :
+
+- les **orientations de l'ESMA sur les noms de fonds** (applicables depuis le 21 novembre 2024 aux nouveaux fonds et depuis le 21 mai 2025 aux fonds existants) imposent qu'un fonds dont le nom utilise un terme lié à l'environnement, au social, à la gouvernance, à l'impact, à la transition ou à la durabilité investisse au moins **80 %** de ses actifs conformément à ces caractéristiques et applique les **exclusions** des indices « accord de Paris » (termes environnementaux, d'impact, de durabilité) ou « transition climatique » (termes sociaux, de gouvernance, de transition) ;
+- la **doctrine de l'AMF** encadre la place de la communication extra-financière dans la documentation commerciale : elle doit être **proportionnée** à la réalité de la démarche ;
+- les communications trompeuses sont sanctionnables (AMF, DGCCRF au titre des pratiques commerciales trompeuses).
+
+### La norme européenne des obligations vertes (EuGB)
+
+Le règlement **2023/2631** crée la norme volontaire des **obligations vertes européennes** (*European Green Bonds*, EuGB), applicable depuis le **21 décembre 2024** :
+
+- au moins **85 %** des fonds levés doivent financer des activités **alignées sur la taxonomie** ;
+- l'émetteur publie une **fiche d'information** avant l'émission et des **rapports d'allocation** et d'**impact** ;
+- un **examinateur externe**, **enregistré et supervisé par l'ESMA** (enregistrement obligatoire depuis le 21 juin 2026), vérifie la conformité avant l'émission et après l'allocation des fonds.
+
+### Les notations ESG
+
+Des **agences de notation extra-financière** (MSCI, Sustainalytics, ISS ESG, Moody's, S&P…) évaluent les pratiques ESG des entreprises. Leurs méthodologies diffèrent fortement : une même entreprise peut recevoir des notes très différentes selon l'agence. Le règlement européen **2024/3005** sur les **activités de notation ESG**, applicable depuis le **2 juillet 2026**, impose aux fournisseurs de notations ESG opérant dans l'Union un **agrément** de l'**ESMA**, des règles de **transparence** sur leurs méthodologies et de gestion des **conflits d'intérêts**.
+
+### La publication des informations de durabilité des entreprises : CSRD
+
+La directive **CSRD** (2022) a remplacé l'ancienne **déclaration de performance extra-financière** (DPEF) par un **rapport de durabilité** intégré au rapport de gestion, établi selon les normes européennes **ESRS**, fondé sur la **double matérialité** et **vérifié** par un commissaire aux comptes ou un organisme tiers indépendant.
+
+La directive « **Omnibus I** » (directive 2026/470, publiée le 26 février 2026) a fortement réduit son champ : la CSRD ne s'applique plus qu'aux entreprises de plus de **1 000 salariés** dont le chiffre d'affaires net dépasse **450 millions d'euros** (conditions cumulatives), avec des règles propres aux groupes non européens ; les normes ESRS sont simplifiées.
+
+### Le devoir de vigilance
+
+| Texte | Champ et contenu |
+|---|---|
+| **Loi française sur le devoir de vigilance** (27 mars 2017) | Sociétés employant au moins **5 000 salariés** en France ou **10 000** dans le monde (avec leurs filiales) : **plan de vigilance** pour identifier et prévenir les atteintes graves aux droits humains, à la santé, à la sécurité et à l'environnement, dans leurs activités, celles de leurs filiales, sous-traitants et fournisseurs |
+| **Directive européenne CS3D** (2024, modifiée par Omnibus I) | Entreprises de plus de **5 000 salariés** et **1,5 milliard d'euros** de chiffre d'affaires net mondial ; transposition au plus tard en **juillet 2028** |
+
+### Raison d'être et société à mission
+
+La **loi PACTE** (2019) a modifié le code civil : toute société doit être gérée dans son intérêt social, **en prenant en considération les enjeux sociaux et environnementaux** de son activité. Elle peut inscrire une **raison d'être** dans ses statuts, et aller jusqu'au statut de **société à mission**, avec des objectifs sociaux et environnementaux statutaires, un **comité de mission** et un contrôle par un **organisme tiers indépendant**.
+
+### La gouvernance et les rémunérations
+
+L'intégration de critères ESG dans la **rémunération variable des dirigeants** (objectifs climatiques, sécurité, diversité) se généralise dans les sociétés cotées, sous le contrôle des actionnaires (vote sur les rémunérations, thème 11). Le code AFEP-MEDEF recommande d'intégrer des critères RSE dans la rémunération variable.
+
+## 5. La finance verte
+
+### Les obligations vertes et durables
+
+| Instrument | Principe |
+|---|---|
+| **Obligation verte** (*green bond*) | Les fonds levés sont **affectés** à des projets environnementaux (énergies renouvelables, rénovation énergétique, transports propres) |
+| **Obligation sociale** (*social bond*) | Fonds affectés à des projets sociaux (logement social, santé, éducation) |
+| **Obligation durable** (*sustainability bond*) | Combinaison de projets verts et sociaux |
+| **Obligation indexée sur la durabilité** (*sustainability-linked bond*) | Les fonds ne sont **pas affectés** à des projets précis : le **coupon** augmente si l'émetteur n'atteint pas des objectifs de durabilité fixés à l'avance |
+
+Les **principes des obligations vertes** de l'ICMA (association internationale des marchés de capitaux), référence de place volontaire, reposent sur quatre composantes : **utilisation des fonds**, **processus d'évaluation et de sélection** des projets, **gestion des fonds**, **reporting**. La France émet des **OAT vertes** depuis 2017.
+
+!> Dans une obligation verte, c'est l'**utilisation des fonds** qui est verte, pas nécessairement l'émetteur ; dans une obligation indexée sur la durabilité, c'est la **performance de l'émetteur** qui conditionne le coupon.
+
+### Le label Greenfin
+
+Créé par l'État en 2015 (sous le nom de label « Transition énergétique et écologique pour le climat »), le label **Greenfin** distingue les fonds qui financent la **transition écologique**. Il est réputé exigeant : il **exclut** les entreprises dont une part significative de l'activité relève des **énergies fossiles** et du **nucléaire**, et impose une part minimale d'investissement dans des « éco-activités ».
+
+## 6. La finance solidaire
+
+d> La **finance solidaire** relie des épargnants à des activités à forte **utilité sociale ou environnementale** (insertion par l'emploi, logement très social, agriculture biologique, solidarité internationale), qui acceptent un rendement financier modéré.
+
+| Élément | Contenu |
+|---|---|
+| **Agrément ESUS** (entreprise solidaire d'utilité sociale) | Créé par la loi relative à l'économie sociale et solidaire du **31 juillet 2014** ; délivré par l'administration (préfet du département) pour cinq ans aux entreprises de l'ESS qui poursuivent une utilité sociale, encadrent leurs rémunérations et ne sont pas cotées ; il ouvre l'accès à l'épargne solidaire |
+| **Fonds solidaires** | Fonds dont une partie de l'actif (historiquement **5 à 10 %**, d'où le nom de fonds « **90/10** » ; plafond porté à **15 %**, fonds « **85/15** ») est investie dans des entreprises **ESUS**, le reste étant géré de façon classique |
+| Distribution obligatoire | Un fonds solidaire doit être proposé dans le **plan d'épargne entreprise** et le **plan d'épargne retraite d'entreprise collectif** ; depuis la loi PACTE, les contrats d'assurance-vie multisupports doivent proposer au moins une unité de compte **solidaire** (ainsi qu'une unité de compte **verte** et une **ISR**) |
+| **Titres associatifs** | Obligations émises par des **associations** ; remboursables seulement à l'initiative de l'association, avec une rémunération plafonnée |
+| **Label Finansol** | Label de l'épargne **solidaire**, attribué par un comité indépendant (association FAIR) selon des critères de solidarité et de transparence |
+
+!> Ne confondez pas : le label **Finansol** concerne l'épargne **solidaire** ; le label **Greenfin** la **transition écologique** ; le label **ISR** l'investissement **responsable** en général.
+
+## 7. Le label ISR
+
+| Caractéristique | Contenu |
+|---|---|
+| Création | **2016**, label public soutenu par le ministère de l'Économie ; attribué par des organismes certificateurs accrédités |
+| Référentiel renforcé | Depuis le **1er mars 2024** (fonds déjà labellisés : mise en conformité en 2025) |
+| Sélectivité | Exclusion d'au moins **30 %** de l'univers d'investissement (contre 20 % auparavant) sur des critères ESG |
+| Exclusions | Entreprises qui développent de **nouveaux projets** d'exploration ou de production d'**énergies fossiles**, entreprises trop exposées au **charbon** et aux hydrocarbures non conventionnels, entreprises violant les normes internationales |
+| Climat | Prise en compte d'une trajectoire de transition alignée sur l'accord de Paris |
+| Transparence | Indicateurs d'impact ESG et politique d'engagement publiés |
+
+## L'essentiel
+
+> - **ESG** = Environnement, Social, Gouvernance ; **ISR** = intégrer des critères ESG à la gestion ; **RSE** = démarche de l'entreprise elle-même.
+> - **Risque de durabilité** (impact sur la **valeur** de l'investissement) ≠ **incidence négative** (impact de l'investissement sur l'**extérieur**) ; **double matérialité** = les deux.
+> - Risque climatique : **physique**, de **transition**, de **responsabilité**.
+> - Approches : intégration ESG, exclusions **normatives** / **sectorielles**, **best-in-class** (meilleurs de chaque secteur, aucun secteur exclu), **best-in-universe** (meilleurs tous secteurs), **best effort** (ceux qui progressent), thématique, **impact** (intentionnalité, mesurabilité, additionnalité), **engagement** (dialogue, vote).
+> - Indices **CTB** (−30 %, −7 %/an) et **PAB** (−50 %, −7 %/an, exclusions fossiles).
+> - **Taxonomie** : 6 objectifs ; contribution substantielle + **DNSH** + garanties sociales + critères techniques ; activités habilitantes et transitoires ; part du CA, CapEx, OpEx.
+> - **SFDR** (10 mars 2021) : art. **6** (risques), **8** (promotion E/S + bonne gouvernance), **9** (objectif durable) ; **PAI** ; transparence, pas un label ; **SFDR 2.0** : accord provisoire du **19 novembre 2026**, catégories durable / transition / ESG basics, **70 %**, pas encore applicable.
+> - Préférences de durabilité : depuis le **2 août 2022**.
+> - Noms de fonds ESG : **80 %** + exclusions PAB ou CTB.
+> - **EuGB** : **85 %** alignés taxonomie, examinateur externe **enregistré auprès de l'ESMA**, depuis le **21 décembre 2024**.
+> - Notations ESG : agrément **ESMA** depuis le **2 juillet 2026**.
+> - **CSRD** : rapport de durabilité, ESRS, double matérialité ; après Omnibus : **> 1 000 salariés et > 450 M€** de CA.
+> - Devoir de vigilance : loi française de **2017** (**5 000** salariés en France / **10 000** dans le monde) ; **CS3D** : **> 5 000** salariés et **1,5 Md€**.
+> - **Raison d'être** et **société à mission** : loi PACTE 2019.
+> - Obligation **verte** : fonds affectés ; **indexée sur la durabilité** : coupon lié aux objectifs ; principes ICMA : utilisation des fonds, sélection, gestion, reporting.
+> - **Greenfin** : transition écologique, exclut fossiles et nucléaire ; **Finansol** : solidaire ; **ISR** : sélectivité **30 %** et exclusions fossiles depuis le **1er mars 2024**.
+> - **ESUS** (loi ESS 2014) ; fonds solidaires **90/10**, désormais jusqu'à **85/15** ; fonds solidaire obligatoire en PEE et PER collectif, UC solidaire, verte et ISR en assurance-vie (PACTE) ; **titres associatifs**.
+
+## QCM d'entraînement
+
+?? [8.7] Les trois lettres ESG désignent les critères :
+a) environnementaux, sociaux et de gouvernance
+b) économiques, sociaux et géographiques
+c) éthiques, solidaires et garantis
+=a Ce sont les critères extra-financiers de l'ISR.
+
+?? [8.7] L'investissement socialement responsable consiste à :
+a) intégrer des critères extra-financiers ESG dans la sélection et la gestion des investissements, en plus des critères financiers
+b) renoncer à toute recherche de rendement financier
+c) investir uniquement dans des associations
+=a Il ne renonce pas à la performance financière.
+
+?? [8.7] La rémunération des dirigeants et l'indépendance du conseil d'administration relèvent du critère :
+a) environnemental
+b) social
+c) de gouvernance
+=c Les conditions de travail relèvent du critère social.
+
+?? [8.7] Au sens de SFDR, un risque de durabilité est :
+a) un événement environnemental, social ou de gouvernance susceptible d'avoir un impact négatif sur la valeur de l'investissement
+b) l'effet négatif d'un investissement sur l'environnement
+c) le risque de perte de label
+=a L'effet de l'investissement sur l'extérieur est une incidence négative.
+
+?? [8.7] La pollution d'une rivière par une usine dans laquelle un fonds a investi constitue, pour ce fonds :
+a) une incidence négative sur les facteurs de durabilité
+b) un risque de durabilité
+c) un risque de liquidité
+=a Le dommage est subi par l'environnement, du fait de l'investissement.
+
+?? [8.7] Le principe de double matérialité consiste à analyser :
+a) à la fois l'impact des enjeux de durabilité sur l'entreprise et l'impact de l'entreprise sur la société et l'environnement
+b) deux fois les comptes de l'entreprise
+c) uniquement les risques financiers
+=a C'est le fondement du rapport de durabilité de la CSRD.
+
+?? [8.7] La hausse du prix du carbone imposée par une nouvelle réglementation constitue un risque climatique :
+a) physique
+b) de transition
+c) de responsabilité
+=b Le risque physique résulte des événements climatiques eux-mêmes.
+
+?? [8.7] Une sécheresse qui réduit la production d'une entreprise agricole est un risque climatique :
+a) physique
+b) de transition
+c) de crédit
+=a Il découle directement des effets du changement climatique.
+
+?? [8.7] Un fonds qui sélectionne les entreprises les mieux notées sur les critères ESG au sein de chaque secteur, sans exclure de secteur, pratique une approche :
+a) best-in-class
+b) best-in-universe
+c) d'exclusion sectorielle
+=a Il peut donc détenir des entreprises de secteurs controversés, les mieux notées de leur secteur.
+
+?? [8.7] L'approche best-in-universe consiste à sélectionner :
+a) les entreprises les mieux notées tous secteurs confondus
+b) les entreprises qui progressent le plus
+c) uniquement des entreprises du secteur des énergies renouvelables
+=a Les secteurs globalement mal notés y sont sous-représentés.
+
+?? [8.7] L'approche best effort privilégie :
+a) les entreprises qui améliorent le plus leurs pratiques ESG
+b) les entreprises les mieux notées de l'univers
+c) les entreprises non cotées
+=a Elle valorise la dynamique de progrès.
+
+?? [8.7] L'exclusion des entreprises qui violent les principes du Pacte mondial des Nations unies est une exclusion :
+a) normative
+b) sectorielle
+c) géographique
+=a Elle repose sur des normes internationales ; l'exclusion sectorielle écarte des secteurs entiers.
+
+?? [8.7] L'investissement à impact se caractérise notamment par :
+a) l'intention de générer un impact positif mesurable, en plus d'un rendement financier
+b) la seule exclusion du secteur du tabac
+c) l'absence de tout objectif financier
+=a On y associe souvent l'additionnalité.
+
+?? [8.7] Voter en assemblée générale et dialoguer avec les dirigeants pour faire évoluer les pratiques d'une entreprise relève :
+a) de l'engagement actionnarial
+b) de l'exclusion normative
+c) de la gestion indicielle
+=a Le désinvestissement peut intervenir en dernier recours.
+
+?? [8.7] Un indice « accord de Paris » de l'Union (PAB) doit notamment présenter une intensité carbone inférieure à celle de son univers d'au moins :
+a) 30 %
+b) 50 %
+c) 90 %
+=b Avec une réduction d'au moins 7 % par an et des exclusions fossiles ; l'indice « transition climatique » exige 30 %.
+
+?? [8.7] Une activité alignée sur la taxonomie européenne doit notamment :
+a) contribuer substantiellement à au moins un objectif environnemental, sans causer de préjudice important aux autres, et respecter des garanties sociales minimales
+b) être exercée par une entreprise cotée
+c) être labellisée ISR
+=a Elle doit aussi respecter les critères d'examen technique.
+
+?? [8.7] Le règlement Taxonomie compte :
+a) trois objectifs environnementaux
+b) six objectifs environnementaux
+c) dix-sept objectifs environnementaux
+=b Dont l'atténuation et l'adaptation au changement climatique.
+
+?? [8.7] Le principe « DNSH » de la taxonomie signifie :
+a) ne pas causer de préjudice important aux autres objectifs environnementaux
+b) contribuer à tous les objectifs à la fois
+c) exclure toutes les entreprises industrielles
+=a *Do no significant harm*.
+
+?? [8.7] Une activité qui permet directement à d'autres activités de contribuer substantiellement à un objectif environnemental (comme la fabrication d'éoliennes) est, au sens de la taxonomie, une activité :
+a) habilitante
+b) transitoire
+c) exclue
+=a Les activités transitoires sont celles qui n'ont pas encore d'alternative bas carbone.
+
+?? [8.7] Les entreprises soumises à la taxonomie publient la part alignée de leur :
+a) chiffre d'affaires, de leurs investissements (CapEx) et de leurs dépenses d'exploitation (OpEx)
+b) capitalisation boursière uniquement
+c) effectif salarié
+=a Ce sont les trois indicateurs clés de la taxonomie.
+
+?? [8.7] La taxonomie européenne actuelle porte sur des objectifs :
+a) environnementaux uniquement
+b) sociaux uniquement
+c) environnementaux, sociaux et de gouvernance
+=a Il n'existe pas de taxonomie sociale en vigueur.
+
+?? [8.7] Le règlement SFDR s'applique depuis le :
+a) 10 mars 2021
+b) 3 janvier 2018
+c) 21 décembre 2024
+=a Le 3 janvier 2018 est l'entrée en application de MIF 2.
+
+?? [8.7] Un fonds qui promeut des caractéristiques environnementales ou sociales, sans avoir d'objectif d'investissement durable, relève de l'article :
+a) 6 de SFDR
+b) 8 de SFDR
+c) 9 de SFDR
+=b L'article 9 vise les produits ayant un objectif d'investissement durable.
+
+?? [8.7] Un fonds classé « article 9 » SFDR :
+a) a un objectif d'investissement durable
+b) se contente d'intégrer les risques de durabilité
+c) est obligatoirement labellisé ISR
+=a Il doit justifier de cet objectif dans sa documentation.
+
+?? [8.7] Pour un fonds classé « article 8 », les entreprises dans lesquelles il investit doivent :
+a) appliquer de bonnes pratiques de gouvernance
+b) être toutes alignées sur la taxonomie
+c) être cotées en France
+=a C'est une condition posée par SFDR.
+
+?? [8.7] La classification « article 8 » ou « article 9 » de SFDR :
+a) est un label garantissant un niveau minimal de durabilité
+b) relève d'une obligation de transparence et ne constitue pas un label
+c) est attribuée par l'AMF après audit
+=b C'est l'une des critiques qui ont conduit à la révision du règlement.
+
+?? [8.7] La révision de SFDR (« SFDR 2.0 ») ayant fait l'objet d'un accord provisoire en novembre 2026 prévoit :
+a) trois catégories de produits (durable, transition, ESG basics) avec au moins 70 % d'investissements alignés sur la stratégie revendiquée
+b) la suppression de toute obligation de transparence
+c) une application immédiate dès janvier 2027
+=a Le texte doit encore être adopté et ne s'appliquera qu'environ deux ans après sa publication.
+
+?? [8.7] Les principales incidences négatives (PAI) publiées au titre de SFDR portent notamment sur :
+a) les émissions de gaz à effet de serre, la biodiversité, l'eau et des questions sociales
+b) les frais de gestion
+c) la performance financière passée
+=a Elles sont mesurées par des indicateurs normalisés.
+
+?? [8.7] Selon les orientations de l'ESMA, un fonds dont le nom comporte le terme « durable » doit notamment :
+a) investir au moins 80 % de ses actifs conformément à cette caractéristique et appliquer les exclusions des indices accord de Paris
+b) être investi à 100 % en obligations vertes
+c) être agréé par la Commission européenne
+=a Il doit en outre investir de manière significative dans des investissements durables.
+
+?? [8.7] L'écoblanchiment (greenwashing) consiste à :
+a) présenter un produit comme plus durable qu'il ne l'est réellement
+b) investir uniquement dans des entreprises vertes
+c) vendre des obligations vertes
+=a Les orientations de l'ESMA et la doctrine de l'AMF visent à le prévenir.
+
+?? [8.7] Une obligation verte européenne (EuGB) doit affecter à des activités alignées sur la taxonomie au moins :
+a) 50 % des fonds levés
+b) 85 % des fonds levés
+c) 100 % des fonds levés
+=b La norme est volontaire et applicable depuis le 21 décembre 2024.
+
+?? [8.7] Les examinateurs externes des obligations vertes européennes sont :
+a) enregistrés et supervisés par l'ESMA
+b) désignés par la BCE
+c) les commissaires aux comptes de l'émetteur obligatoirement
+=a Ils vérifient la conformité avant l'émission et après l'allocation des fonds.
+
+?? [8.7] Dans une obligation indexée sur la durabilité (sustainability-linked bond) :
+a) les fonds sont affectés à des projets verts précis
+b) le coupon dépend de l'atteinte par l'émetteur d'objectifs de durabilité fixés à l'avance
+c) le capital est garanti par l'État
+=b Dans une obligation verte, c'est l'utilisation des fonds qui est encadrée.
+
+?? [8.7] Les principes des obligations vertes de l'ICMA reposent notamment sur :
+a) l'utilisation des fonds, le processus de sélection des projets, la gestion des fonds et le reporting
+b) la garantie de l'État
+c) une notation AAA obligatoire
+=a Ce sont des lignes directrices volontaires de place.
+
+?? [8.7] Depuis le 2 juillet 2026, les fournisseurs de notations ESG opérant dans l'Union doivent :
+a) être agréés par l'ESMA
+b) être agréés par l'AMF uniquement
+c) être cotés en bourse
+=a Règlement (UE) 2024/3005.
+
+?? [8.7] La CSRD a remplacé :
+a) la déclaration de performance extra-financière par un rapport de durabilité fondé sur la double matérialité
+b) le prospectus
+c) le document d'informations clés
+=a Le rapport est établi selon les normes ESRS et vérifié.
+
+?? [8.7] Depuis la directive Omnibus I de 2026, la CSRD vise les entreprises qui comptent :
+a) plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net
+b) plus de 50 salariés
+c) plus de 10 000 salariés uniquement
+=a Les deux conditions sont cumulatives.
+
+?? [8.7] La loi française de 2017 sur le devoir de vigilance impose un plan de vigilance aux sociétés employant au moins :
+a) 5 000 salariés en France ou 10 000 dans le monde, avec leurs filiales
+b) 50 salariés
+c) 500 salariés
+=a La directive européenne CS3D vise, après Omnibus I, les entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires.
+
+?? [8.7] La possibilité pour une société d'inscrire une raison d'être dans ses statuts et d'adopter le statut de société à mission résulte :
+a) de la loi PACTE de 2019
+b) de la loi Sapin 2 de 2016
+c) du règlement SFDR
+=a La société à mission dispose d'un comité de mission et d'un contrôle par un organisme tiers indépendant.
+
+?? [8.7] Le label Greenfin :
+a) distingue les fonds qui financent la transition écologique et exclut notamment les énergies fossiles et le nucléaire
+b) distingue l'épargne solidaire
+c) est attribué par l'ESMA
+=a Finansol distingue l'épargne solidaire.
+
+?? [8.7] Depuis le 1er mars 2024, le label ISR exige notamment :
+a) l'exclusion d'au moins 30 % de l'univers d'investissement et l'exclusion des entreprises développant de nouveaux projets fossiles
+b) un investissement à 100 % en obligations vertes
+c) une garantie du capital
+=a La sélectivité était auparavant de 20 %.
+
+?? [8.7] L'agrément ESUS est délivré :
+a) aux entreprises de l'économie sociale et solidaire poursuivant une utilité sociale
+b) aux sociétés cotées du CAC 40
+c) aux fonds monétaires
+=a Il a été créé par la loi relative à l'économie sociale et solidaire de 2014.
+
+?? [8.7] Un fonds solidaire dit « 90/10 » investit :
+a) entre 5 et 10 % de son actif dans des entreprises solidaires agréées ESUS, le reste étant géré de façon classique
+b) 90 % de son actif dans des associations
+c) 10 % de son actif en obligations d'État
+=a Le plafond de la poche solidaire a été porté à 15 % (fonds « 85/15 »).
+
+?? [8.7] Depuis la loi PACTE, un contrat d'assurance-vie multisupport doit proposer au moins :
+a) une unité de compte solidaire, une unité de compte verte et une unité de compte ISR
+b) un fonds en euros garanti à 100 % uniquement
+c) une unité de compte investie en crypto-actifs
+=a Les plans d'épargne entreprise et les PER d'entreprise collectifs doivent aussi proposer un fonds solidaire.
+
+?? [8.7] Les titres associatifs sont :
+a) des obligations émises par des associations, remboursables à l'initiative de l'association, à la rémunération plafonnée
+b) des actions d'associations cotées
+c) des parts de fonds monétaires
+=a Ils permettent aux associations de renforcer leurs fonds propres.
+
+?? [8.7] Le label Finansol distingue :
+a) les produits d'épargne solidaire
+b) les fonds indiciels
+c) les obligations d'État
+=a Il est attribué par un comité indépendant selon des critères de solidarité et de transparence.
