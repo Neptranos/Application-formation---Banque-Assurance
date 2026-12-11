@@ -219,163 +219,163 @@ i> Un fonds détient 9,2 % du capital d'une société cotée sur Euronext Paris.
 
 ## QCM d'entraînement
 
-?? [A] Pour qu'une information soit privilégiée, elle doit notamment :
+?? [4] Pour qu'une information soit privilégiée, elle doit notamment :
 a) être précise, non publique et susceptible d'influencer sensiblement le cours
 b) avoir été publiée par l'émetteur
 c) permettre de savoir avec certitude si le cours montera ou baissera
 =a Il n'est pas nécessaire de connaître le sens de la variation du cours.
 
-?? [A] Le critère de l'influence sensible sur le cours s'apprécie au regard :
+?? [4] Le critère de l'influence sensible sur le cours s'apprécie au regard :
 a) de la variation effectivement constatée le lendemain
 b) de l'usage qu'en ferait un investisseur raisonnable pour fonder sa décision
 c) de l'avis de l'émetteur
 =b C'est le test de l'investisseur raisonnable.
 
-?? [A] Le règlement MAR s'applique à une opération de gré à gré sur un dérivé dont le sous-jacent est une action cotée sur Euronext Paris :
+?? [4] Le règlement MAR s'applique à une opération de gré à gré sur un dérivé dont le sous-jacent est une action cotée sur Euronext Paris :
 a) non, car l'opération n'a pas lieu sur un marché
 b) oui, MAR couvre les instruments dont le prix dépend d'instruments cotés, quel que soit le lieu de la transaction
 c) seulement si le montant dépasse 1 million d'euros
 =b Le lieu de la transaction est indifférent.
 
-?? [A] L'annulation d'un ordre de bourse, décidée grâce à une information privilégiée obtenue après la passation de l'ordre :
+?? [4] L'annulation d'un ordre de bourse, décidée grâce à une information privilégiée obtenue après la passation de l'ordre :
 a) est toujours licite
 b) peut constituer une opération d'initié
 c) n'est visée que si l'ordre portait sur plus de 5 % du capital
 =b MAR vise expressément l'annulation ou la modification d'un ordre.
 
-?? [A] Peut être qualifiée d'initiée :
+?? [4] Peut être qualifiée d'initiée :
 a) seulement un dirigeant de l'émetteur
 b) toute personne qui détient une information privilégiée et sait ou devrait savoir qu'elle l'est
 c) seulement un professionnel de la finance
 =b Y compris une personne qui l'a obtenue de façon fortuite.
 
-?? [A] Un dirigeant qui confie à un ami, au cours d'un dîner, que sa société va être rachetée, sans que l'ami n'achète de titres :
+?? [4] Un dirigeant qui confie à un ami, au cours d'un dîner, que sa société va être rachetée, sans que l'ami n'achète de titres :
 a) ne commet aucun manquement puisque l'ami n'a rien acheté
 b) commet une divulgation illicite d'information privilégiée
 c) commet une manipulation de marché
 =b La divulgation est sanctionnée même si l'information n'est pas utilisée.
 
-?? [A] La communication d'une information privilégiée à l'avocat qui prépare l'opération concernée :
+?? [4] La communication d'une information privilégiée à l'avocat qui prépare l'opération concernée :
 a) est une divulgation illicite
 b) est licite, car elle a lieu dans le cadre normal de l'exercice d'une profession
 c) doit être autorisée par l'AMF
 =b L'avocat est inscrit sur la liste d'initiés.
 
-?? [A] Passer de nombreux ordres d'achat sans intention de les exécuter, pour faire croire à une forte demande, puis les annuler, est :
+?? [4] Passer de nombreux ordres d'achat sans intention de les exécuter, pour faire croire à une forte demande, puis les annuler, est :
 a) une pratique de marché admise
 b) une manipulation de marché
 c) une opération d'initié
 =b On parle de *spoofing* ou de *layering*.
 
-?? [A] Un internaute qui diffuse sur un forum une fausse information sur une société cotée, sans acheter ni vendre de titres :
+?? [4] Un internaute qui diffuse sur un forum une fausse information sur une société cotée, sans acheter ni vendre de titres :
 a) ne commet aucun abus puisqu'il n'a pas opéré
 b) peut commettre une manipulation de marché par diffusion d'informations fausses ou trompeuses
 c) commet une opération d'initié
 =b Aucune transaction n'est nécessaire.
 
-?? [A] Acheter massivement une action quelques minutes avant la clôture pour en fixer artificiellement le cours de clôture est :
+?? [4] Acheter massivement une action quelques minutes avant la clôture pour en fixer artificiellement le cours de clôture est :
 a) du *marking the close*, une manipulation de marché
 b) un contrat de liquidité
 c) une opération de stabilisation
 =a Il s'agit de fixer le cours à un niveau artificiel.
 
-?? [A] En France, le contrat de liquidité conclu entre un émetteur et un prestataire est :
+?? [4] En France, le contrat de liquidité conclu entre un émetteur et un prestataire est :
 a) interdit
 b) une pratique de marché admise par l'AMF
 c) une opération d'initié par nature
 =b Il bénéficie d'une présomption de légitimité s'il respecte les conditions fixées.
 
-?? [A] Un programme de rachat d'actions bénéficie de la présomption de légitimité prévue par MAR :
+?? [4] Un programme de rachat d'actions bénéficie de la présomption de légitimité prévue par MAR :
 a) dans tous les cas
 b) seulement s'il respecte toutes les conditions, notamment de prix et de volume
 c) seulement s'il est réalisé hors marché
 =b Le dépassement des limites fait perdre la protection.
 
-?? [A] Un sondage de marché (market sounding) est licite :
+?? [4] Un sondage de marché (market sounding) est licite :
 a) si la procédure prévue par MAR est respectée : consentement, enregistrement des échanges, information sur la fin du caractère privilégié
 b) en toutes circonstances
 c) jamais
 =a Il permet de tester l'intérêt d'investisseurs avant une opération.
 
-?? [A] Un émetteur doit rendre publique une information privilégiée qui le concerne directement :
+?? [4] Un émetteur doit rendre publique une information privilégiée qui le concerne directement :
 a) dès que possible
 b) dans un délai d'un mois
 c) lors de la prochaine assemblée générale
 =a Sauf différé justifié.
 
-?? [A] Parmi ces conditions, laquelle est exigée pour différer la publication d'une information privilégiée ?
+?? [4] Parmi ces conditions, laquelle est exigée pour différer la publication d'une information privilégiée ?
 a) l'accord préalable de l'AMF
 b) la capacité de l'émetteur à assurer la confidentialité de l'information
 c) l'accord des principaux actionnaires
 =b L'AMF est informée du différé au moment de la publication, pas avant.
 
-?? [A] Si une rumeur précise montre que la confidentialité d'une information dont la publication a été différée n'est plus assurée, l'émetteur doit :
+?? [4] Si une rumeur précise montre que la confidentialité d'une information dont la publication a été différée n'est plus assurée, l'émetteur doit :
 a) maintenir le différé
 b) publier l'information immédiatement
 c) démentir la rumeur
 =b La condition de confidentialité n'est plus remplie.
 
-?? [A] Les listes d'initiés doivent être conservées au moins :
+?? [4] Les listes d'initiés doivent être conservées au moins :
 a) 1 an
 b) 5 ans
 c) 10 ans
 =b Elles sont transmises à l'AMF sur demande.
 
-?? [A] Un dirigeant d'une société cotée doit déclarer ses opérations sur les titres de la société :
+?? [4] Un dirigeant d'une société cotée doit déclarer ses opérations sur les titres de la société :
 a) dans les 3 jours ouvrés, au-delà d'un montant cumulé de 20 000 € sur l'année civile
 b) dans les 15 jours, quel que soit le montant
 c) une fois par an, dans le rapport annuel
 =a Le seuil a été relevé de 5 000 € à 20 000 € par le Listing Act.
 
-?? [A] La période d'interdiction (closed period) précède la publication des rapports financiers annuels et intermédiaires de :
+?? [4] La période d'interdiction (closed period) précède la publication des rapports financiers annuels et intermédiaires de :
 a) 15 jours calendaires
 b) 30 jours calendaires
 c) 60 jours calendaires
 =b Elle s'applique même au dirigeant qui ne détient aucune information privilégiée.
 
-?? [A] La conjointe d'un dirigeant d'une société cotée qui achète des actions de cette société :
+?? [4] La conjointe d'un dirigeant d'une société cotée qui achète des actions de cette société :
 a) n'a aucune déclaration à faire
 b) doit déclarer son opération en tant que personne étroitement liée, au-delà du seuil applicable
 c) doit obtenir l'autorisation de l'AMF
 =b Les personnes étroitement liées aux dirigeants sont soumises à la même obligation.
 
-?? [A] Un prestataire qui suspecte qu'un ordre de son client, finalement annulé, pourrait constituer une manipulation de marché doit :
+?? [4] Un prestataire qui suspecte qu'un ordre de son client, finalement annulé, pourrait constituer une manipulation de marché doit :
 a) ne rien faire, puisque l'ordre n'a pas été exécuté
 b) déclarer sans délai l'ordre suspect à l'AMF (STOR)
 c) en informer le client
 =b La STOR couvre aussi les ordres non exécutés et reste confidentielle.
 
-?? [A] La déclaration d'ordres et de transactions suspects d'abus de marché est adressée :
+?? [4] La déclaration d'ordres et de transactions suspects d'abus de marché est adressée :
 a) à Tracfin
 b) à l'AMF
 c) à Euronext
 =b Tracfin reçoit les déclarations de soupçon de blanchiment.
 
-?? [A] Une opération d'initié est punie pénalement au maximum de :
+?? [4] Une opération d'initié est punie pénalement au maximum de :
 a) 2 ans d'emprisonnement et 1,5 million d'euros d'amende
 b) 5 ans d'emprisonnement et 100 millions d'euros d'amende, pouvant être porté au décuple de l'avantage retiré
 c) 10 ans d'emprisonnement et 750 000 € d'amende
 =b La sanction administrative peut aussi atteindre 100 M€ ou dix fois l'avantage.
 
-?? [A] Depuis la loi du 21 juin 2016, une personne soupçonnée d'opération d'initié :
+?? [4] Depuis la loi du 21 juin 2016, une personne soupçonnée d'opération d'initié :
 a) peut être sanctionnée par l'AMF puis condamnée pénalement pour les mêmes faits
 b) ne peut être poursuivie que par une seule voie, administrative ou pénale, choisie après concertation entre l'AMF et le PNF
 c) ne peut plus être poursuivie pénalement
 =b C'est le mécanisme d'aiguillage.
 
-?? [C] Un investisseur qui franchit à la hausse le seuil de 10 % du capital d'une société cotée sur Euronext Paris doit le déclarer à la société et à l'AMF :
+?? [12.2] Un investisseur qui franchit à la hausse le seuil de 10 % du capital d'une société cotée sur Euronext Paris doit le déclarer à la société et à l'AMF :
 a) le jour même
 b) avant la clôture du 4e jour de négociation suivant le franchissement
 c) dans le mois
 =b Il doit aussi déclarer ses intentions pour les six mois à venir.
 
-?? [C] La déclaration d'intention doit être faite lors du franchissement des seuils de :
+?? [12.2] La déclaration d'intention doit être faite lors du franchissement des seuils de :
 a) 5 % et 50 %
 b) 10 %, 15 %, 20 % et 25 %
 c) 33,33 % et 66,67 %
 =b Elle porte sur les six mois à venir.
 
-?? [C] Le défaut de déclaration d'un franchissement de seuil légal est notamment sanctionné par :
+?? [12.2] Le défaut de déclaration d'un franchissement de seuil légal est notamment sanctionné par :
 a) la nullité des achats
 b) la privation des droits de vote excédant la fraction non déclarée pendant deux ans
 c) la radiation de la société de la cote

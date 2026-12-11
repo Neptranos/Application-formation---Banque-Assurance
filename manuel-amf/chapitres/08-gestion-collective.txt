@@ -308,241 +308,241 @@ Les **orientations de l'ESMA sur les noms de fonds** utilisant des termes ESG ou
 
 ## QCM d'entraînement
 
-?? [C] Un OPCVM est régi par :
+?? [8.5] Un OPCVM est régi par :
 a) la directive AIFM
 b) la directive UCITS
 c) le règlement MiCA
 =b Les FIA relèvent de la directive AIFM.
 
-?? [C] Un fonds qui n'est pas un OPCVM est :
+?? [8.5] Un fonds qui n'est pas un OPCVM est :
 a) un FIA
 b) un fonds interdit
 c) un produit structuré
 =a Tout OPC non coordonné est un fonds d'investissement alternatif.
 
-?? [C] La directive AIFM encadre principalement :
+?? [8.4] La directive AIFM encadre principalement :
 a) le gestionnaire du fonds
 b) les seuls actifs éligibles
 c) la fiscalité des porteurs
 =a La directive UCITS encadre surtout le produit.
 
-?? [C] Un OPCVM doit permettre le rachat de ses parts au moins :
+?? [8.2.1] Un OPCVM doit permettre le rachat de ses parts au moins :
 a) une fois par an
 b) deux fois par mois
 c) une fois par trimestre
 =b En pratique, la plupart sont quotidiens.
 
-?? [C] Le souscripteur d'une SICAV est :
+?? [8.5] Le souscripteur d'une SICAV est :
 a) un actionnaire disposant d'un droit de vote en assemblée générale
 b) un porteur de parts sans droit de vote
 c) un créancier de la société de gestion
 =a La SICAV est une société.
 
-?? [C] Un FCP :
+?? [8.5] Un FCP :
 a) est une société anonyme
 b) est une copropriété d'instruments financiers sans personnalité morale
 c) est obligatoirement un FIA
 =b La société de gestion agit au nom des porteurs.
 
-?? [C] Les parts de capitalisation d'un OPC :
+?? [8.5] Les parts de capitalisation d'un OPC :
 a) versent chaque année leurs revenus aux porteurs
 b) réinvestissent les revenus, qui viennent augmenter la valeur liquidative
 c) ne peuvent pas être rachetées
 =b Les parts de distribution versent les revenus.
 
-?? [C] Un FCPI doit investir au moins :
+?? [8.5] Un FCPI doit investir au moins :
 a) 50 % dans des PME innovantes
 b) 70 % dans des PME innovantes
 c) 90 % dans des PME innovantes
 =b Le FCPR doit investir au moins 50 % en titres non cotés.
 
-?? [C] Un OPCI doit détenir au moins :
+?? [8.5] Un OPCI doit détenir au moins :
 a) 60 % d'actifs immobiliers
 b) 90 % d'actifs immobiliers
 c) 30 % d'actifs immobiliers
 =a Il détient aussi une poche de liquidités.
 
-?? [C] Les parts de SCPI présentent notamment :
+?? [8.5] Les parts de SCPI présentent notamment :
 a) une liquidité quotidienne garantie
 b) une liquidité réduite et des frais d'entrée élevés
 c) une garantie du capital
 =b Elles sont destinées à un placement de long terme.
 
-?? [C] Un fonds monétaire :
+?? [8.5] Un fonds monétaire :
 a) est garanti comme un dépôt bancaire
 b) investit dans des instruments du marché monétaire à court terme et n'est pas garanti
 c) est réservé aux banques
 =b Son rendement suit les taux monétaires.
 
-?? [C] Un ETF à réplication synthétique :
+?? [8.5] Un ETF à réplication synthétique :
 a) détient toutes les valeurs de l'indice
 b) obtient la performance de l'indice grâce à un swap, d'où un risque de contrepartie
 c) n'est pas coté
 =b Le risque de contrepartie est plafonné à 10 % de l'actif pour un OPCVM.
 
-?? [C] Les parts d'un ETF :
+?? [8.5] Les parts d'un ETF :
 a) se négocient en bourse tout au long de la séance
 b) ne peuvent être rachetées qu'une fois par mois
 c) sont réservées aux investisseurs professionnels
 =a Des teneurs de marché assurent la liquidité.
 
-?? [C] Le dépositaire d'un OPC :
+?? [8.1] Le dépositaire d'un OPC :
 a) prend les décisions d'investissement
 b) conserve les actifs et contrôle la régularité des décisions de la société de gestion
 c) certifie les comptes du fonds
 =b La certification revient au commissaire aux comptes.
 
-?? [C] Le dépositaire d'un OPCVM doit être :
+?? [8.1] Le dépositaire d'un OPCVM doit être :
 a) la société de gestion elle-même
 b) distinct et indépendant de la société de gestion
 c) l'AMF
 =b Il est responsable de la restitution des instruments conservés.
 
-?? [C] Les comptes d'un OPC sont certifiés par :
+?? [8.1] Les comptes d'un OPC sont certifiés par :
 a) le dépositaire
 b) le commissaire aux comptes
 c) le centralisateur
 =b Il contrôle aussi la composition de l'actif.
 
-?? [C] Un fonds a un actif de 61 M€, des dettes de 1 M€ et 500 000 parts. Sa valeur liquidative est de :
+?? [7.8] Un fonds a un actif de 61 M€, des dettes de 1 M€ et 500 000 parts. Sa valeur liquidative est de :
 a) 122 €
 b) 120 €
 c) 12 €
 =b (61 − 1) / 0,5 = 120 €.
 
-?? [C] Les ordres de souscription et de rachat de parts d'OPC sont exécutés :
+?? [7.8] Les ordres de souscription et de rachat de parts d'OPC sont exécutés :
 a) à cours connu
 b) à cours inconnu, sur la prochaine valeur liquidative
 c) au cours choisi par le client
 =b Cette règle évite le market timing.
 
-?? [C] Un droit d'entrée « acquis au fonds » :
+?? [7.8] Un droit d'entrée « acquis au fonds » :
 a) rémunère le distributeur
 b) bénéficie aux porteurs existants en couvrant les coûts d'investissement des sommes nouvelles
 c) est reversé à l'AMF
 =b Les droits non acquis rémunèrent la société de gestion ou le distributeur.
 
-?? [C] Selon la règle « 5/10/40 », un OPCVM :
+?? [8.2.1] Selon la règle « 5/10/40 », un OPCVM :
 a) peut détenir jusqu'à 10 % d'un même émetteur si les lignes dépassant 5 % ne représentent pas plus de 40 % de l'actif
 b) doit détenir au moins 40 émetteurs
 c) ne peut investir plus de 5 % en actions
 =a C'est la règle de diversification de base.
 
-?? [C] Un OPCVM peut investir jusqu'à 100 % de son actif en titres d'un même État à condition notamment de détenir :
+?? [8.2.1] Un OPCVM peut investir jusqu'à 100 % de son actif en titres d'un même État à condition notamment de détenir :
 a) au moins deux émissions
 b) au moins six émissions différentes, aucune ne dépassant 30 % de l'actif
 c) une seule émission notée AAA
 =b Sinon, la limite est de 35 %.
 
-?? [C] Un OPCVM détient six lignes de 7 % chacune (soit 42 % de l'actif) et le reste en lignes inférieures à 5 %. Il :
+?? [8.2.1] Un OPCVM détient six lignes de 7 % chacune (soit 42 % de l'actif) et le reste en lignes inférieures à 5 %. Il :
 a) respecte la règle des 5/10/40
 b) ne respecte pas la règle des 5/10/40
 c) n'est soumis à aucune règle
 =b Les lignes de plus de 5 % dépassent ensemble 40 %.
 
-?? [C] Le plafonnement des rachats (gate) consiste à :
+?? [8.2.1] Le plafonnement des rachats (gate) consiste à :
 a) suspendre définitivement le fonds
 b) n'exécuter qu'une partie des rachats lorsque les demandes dépassent un seuil, le reste étant reporté
 c) refuser les souscriptions
 =b C'est un outil de gestion de la liquidité.
 
-?? [C] Le swing pricing consiste à :
+?? [8.2.1] Le swing pricing consiste à :
 a) ajuster la valeur liquidative pour faire supporter les coûts de mouvement aux investisseurs entrants ou sortants
 b) changer de dépositaire
 c) modifier la stratégie d'investissement
 =a Il protège les porteurs qui restent dans le fonds.
 
-?? [C] Depuis la directive (UE) 2024/927, les fonds ouverts doivent sélectionner au moins :
+?? [8.4] Depuis la directive (UE) 2024/927, les fonds ouverts doivent sélectionner au moins :
 a) un outil de gestion de la liquidité
 b) deux outils de gestion de la liquidité
 c) cinq outils de gestion de la liquidité
 =b En plus de la possibilité de suspendre les rachats.
 
-?? [A] En gestion sous mandat, le relevé périodique est adressé au client au moins :
+?? [8.4] En gestion sous mandat, le relevé périodique est adressé au client au moins :
 a) chaque mois
 b) chaque trimestre
 c) chaque année
 =b Il est complété par l'alerte en cas de baisse de 10 %.
 
-?? [A] En gestion sous mandat, les rétrocessions versées par des sociétés de gestion :
+?? [8.4] En gestion sous mandat, les rétrocessions versées par des sociétés de gestion :
 a) peuvent être conservées si le client en est informé
 b) doivent être reversées au client, sauf avantages non monétaires mineurs
 c) sont versées à l'AMF
 =b Même règle que pour le conseil indépendant.
 
-?? [C] Les sommes investies dans un plan d'épargne entreprise sont en principe bloquées :
+?? [8.5] Les sommes investies dans un plan d'épargne entreprise sont en principe bloquées :
 a) 2 ans
 b) 5 ans
 c) jusqu'à la retraite
 =b Sauf cas de déblocage anticipé prévus par la loi.
 
-?? [C] Un FCPE est doté :
+?? [8.5] Un FCPE est doté :
 a) d'un conseil de surveillance comprenant des représentants des salariés porteurs de parts
 b) d'une assemblée générale d'actionnaires
 c) d'un médiateur propre
 =a Il examine la gestion et exerce, le cas échéant, les droits de vote.
 
-?? [C] Une gestion « top-down » :
+?? [8.6] Une gestion « top-down » :
 a) part de l'analyse des entreprises, titre par titre
 b) part de l'analyse macroéconomique pour choisir zones et secteurs, puis les titres
 c) réplique un indice
 =b La gestion bottom-up part des entreprises.
 
-?? [C] Un fonds réalise 10 % avec une volatilité de 16 %, le taux sans risque étant de 2 %. Son ratio de Sharpe est de :
+?? [8.2.2] Un fonds réalise 10 % avec une volatilité de 16 %, le taux sans risque étant de 2 %. Son ratio de Sharpe est de :
 a) 0,5
 b) 0,625
 c) 8
 =a (10 − 2) / 16 = 0,5.
 
-?? [C] Une faible tracking error caractérise :
+?? [8.2.2] Une faible tracking error caractérise :
 a) un fonds de gestion alternative
 b) un fonds indiciel
 c) un FCPR
 =b L'écart de suivi mesure la proximité avec l'indice.
 
-?? [C] Le ratio d'information rapporte :
+?? [8.2.2] Le ratio d'information rapporte :
 a) la surperformance par rapport à l'indice à la tracking error
 b) le rendement à la volatilité totale
 c) les frais à la performance
 =a Il mesure la régularité de la surperformance.
 
-?? [C] Un fonds classé « article 8 » au sens de SFDR :
+?? [8.7] Un fonds classé « article 8 » au sens de SFDR :
 a) a un objectif d'investissement durable
 b) promeut des caractéristiques environnementales ou sociales
 c) ne prend pas en compte la durabilité
 =b L'article 9 correspond à l'objectif d'investissement durable.
 
-?? [C] Le règlement SFDR est :
+?? [8.7] Le règlement SFDR est :
 a) un label de qualité environnementale
 b) un règlement de transparence en matière de durabilité
 c) une norme comptable
 =b « Article 8 » ou « article 9 » ne constituent pas des labels.
 
-?? [C] Le principe « DNSH » de la taxonomie européenne signifie :
+?? [8.7] Le principe « DNSH » de la taxonomie européenne signifie :
 a) contribuer à tous les objectifs environnementaux
 b) ne pas causer de préjudice important aux autres objectifs environnementaux
 c) exclure toutes les entreprises industrielles
 =b *Do no significant harm*.
 
-?? [C] Le règlement Taxonomie compte :
+?? [8.7] Le règlement Taxonomie compte :
 a) trois objectifs environnementaux
 b) six objectifs environnementaux
 c) dix-sept objectifs
 =b Dont l'atténuation et l'adaptation au changement climatique.
 
-?? [C] Depuis le 1er mars 2024, le label ISR exige notamment :
+?? [8.7] Depuis le 1er mars 2024, le label ISR exige notamment :
 a) une sélectivité portant sur 30 % de l'univers d'investissement et des exclusions dans les énergies fossiles
 b) un investissement à 100 % en obligations vertes
 c) une garantie du capital
 =a La sélectivité était auparavant de 20 %.
 
-?? [C] Le label Greenfin :
+?? [8.7] Le label Greenfin :
 a) exclut notamment les entreprises des secteurs des énergies fossiles et du nucléaire
 b) concerne l'épargne solidaire
 c) est délivré par l'ESMA
 =a Finansol concerne l'épargne solidaire.
 
-?? [C] Selon les orientations de l'ESMA, un fonds dont le nom contient un terme lié à la durabilité doit investir conformément à ces caractéristiques au moins :
+?? [8.7] Selon les orientations de l'ESMA, un fonds dont le nom contient un terme lié à la durabilité doit investir conformément à ces caractéristiques au moins :
 a) 50 % de ses actifs
 b) 80 % de ses actifs
 c) 100 % de ses actifs

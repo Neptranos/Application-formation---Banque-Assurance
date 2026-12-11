@@ -183,169 +183,169 @@ Ces opérations sont déclarées à des **référentiels centraux** en applicati
 
 ## QCM d'entraînement
 
-?? [C] La séparation entre front office et back office a pour objectif principal :
+?? [10.2] La séparation entre front office et back office a pour objectif principal :
 a) d'empêcher celui qui négocie d'enregistrer ou de modifier lui-même ses opérations
 b) de réduire les frais de courtage
 c) d'accélérer le règlement-livraison
 =a C'est un principe fondamental de contrôle interne.
 
-?? [C] Le mécanisme par lequel la chambre de compensation devient l'acheteur de tout vendeur et le vendeur de tout acheteur est :
+?? [10.2] Le mécanisme par lequel la chambre de compensation devient l'acheteur de tout vendeur et le vendeur de tout acheteur est :
 a) la novation
 b) la dématérialisation
 c) la ségrégation
 =a Chaque membre n'est plus exposé qu'au risque de la chambre.
 
-?? [C] La compensation multilatérale (netting) permet :
+?? [10.2] La compensation multilatérale (netting) permet :
 a) de ne régler que les positions nettes de chaque participant
 b) de multiplier les flux de règlement
 c) de supprimer l'obligation de livrer
 =a Les flux de titres et d'espèces sont fortement réduits.
 
-?? [C] Les appels de marge quotidiens servent à :
+?? [10.2] Les appels de marge quotidiens servent à :
 a) couvrir les gains et pertes latents sur les positions
 b) rémunérer la chambre de compensation
 c) payer les droits de garde
 =a Ils s'ajoutent au dépôt de garantie initial.
 
-?? [C] En cas de défaillance d'un membre compensateur, la chambre utilise en premier lieu :
+?? [10.2] En cas de défaillance d'un membre compensateur, la chambre utilise en premier lieu :
 a) le fonds de défaillance des autres membres
 b) les garanties déposées par le membre défaillant
 c) des fonds publics
 =b Viennent ensuite ses fonds propres puis le fonds de défaillance mutualisé.
 
-?? [C] Les opérations sur actions et dérivés financiers d'Euronext Paris sont aujourd'hui compensées par :
+?? [10.2] Les opérations sur actions et dérivés financiers d'Euronext Paris sont aujourd'hui compensées par :
 a) LCH SA
 b) Euronext Clearing
 c) Euroclear France
 =b Depuis novembre 2023 pour les actions et septembre 2024 pour les dérivés financiers.
 
-?? [C] Le règlement EMIR impose notamment :
+?? [10.2] Le règlement EMIR impose notamment :
 a) la compensation obligatoire des dérivés de gré à gré standardisés
 b) le cycle de règlement à J+2
 c) le document d'informations clés
 =a Il impose aussi la déclaration des dérivés à des référentiels centraux.
 
-?? [C] Les contrats dérivés doivent être déclarés, selon EMIR, à :
+?? [10.2] Les contrats dérivés doivent être déclarés, selon EMIR, à :
 a) des référentiels centraux
 b) Tracfin
 c) l'ORIAS
 =a Les référentiels centraux sont supervisés par l'ESMA.
 
-?? [C] Le dépositaire central de titres français est :
+?? [10.2] Le dépositaire central de titres français est :
 a) Euronext
 b) Euroclear France
 c) la Banque de France
 =b Il s'appelait autrefois Sicovam.
 
-?? [C] La fonction « notariale » d'un dépositaire central consiste à :
+?? [10.2] La fonction « notariale » d'un dépositaire central consiste à :
 a) garantir que le nombre de titres en circulation correspond au nombre de titres émis
 b) authentifier les contrats de mariage
 c) certifier les comptes des émetteurs
 =a Il enregistre les émissions et tient les comptes des intermédiaires.
 
-?? [C] T2S est :
+?? [10.2] T2S est :
 a) une plateforme européenne de règlement-livraison exploitée par l'Eurosystème
 b) une chambre de compensation
 c) un indice boursier
 =a TARGET2-Securities règle en monnaie de banque centrale.
 
-?? [C] Le principe de livraison contre paiement (DvP) signifie que :
+?? [10.2] Le principe de livraison contre paiement (DvP) signifie que :
 a) les titres sont livrés avant le paiement
 b) la livraison des titres et le paiement sont simultanés et indissociables
 c) aucun paiement n'est nécessaire
 =b Il supprime le risque en principal.
 
-?? [C] Le cycle de règlement des actions négociées sur Euronext Paris est aujourd'hui de :
+?? [10.2] Le cycle de règlement des actions négociées sur Euronext Paris est aujourd'hui de :
 a) J+1
 b) J+2
 c) J+3
 =b Il passera à J+1 le 11 octobre 2027.
 
-?? [C] Un client vend des actions le jeudi. Avec le cycle actuel, le dénouement intervient :
+?? [10.2] Un client vend des actions le jeudi. Avec le cycle actuel, le dénouement intervient :
 a) le vendredi
 b) le lundi suivant
 c) le mardi suivant
 =b Vendredi est J+1, lundi est J+2.
 
-?? [C] Le passage de l'Union européenne au règlement à J+1 est prévu le :
+?? [10.2] Le passage de l'Union européenne au règlement à J+1 est prévu le :
 a) 28 mai 2024
 b) 11 octobre 2027
 c) 1er janvier 2030
 =b Les États-Unis y sont passés en mai 2024.
 
-?? [C] Le règlement CSDR prévoit, en cas de suspens de règlement :
+?? [10.2] Le règlement CSDR prévoit, en cas de suspens de règlement :
 a) des pénalités en espèces
 b) l'annulation automatique de l'opération
 c) une sanction pénale systématique
 =a En vigueur depuis le 1er février 2022.
 
-?? [C] Depuis la révision de CSDR, le rachat d'office (buy-in) obligatoire :
+?? [10.2] Depuis la révision de CSDR, le rachat d'office (buy-in) obligatoire :
 a) s'applique systématiquement à tout suspens
 b) est devenu un mécanisme de dernier recours
 c) a été remplacé par une interdiction de négocier
 =b Les pénalités en espèces restent la mesure principale.
 
-?? [C] Pour des actions cotées, le transfert de propriété intervient :
+?? [10.2] Pour des actions cotées, le transfert de propriété intervient :
 a) à la date de négociation
 b) lors de l'inscription au compte de l'acheteur, à la date de dénouement
 c) à la signature de l'ordre
 =b Entre-temps, l'acheteur n'a qu'un droit à livraison.
 
-?? [C] Les valeurs mobilières françaises sont dématérialisées depuis :
+?? [10.2] Les valeurs mobilières françaises sont dématérialisées depuis :
 a) 1984
 b) 1996
 c) 2007
 =a En application de la loi de finances pour 1982.
 
-?? [C] Au nominatif pur, le compte-titres de l'actionnaire est tenu par :
+?? [10.1] Au nominatif pur, le compte-titres de l'actionnaire est tenu par :
 a) son intermédiaire financier
 b) l'émetteur ou son mandataire
 c) la chambre de compensation
 =b Au nominatif administré, l'intermédiaire gère le compte.
 
-?? [C] Le mode de détention qui permet à l'émetteur de connaître ses actionnaires tout en laissant à l'intermédiaire la gestion du compte est :
+?? [10.1] Le mode de détention qui permet à l'émetteur de connaître ses actionnaires tout en laissant à l'intermédiaire la gestion du compte est :
 a) le nominatif administré
 b) le porteur
 c) le nominatif pur
 =a L'actionnaire conserve un seul interlocuteur.
 
-?? [C] Pour bénéficier du droit de vote double dans une société cotée, les actions doivent notamment être détenues :
+?? [10.1] Pour bénéficier du droit de vote double dans une société cotée, les actions doivent notamment être détenues :
 a) au porteur depuis un an
 b) au nominatif depuis au moins deux ans
 c) sur un PEA
 =b Sauf clause contraire des statuts.
 
-?? [C] La tenue de compte-conservation d'instruments financiers est :
+?? [10.1] La tenue de compte-conservation d'instruments financiers est :
 a) un service connexe aux services d'investissement
 b) un service d'investissement
 c) une activité réservée à l'AMF
 =a Elle est exercée par des établissements habilités.
 
-?? [C] Le teneur de compte-conservateur adresse chaque année à ses clients :
+?? [10.1] Le teneur de compte-conservateur adresse chaque année à ses clients :
 a) l'imprimé fiscal unique récapitulant revenus et cessions
 b) le rapport annuel de l'AMF
 c) la liste de ses autres clients
 =a Il traite aussi les opérations sur titres.
 
-?? [C] La ségrégation des avoirs des clients a pour effet que :
+?? [10.1] La ségrégation des avoirs des clients a pour effet que :
 a) les titres des clients ne peuvent pas être saisis par les créanciers du teneur de compte défaillant
 b) le teneur de compte peut utiliser librement les titres des clients
 c) les clients perdent leurs droits de vote
 =a C'est la protection fondamentale des avoirs des clients.
 
-?? [C] Une pension livrée est économiquement :
+?? [10.2] Une pension livrée est économiquement :
 a) un prêt d'espèces garanti par des titres
 b) une vente définitive de titres
 c) une option d'achat
 =a Le cédant s'engage à racheter les titres à une date et un prix fixés.
 
-?? [C] Le prêt-emprunt de titres sert notamment à :
+?? [10.2] Le prêt-emprunt de titres sert notamment à :
 a) couvrir des ventes à découvert ou éviter des suspens de livraison
 b) augmenter le capital de l'émetteur
 c) déclarer les franchissements de seuils
 =a L'emprunteur remet des garanties au prêteur.
 
-?? [C] Les opérations de financement sur titres sont déclarées à des référentiels centraux en application du règlement :
+?? [10.2] Les opérations de financement sur titres sont déclarées à des référentiels centraux en application du règlement :
 a) SFTR
 b) SFDR
 c) PRIIPs

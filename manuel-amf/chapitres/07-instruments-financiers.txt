@@ -359,301 +359,301 @@ MiCA prévoit aussi un **régime d'abus de marché** propre aux crypto-actifs (o
 
 ## QCM d'entraînement
 
-?? [C] Lequel de ces placements est un instrument financier au sens du CMF ?
+?? [7.1] Lequel de ces placements est un instrument financier au sens du CMF ?
 a) un Livret A
 b) une part de FCP
 c) un contrat d'assurance-vie
 =b Le Livret A est un dépôt, l'assurance-vie un contrat d'assurance.
 
-?? [C] Les contrats financiers sont :
+?? [7.1] Les contrats financiers sont :
 a) les instruments financiers à terme, comme les options, les futures et les swaps
 b) les contrats d'assurance-vie
 c) les conventions de compte-titres
 =a Ils forment, avec les titres financiers, la catégorie des instruments financiers.
 
-?? [C] Lequel de ces titres n'est pas un instrument financier ?
+?? [7.1] Lequel de ces titres n'est pas un instrument financier ?
 a) une obligation d'entreprise
 b) un effet de commerce
 c) une action de SICAV
 =b Les effets de commerce et les bons de caisse sont exclus des titres financiers.
 
-?? [C] Un jeton (token) qui présente les caractéristiques d'une action relève :
+?? [7.10] Un jeton (token) qui présente les caractéristiques d'une action relève :
 a) du règlement MiCA
 b) de la réglementation des instruments financiers (MIF 2)
 c) d'aucune réglementation
 =b MiCA exclut les crypto-actifs qui sont des instruments financiers.
 
-?? [C] Le dividende versé à l'actionnaire :
+?? [7.2] Le dividende versé à l'actionnaire :
 a) est garanti chaque année
 b) est décidé par l'assemblée générale et n'est jamais garanti
 c) est fixé à l'émission de l'action
 =b C'est un droit financier conditionné aux bénéfices et à la décision de l'assemblée.
 
-?? [C] Dans une société cotée, le droit de vote double est attribué de plein droit, sauf clause contraire des statuts, aux actions :
+?? [7.2] Dans une société cotée, le droit de vote double est attribué de plein droit, sauf clause contraire des statuts, aux actions :
 a) détenues au porteur depuis un an
 b) entièrement libérées et inscrites au nominatif depuis au moins deux ans au nom du même actionnaire
 c) achetées lors de l'introduction en bourse
 =b C'est l'apport de la loi Florange de 2014.
 
-?? [C] Une société cote 75 € pour un bénéfice par action de 5 €. Son PER est de :
+?? [7.2] Une société cote 75 € pour un bénéfice par action de 5 €. Son PER est de :
 a) 15
 b) 6,7
 c) 375
 =a PER = cours / BPA = 75 / 5.
 
-?? [C] Une action cote 50 € et verse un dividende de 2 €. Son rendement est de :
+?? [7.2] Une action cote 50 € et verse un dividende de 2 €. Son rendement est de :
 a) 2 %
 b) 4 %
 c) 25 %
 =b 2 / 50 = 4 %.
 
-?? [C] Une société de 40 millions d'actions cotant 25 € a une capitalisation boursière de :
+?? [7.2] Une société de 40 millions d'actions cotant 25 € a une capitalisation boursière de :
 a) 1 milliard d'euros
 b) 100 millions d'euros
 c) 1,6 milliard d'euros
 =a 40 M × 25 € = 1 000 M€.
 
-?? [C] Un PER élevé traduit en général :
+?? [7.2] Un PER élevé traduit en général :
 a) des anticipations de croissance des bénéfices
 b) une société en faillite
 c) un dividende élevé
 =a Ou une surévaluation de l'action.
 
-?? [C] En cas de liquidation d'une société, l'obligataire est remboursé :
+?? [7.3] En cas de liquidation d'une société, l'obligataire est remboursé :
 a) après les actionnaires
 b) avant les actionnaires
 c) en même temps que les actionnaires
 =b Il est créancier ; l'actionnaire est associé.
 
-?? [C] Une obligation de nominal 1 000 €, coupon annuel 5 %, cote 102 % ; 146 jours se sont écoulés depuis le dernier coupon (année de 365 jours). Le prix payé, hors frais, est de :
+?? [7.3] Une obligation de nominal 1 000 €, coupon annuel 5 %, cote 102 % ; 146 jours se sont écoulés depuis le dernier coupon (année de 365 jours). Le prix payé, hors frais, est de :
 a) 1 020 €
 b) 1 040 €
 c) 1 070 €
 =b Coupon couru = 1 000 × 5 % × 146 / 365 = 20 € ; prix = 1 020 + 20 = 1 040 €.
 
-?? [C] Le coupon couru :
+?? [7.3] Le coupon couru :
 a) est payé par l'acheteur au vendeur, en plus du prix coté
 b) est payé par le vendeur à l'acheteur
 c) est versé par l'émetteur à la date d'achat
 =a Le prix des obligations est coté pied de coupon.
 
-?? [C] Si les taux d'intérêt du marché baissent, le prix d'une obligation à taux fixe existante :
+?? [7.3] Si les taux d'intérêt du marché baissent, le prix d'une obligation à taux fixe existante :
 a) baisse
 b) monte
 c) ne varie pas
 =b Prix et taux varient en sens inverse.
 
-?? [C] Une obligation de sensibilité 4 voit les taux de marché monter de 1,5 point. Son prix varie d'environ :
+?? [7.3] Une obligation de sensibilité 4 voit les taux de marché monter de 1,5 point. Son prix varie d'environ :
 a) + 6 %
 b) − 6 %
 c) − 4 %
 =b − 4 × 1,5 = − 6 %.
 
-?? [C] La duration d'une obligation zéro coupon est :
+?? [7.3] La duration d'une obligation zéro coupon est :
 a) égale à sa maturité
 b) nulle
 c) supérieure à sa maturité
 =a Tous les flux sont versés à l'échéance.
 
-?? [C] Toutes choses égales par ailleurs, la sensibilité est la plus faible pour :
+?? [7.3] Toutes choses égales par ailleurs, la sensibilité est la plus faible pour :
 a) une obligation zéro coupon à 20 ans
 b) une obligation à taux variable
 c) une obligation à taux fixe à 30 ans
 =b Son coupon s'ajuste aux taux du marché.
 
-?? [C] Une OATi est une obligation d'État :
+?? [7.3] Une OATi est une obligation d'État :
 a) à taux variable indexé sur l'€STR
 b) indexée sur l'inflation française
 c) convertible en actions
 =b L'OAT€i est indexée sur l'inflation de la zone euro.
 
-?? [C] Une obligation remboursable en actions (ORA) :
+?? [7.3] Une obligation remboursable en actions (ORA) :
 a) est remboursée obligatoirement en actions
 b) peut être convertie au choix du porteur
 c) est toujours remboursée en espèces
 =a Elle s'apparente à du capital différé.
 
-?? [C] La dernière note de la catégorie « investment grade » chez S&P est :
+?? [7.3] La dernière note de la catégorie « investment grade » chez S&P est :
 a) A−
 b) BBB−
 c) BB+
 =b Chez Moody's, c'est Baa3.
 
-?? [C] La dégradation de la note d'un émetteur a en général pour effet :
+?? [7.3] La dégradation de la note d'un émetteur a en général pour effet :
 a) de faire baisser le prix de ses obligations
 b) de faire monter le prix de ses obligations
 c) d'augmenter le coupon des obligations déjà émises à taux fixe
 =a Le spread exigé par le marché augmente.
 
-?? [C] Un NEU CP est un titre de créance négociable d'une durée :
+?? [7.4] Un NEU CP est un titre de créance négociable d'une durée :
 a) d'un an au plus
 b) supérieure à un an
 c) indéterminée
 =a Le NEU MTN a une durée supérieure à un an.
 
-?? [C] Un contrat future se caractérise notamment par :
+?? [7.7] Un contrat future se caractérise notamment par :
 a) sa négociation de gré à gré et sur mesure
 b) sa standardisation et l'intervention d'une chambre de compensation
 c) l'absence d'engagement de l'acheteur
 =b Les positions donnent lieu à des appels de marge quotidiens.
 
-?? [C] L'acheteur d'un contrat future :
+?? [7.7] L'acheteur d'un contrat future :
 a) a le droit, mais non l'obligation, d'acheter
 b) s'engage fermement à acheter le sous-jacent au prix convenu
 c) paie une prime au vendeur
 =b Le contrat à terme est un engagement ferme pour les deux parties.
 
-?? [C] Les appels de marge sur un contrat future :
+?? [7.7] Les appels de marge sur un contrat future :
 a) matérialisent chaque jour les gains et pertes sur la position
 b) rémunèrent la chambre de compensation
 c) ne sont dus qu'à l'échéance
 =a Ils s'ajoutent au dépôt de garantie initial.
 
-?? [C] L'acheteur d'un call anticipe :
+?? [7.7] L'acheteur d'un call anticipe :
 a) une baisse du sous-jacent
 b) une hausse du sous-jacent
 c) une stabilité du sous-jacent
 =b Il a le droit d'acheter à un prix fixé.
 
-?? [C] La perte maximale de l'acheteur d'une option est :
+?? [7.7] La perte maximale de l'acheteur d'une option est :
 a) illimitée
 b) limitée à la prime payée
 c) égale au prix d'exercice
 =b C'est l'avantage de l'acheteur d'option.
 
-?? [C] La position qui présente un risque de perte théoriquement illimité est :
+?? [7.7] La position qui présente un risque de perte théoriquement illimité est :
 a) l'achat d'un call
 b) la vente d'un call non couverte
 c) l'achat d'un put
 =b Si le sous-jacent monte sans limite, la perte du vendeur aussi.
 
-?? [C] Un put de prix d'exercice 40 € alors que l'action cote 36 € est :
+?? [7.7] Un put de prix d'exercice 40 € alors que l'action cote 36 € est :
 a) dans la monnaie
 b) en dehors de la monnaie
 c) à la monnaie
 =a Sa valeur intrinsèque est de 4 €.
 
-?? [C] Un call de prix d'exercice 100 € coûte 6 €. À l'échéance, le sous-jacent vaut 103 €. L'acheteur :
+?? [7.7] Un call de prix d'exercice 100 € coûte 6 €. À l'échéance, le sous-jacent vaut 103 €. L'acheteur :
 a) exerce et réalise un résultat net de − 3 €
 b) n'exerce pas et perd 6 €
 c) exerce et gagne 3 €
 =a Il récupère 3 € de valeur intrinsèque, ce qui limite sa perte à 3 €.
 
-?? [C] Le point mort à l'échéance de l'acheteur d'un put de prix d'exercice 80 € payé 5 € est de :
+?? [7.7] Le point mort à l'échéance de l'acheteur d'un put de prix d'exercice 80 € payé 5 € est de :
 a) 85 €
 b) 75 €
 c) 80 €
 =b En dessous de 75 €, il est gagnant.
 
-?? [C] Toutes choses égales par ailleurs, une hausse de la volatilité du sous-jacent :
+?? [7.7] Toutes choses égales par ailleurs, une hausse de la volatilité du sous-jacent :
 a) fait baisser la prime des calls et des puts
 b) fait monter la prime des calls et des puts
 c) fait monter la prime des calls et baisser celle des puts
 =b L'option a plus de chances de gagner de la valeur.
 
-?? [C] La valeur temps d'une option :
+?? [7.7] La valeur temps d'une option :
 a) augmente à l'approche de l'échéance
 b) diminue avec le temps et s'annule à l'échéance
 c) est toujours égale à la valeur intrinsèque
 =b À l'échéance, la prime se réduit à la valeur intrinsèque.
 
-?? [C] Un investisseur qui détient des actions et veut se protéger contre une baisse peut :
+?? [7.7] Un investisseur qui détient des actions et veut se protéger contre une baisse peut :
 a) acheter un put sur ces actions
 b) acheter un call sur ces actions
 c) vendre un put sur ces actions
 =a L'achat de put fonctionne comme une assurance.
 
-?? [C] Dans un swap de taux d'intérêt classique :
+?? [7.7] Dans un swap de taux d'intérêt classique :
 a) les deux parties échangent le nominal au début et à la fin
 b) les parties échangent des flux d'intérêts calculés sur un nominal qui n'est pas échangé
 c) une partie verse une prime unique à l'autre
 =b Typiquement taux fixe contre taux variable.
 
-?? [C] Un credit default swap (CDS) permet :
+?? [7.7] Un credit default swap (CDS) permet :
 a) de se protéger contre le défaut d'un émetteur
 b) d'échanger deux devises
 c) de souscrire à une augmentation de capital
 =a L'acheteur de protection verse une prime périodique.
 
-?? [C] Un warrant est :
+?? [7.7] Un warrant est :
 a) une option émise par un établissement financier et cotée en bourse
 b) un contrat d'assurance
 c) une obligation d'État
 =a La perte est limitée à la mise.
 
-?? [C] Un turbo dont le sous-jacent touche la barrière désactivante :
+?? [7.7] Un turbo dont le sous-jacent touche la barrière désactivante :
 a) est remboursé avec un gain garanti
 b) est désactivé et perd tout ou presque toute sa valeur
 c) est converti en action
 =b C'est son principal risque.
 
-?? [C] Pour les clients non professionnels, les CFD sont notamment soumis à :
+?? [7.7] Pour les clients non professionnels, les CFD sont notamment soumis à :
 a) une protection contre le solde négatif et un effet de levier plafonné
 b) une garantie du capital
 c) une interdiction totale en France
 =a Les options binaires, elles, sont interdites à ces clients.
 
-?? [C] Un produit structuré « à capital garanti » :
+?? [7.5] Un produit structuré « à capital garanti » :
 a) ne comporte aucun risque
 b) garantit en général le capital à l'échéance, sous réserve de la solvabilité de l'émetteur ou du garant
 c) garantit le capital à tout moment, même en cas de sortie anticipée
 =b Avant l'échéance, la valeur de rachat peut être inférieure au capital.
 
-?? [C] Un produit structuré comporte une barrière de protection à −40 %. À l'échéance, l'indice a baissé de 50 %. L'investisseur :
+?? [7.5] Un produit structuré comporte une barrière de protection à −40 %. À l'échéance, l'indice a baissé de 50 %. L'investisseur :
 a) récupère 100 % de son capital
 b) subit la baisse de l'indice et récupère environ 50 % de son capital
 c) récupère 60 % de son capital
 =b La barrière ayant été franchie, la protection disparaît.
 
-?? [C] Dans une titrisation, l'initiateur doit conserver au moins :
+?? [7.6] Dans une titrisation, l'initiateur doit conserver au moins :
 a) 1 % du risque
 b) 5 % du risque
 c) 50 % du risque
 =b Cette règle aligne ses intérêts sur ceux des investisseurs.
 
-?? [C] Selon MiCA, un jeton qui vise à stabiliser sa valeur par référence à une seule monnaie officielle est :
+?? [7.10] Selon MiCA, un jeton qui vise à stabiliser sa valeur par référence à une seule monnaie officielle est :
 a) un jeton de monnaie électronique (EMT)
 b) un jeton se référant à un ou des actifs (ART)
 c) un NFT
 =a Il est émis par un établissement de crédit ou de monnaie électronique.
 
-?? [C] Les détenteurs de jetons de monnaie électronique (EMT) :
+?? [7.10] Les détenteurs de jetons de monnaie électronique (EMT) :
 a) reçoivent des intérêts versés par l'émetteur
 b) ne peuvent pas recevoir d'intérêts de l'émetteur et peuvent obtenir le remboursement au pair
 c) ne peuvent jamais obtenir de remboursement
 =b MiCA interdit le versement d'intérêts sur les EMT et les ART.
 
-?? [C] L'offre au public d'un crypto-actif autre qu'un EMT ou un ART suppose :
+?? [7.10] L'offre au public d'un crypto-actif autre qu'un EMT ou un ART suppose :
 a) la publication et la notification d'un livre blanc
 b) l'approbation d'un prospectus par l'AMF
 c) un agrément bancaire de l'émetteur
 =a Le livre blanc n'est pas approuvé, mais notifié.
 
-?? [C] Depuis le 1er juillet 2026, en France, la fourniture de services sur crypto-actifs nécessite :
+?? [7.10] Depuis le 1er juillet 2026, en France, la fourniture de services sur crypto-actifs nécessite :
 a) un simple enregistrement comme PSAN
 b) un agrément de PSCA au titre de MiCA (ou un passeport européen)
 c) aucune autorisation
 =b La période transitoire des PSAN a pris fin à cette date.
 
-?? [C] La perte de la clé privée d'un portefeuille de crypto-actifs auto-conservé entraîne en général :
+?? [7.10] La perte de la clé privée d'un portefeuille de crypto-actifs auto-conservé entraîne en général :
 a) un remboursement par le FGDR
 b) la perte définitive de l'accès aux crypto-actifs
 c) une restitution par la blockchain
 =b Les crypto-actifs ne bénéficient d'aucune garantie publique.
 
-?? [C] Le risque de ne pas pouvoir vendre rapidement un placement sans forte décote est le risque :
+?? [7.1] Le risque de ne pas pouvoir vendre rapidement un placement sans forte décote est le risque :
 a) de crédit
 b) de liquidité
 c) de change
 =b Il est élevé pour les petites valeurs et l'immobilier non coté.
 
-?? [C] Un titre de bêta 0,8 :
+?? [7.1] Un titre de bêta 0,8 :
 a) varie en moyenne plus que le marché
 b) varie en moyenne moins que le marché
 c) varie en sens inverse du marché
 =b Si le marché monte de 10 %, il monte en moyenne de 8 %.
 
-?? [C] Une VaR à 1 mois à 99 % de 10 000 € signifie que :
+?? [7.1] Une VaR à 1 mois à 99 % de 10 000 € signifie que :
 a) la perte sur un mois ne dépassera pas 10 000 € dans 99 % des cas
 b) le gain sur un mois atteindra 10 000 € dans 99 % des cas
 c) la perte maximale possible est de 10 000 €

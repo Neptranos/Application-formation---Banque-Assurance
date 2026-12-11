@@ -252,169 +252,169 @@ Depuis MIF 2, la **recherche** fournie aux gérants doit être payée **séparé
 
 ## QCM d'entraînement
 
-?? [A] Le principe général applicable aux prestataires de services d'investissement leur impose d'agir :
+?? [2.1] Le principe général applicable aux prestataires de services d'investissement leur impose d'agir :
 a) dans l'intérêt de leurs actionnaires en priorité
 b) d'une manière honnête, loyale et professionnelle, qui sert au mieux les intérêts des clients
 c) conformément aux seules instructions écrites du client, sans autre obligation
 =b C'est l'article L. 533-11 du CMF, transposant l'article 24 de MIF 2.
 
-?? [A] Le risque de non-conformité est :
+?? [2.1] Le risque de non-conformité est :
 a) le risque de perte liée à la baisse des marchés
 b) le risque de sanction, de perte financière significative ou d'atteinte à la réputation résultant du non-respect des règles
 c) le risque de défaut d'une contrepartie
 =b La fonction conformité est chargée de l'identifier et de le maîtriser.
 
-?? [A] La fonction conformité doit notamment être :
+?? [2.1] La fonction conformité doit notamment être :
 a) rattachée à la direction commerciale
 b) permanente, efficace et indépendante
 c) rémunérée en fonction du chiffre d'affaires des activités contrôlées
 =b Sa rémunération ne doit pas compromettre son objectivité.
 
-?? [A] Les personnes qui exercent la fonction conformité :
+?? [2.1] Les personnes qui exercent la fonction conformité :
 a) peuvent participer à la vente des produits qu'elles contrôlent
 b) ne participent pas à la fourniture des services qu'elles contrôlent
 c) doivent être des salariés de l'AMF
 =b C'est une condition de leur indépendance.
 
-?? [A] Le responsable de la conformité rend compte de ses travaux aux dirigeants :
+?? [2.1] Le responsable de la conformité rend compte de ses travaux aux dirigeants :
 a) au moins une fois par an, par un rapport écrit
 b) uniquement en cas de sanction de l'AMF
 c) tous les cinq ans
 =a Le rapport décrit les contrôles, les manquements constatés et les mesures correctrices.
 
-?? [A] La carte professionnelle de RCSI est délivrée par :
+?? [2.1] La carte professionnelle de RCSI est délivrée par :
 a) l'employeur
 b) l'AMF, à la demande de l'établissement
 c) l'ACPR
 =b Il en va de même pour le RCCI des sociétés de gestion.
 
-?? [A] Le RCCI est le responsable de la conformité :
+?? [2.1] Le RCCI est le responsable de la conformité :
 a) des banques
 b) des sociétés de gestion de portefeuille
 c) des entreprises d'assurance
 =b Dans les PSI (banques, entreprises d'investissement), on parle de RCSI.
 
-?? [A] Le contrôle périodique (troisième niveau) est réalisé par :
+?? [2.1] Le contrôle périodique (troisième niveau) est réalisé par :
 a) les opérationnels eux-mêmes
 b) l'audit interne ou l'inspection générale
 c) le service commercial
 =b Il porte sur l'ensemble de l'organisation, y compris la conformité.
 
-?? [A] Un prestataire qui externalise une fonction opérationnelle importante :
+?? [2.1] Un prestataire qui externalise une fonction opérationnelle importante :
 a) transfère sa responsabilité au prestataire externe
 b) reste pleinement responsable du respect de ses obligations
 c) n'a plus à contrôler cette fonction
 =b On externalise une tâche, jamais la responsabilité.
 
-?? [A] Face à un conflit d'intérêts, l'information du client intervient :
+?? [2.2] Face à un conflit d'intérêts, l'information du client intervient :
 a) en premier lieu, avant toute autre mesure
 b) en dernier recours, lorsque les mesures de prévention et de gestion ne suffisent pas
 c) jamais, car elle est interdite
 =b Elle doit alors être précise, sur support durable et préalable au service.
 
-?? [A] Lorsqu'un conflit d'intérêts ne peut pas être géré de façon à protéger le client, même avec son information, l'établissement doit :
+?? [2.2] Lorsqu'un conflit d'intérêts ne peut pas être géré de façon à protéger le client, même avec son information, l'établissement doit :
 a) réaliser l'opération en demandant une décharge au client
 b) renoncer à l'opération
 c) demander l'autorisation de l'AMF
 =b L'information ne règle pas le conflit ; si celui-ci n'est pas gérable, on s'abstient.
 
-?? [A] Parmi ces situations, laquelle constitue un conflit d'intérêts ?
+?? [2.2] Parmi ces situations, laquelle constitue un conflit d'intérêts ?
 a) un conseiller recommande un fonds de la filiale de son groupe parce qu'il lui rapporte davantage, alors qu'un fonds concurrent conviendrait mieux au client
 b) un conseiller refuse un cadeau d'un client
 c) un client compare les frais de plusieurs banques
 =a L'établissement est incité à privilégier son propre intérêt.
 
-?? [A] Le registre des conflits d'intérêts :
+?? [2.2] Le registre des conflits d'intérêts :
 a) recense les situations de conflit survenues ou susceptibles de survenir
 b) est publié chaque année au BALO
 c) est tenu par l'AMF
 =a Il est tenu et mis à jour par l'établissement.
 
-?? [A] La liste de surveillance (watch list) :
+?? [2.2] La liste de surveillance (watch list) :
 a) est diffusée à tous les collaborateurs et interdit toute opération
 b) est confidentielle et permet à la conformité de surveiller les opérations sur les valeurs concernées
 c) est publiée par l'AMF
 =b La liste d'interdiction (restricted list), elle, est diffusée en interne et restreint les opérations.
 
-?? [A] Le franchissement d'une barrière à l'information (wall crossing) :
+?? [2.2] Le franchissement d'une barrière à l'information (wall crossing) :
 a) est libre si le collaborateur le juge utile
 b) doit être autorisé et tracé par la conformité
 c) est interdit dans tous les cas
 =b La personne franchie est soumise aux mêmes restrictions que les initiés.
 
-?? [A] Un collaborateur qui passe un ordre pour son propre compte juste avant l'ordre important d'un client, pour profiter de son impact sur le cours, commet :
+?? [2.2] Un collaborateur qui passe un ordre pour son propre compte juste avant l'ordre important d'un client, pour profiter de son impact sur le cours, commet :
 a) un front running
 b) une opération de couverture licite
 c) un simple arbitrage
 =a C'est interdit et constitue aussi un abus de marché.
 
-?? [A] Les transactions personnelles des personnes concernées doivent être :
+?? [2.2] Les transactions personnelles des personnes concernées doivent être :
 a) portées rapidement à la connaissance de l'établissement et enregistrées
 b) déclarées à l'AMF chaque jour
 c) réalisées uniquement sur des valeurs étrangères
 =a L'établissement peut aussi imposer des autorisations préalables ou des durées de détention.
 
-?? [A] Une rétrocession versée par une société de gestion à un distributeur au titre d'un conseil non indépendant est autorisée si elle :
+?? [2.2] Une rétrocession versée par une société de gestion à un distributeur au titre d'un conseil non indépendant est autorisée si elle :
 a) est supérieure aux frais de gestion du fonds
 b) améliore la qualité du service, ne nuit pas à l'intérêt du client et est portée à sa connaissance avant le service
 c) est tenue secrète pour ne pas influencer le client
 =b Les trois conditions sont cumulatives.
 
-?? [A] En gestion de portefeuille sous mandat, les rétrocessions reçues de tiers :
+?? [2.2] En gestion de portefeuille sous mandat, les rétrocessions reçues de tiers :
 a) peuvent être conservées si le client est informé
 b) doivent être intégralement reversées au client, sauf avantages non monétaires mineurs
 c) sont versées à l'AMF
 =b Même règle pour le conseil en investissement indépendant.
 
-?? [A] Lequel de ces éléments est un avantage non monétaire mineur admissible ?
+?? [2.2] Lequel de ces éléments est un avantage non monétaire mineur admissible ?
 a) un voyage d'agrément offert par une société de gestion
 b) la participation à une conférence de formation sur les caractéristiques d'un produit
 c) une prime en espèces par part de fonds vendue
 =b L'hospitalité doit rester d'une valeur raisonnable.
 
-?? [A] Un collaborateur reçoit d'un fournisseur un cadeau de valeur significative. Il doit :
+?? [2.2] Un collaborateur reçoit d'un fournisseur un cadeau de valeur significative. Il doit :
 a) l'accepter s'il n'en parle à personne
 b) le refuser ou le soumettre à la conformité, conformément à la politique de l'établissement
 c) le partager avec son équipe
 =b Un cadeau susceptible d'influencer son jugement crée un risque de conflit d'intérêts.
 
-?? [A] Une politique de rémunération des conseillers fondée uniquement sur le volume de ventes d'un produit maison :
+?? [2.2] Une politique de rémunération des conseillers fondée uniquement sur le volume de ventes d'un produit maison :
 a) est conforme à MIF 2
 b) est contraire aux règles, car elle peut inciter à recommander un produit inadapté
 c) est obligatoire
 =b Des critères qualitatifs doivent être intégrés.
 
-?? [A] Les conversations téléphoniques relatives à la réception et à la transmission d'ordres doivent être conservées :
+?? [2.2] Les conversations téléphoniques relatives à la réception et à la transmission d'ordres doivent être conservées :
 a) 1 an
 b) 5 ans, et jusqu'à 7 ans à la demande de l'autorité
 c) 10 ans
 =b Le client est informé de l'enregistrement.
 
-?? [A] Une conversation téléphonique avec un client portant sur un ordre qui n'a finalement pas été passé :
+?? [2.2] Une conversation téléphonique avec un client portant sur un ordre qui n'a finalement pas été passé :
 a) n'a pas à être enregistrée
 b) doit être enregistrée, comme toute conversation susceptible de conduire à une transaction
 c) doit être enregistrée seulement si le client le demande
 =b L'obligation couvre les communications destinées à donner lieu à une transaction.
 
-?? [A] Depuis la loi du 21 mars 2022, un lanceur d'alerte :
+?? [2.2] Depuis la loi du 21 mars 2022, un lanceur d'alerte :
 a) doit d'abord signaler les faits en interne avant de saisir l'AMF
 b) peut choisir de signaler en interne ou directement à une autorité externe comme l'AMF
 c) doit obligatoirement s'adresser à la presse
 =b Le signalement interne n'est plus un préalable obligatoire.
 
-?? [A] La procédure interne de recueil des signalements des lanceurs d'alerte est obligatoire dans les entités employant au moins :
+?? [2.2] La procédure interne de recueil des signalements des lanceurs d'alerte est obligatoire dans les entités employant au moins :
 a) 10 salariés
 b) 50 salariés
 c) 250 salariés
 =b Le seuil est de 50 salariés.
 
-?? [A] Une recommandation d'investissement diffusée au public par un analyste doit notamment :
+?? [2.2] Une recommandation d'investissement diffusée au public par un analyste doit notamment :
 a) mentionner les conflits d'intérêts et intérêts significatifs de l'analyste et de son établissement
 b) être validée par l'émetteur concerné, objectif de cours compris
 c) garantir la réalisation de l'objectif de cours
 =a L'émetteur ne peut relire qu'un projet sans recommandation ni objectif de cours, pour vérifier les faits.
 
-?? [A] Un analyste financier :
+?? [2.2] Un analyste financier :
 a) peut vendre pour son compte un titre sur lequel il maintient une recommandation à l'achat
 b) ne peut pas réaliser de transaction personnelle contraire à ses recommandations en cours
 c) peut accepter un cadeau de l'émetteur en échange d'une recommandation favorable

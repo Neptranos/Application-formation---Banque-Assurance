@@ -42,6 +42,8 @@ from reportlab.platypus import (
 )
 from reportlab.platypus.tableofcontents import TableOfContents
 
+from programme import PROGRAMME
+
 ICI = Path(__file__).parent
 FONTS = Path("/usr/share/fonts/truetype/liberation")
 for nom, fichier in [("Sans", "Regular"), ("Sans-Bold", "Bold"), ("Sans-Italic", "Italic"),
@@ -413,6 +415,7 @@ class Compteur:
     stats = Counter()
     vus = set()
     erreurs = []
+    entrainement = Counter()  # QCM d'entraînement par paragraphe officiel
 
 
 def melanger(question, textes, lettre):
@@ -428,48 +431,60 @@ def melanger(question, textes, lettre):
 def qcm(lignes, contexte, examen=False):
     Compteur.qcm += 1
     question = lignes[0][2:].strip()
-    m = re.match(r"^\[([AC])\]\s*", question)
-    categorie = m.group(1) if m else ""
+    m = re.match(r"^\[([0-9.]+)\]\s*", question)
+    paragraphe = m.group(1) if m else ""
     question = question[m.end():] if m else question
     reps = [re.sub(r"^[a-d]\)\s*", "", l) for l in lignes[1:] if re.match(r"^[a-d]\)", l)]
     corr = next((l for l in lignes if l.startswith("=")), None)
     probleme = None
-    if sum(l.startswith("=") for l in lignes) > 1:
+    if paragraphe not in PROGRAMME:
+        probleme = f"paragraphe officiel absent ou inconnu ({paragraphe or 'aucun'})"
+    elif sum(l.startswith("=") for l in lignes) > 1:
         probleme = "plusieurs lignes de corrigé"
     elif corr is None or len(reps) != 3:
         probleme = "propositions ou corrigé manquants"
-    elif corr[1:2] not in "abcd"[:len(reps)]:
+    elif corr[1:2] not in "abc":
         probleme = "lettre de réponse invalide"
     elif len(set(reps)) != len(reps):
         probleme = "propositions en double"
     if probleme:
         Compteur.erreurs.append(f"{contexte} — {probleme} : {question[:70]}")
         return []
+    categorie = PROGRAMME[paragraphe][1]
     cle = re.sub(r"\W+", " ", question.lower()).strip()
     if cle in Compteur.vus:
         Compteur.erreurs.append(f"{contexte} — question en double : {question[:70]}")
     Compteur.vus.add(cle)
     lettre, _, expl = corr[1:].partition(" ")
     reps, lettre = melanger(question, reps, lettre.strip())
-    Compteur.stats[(contexte, "examen" if examen else "qcm", categorie or "?")] += 1
-    badge = (f'<font color="#FFFFFF" backColor="{"#B4541A" if categorie == "A" else "#3D6A9E"}">'
-             f'&nbsp;{categorie}&nbsp;</font> ') if categorie else ""
+    Compteur.stats[(contexte, "examen" if examen else "qcm", categorie)] += 1
+    if not examen:
+        Compteur.entrainement[paragraphe] += 1
+    couleur = "#B4541A" if categorie == "A" else "#3D6A9E"
+    badge = (f'<font color="#FFFFFF" backColor="{couleur}">&nbsp;{categorie}&nbsp;</font>'
+             f'<font color="{couleur}" size="7.5"> §{paragraphe}</font> ')
     blocs = [Paragraph(f"{badge}Q{Compteur.qcm}. {inline(question)}", S["q"])]
-    blocs += [Paragraph(f"{'abcd'[i]}) {inline(r)}", S["rep"]) for i, r in enumerate(reps)]
+    blocs += [Paragraph(f"{'abc'[i]}) {inline(r)}", S["rep"]) for i, r in enumerate(reps)]
     if examen:
-        Compteur.examen.append((Compteur.qcm, lettre, categorie,
-                                reps["abcd".index(lettre)] + ". " + expl))
+        Compteur.examen.append((Compteur.qcm, lettre, categorie, paragraphe,
+                                reps["abc".index(lettre)] + ". " + expl))
     else:
         blocs.append(Paragraph(f"<b>Réponse {lettre}.</b> {inline(expl)}", S["corr"]))
     return [KeepTogether(blocs)]
 
 
-def corrige_examen():
+def corrige_examen(contexte):
+    import math
+    # contrôle : l'examen blanc doit respecter exactement la répartition officielle
+    reparti = Counter(e[3] for e in Compteur.examen)
+    for par, (nb, _, _, _) in PROGRAMME.items():
+        if reparti[par] != nb:
+            Compteur.erreurs.append(f"{contexte} — paragraphe {par} : {reparti[par]} question(s) "
+                                    f"au lieu de {nb}")
     flux = []
-    for n, lettre, cat, expl in Compteur.examen:
-        flux.append(Paragraph(f"<b>Q{n} — {lettre})</b> {('[' + cat + '] ') if cat else ''}"
-                              f"{inline(expl)}", S["corr"]))
-    grille = [[f"Q{n} : {l}" + (f" ({c})" if c else "") for n, l, c, _ in Compteur.examen[i:i + 6]]
+    for n, lettre, cat, par, expl in Compteur.examen:
+        flux.append(Paragraph(f"<b>Q{n} — {lettre})</b> [{cat} · §{par}] {inline(expl)}", S["corr"]))
+    grille = [[f"Q{n} : {l} ({c})" for n, l, c, _, _ in Compteur.examen[i:i + 6]]
               for i in range(0, len(Compteur.examen), 6)]
     if grille:
         grille[-1] += [""] * (6 - len(grille[-1]))
@@ -481,15 +496,23 @@ def corrige_examen():
         ]))
         na = sum(1 for e in Compteur.examen if e[2] == "A")
         nc = sum(1 for e in Compteur.examen if e[2] == "C")
-        seuils = ""
-        if na and nc:
-            import math
-            seuils = (f"Questions A : {na} — seuil de réussite {math.ceil(na * 0.8)} bonnes réponses. "
-                      f"Questions C : {nc} — seuil {math.ceil(nc * 0.8)} bonnes réponses.")
+        seuils = (f"Questions A : {na} — seuil de réussite {math.ceil(na * 0.8)} bonnes réponses. "
+                  f"Questions C : {nc} — seuil {math.ceil(nc * 0.8)} bonnes réponses. "
+                  "Répartition conforme à la grille officielle (annexe 1 de l'instruction DOC-2010-09).")
         flux = [Paragraph("Grille de réponses", S["h3"]), Paragraph(seuils, S["corps"]), t,
                 Spacer(1, 10), Paragraph("Explications", S["h3"])] + flux
     Compteur.examen = []
     return flux
+
+
+def correspondance():
+    """Tableau de la grille officielle, avec le nombre de QCM d'entraînement du manuel."""
+    lignes = ["| § | Cat. | Questions à l'examen | Contenu officiel (résumé) | QCM du manuel |", "|---|---|---|---|---|"]
+    for par, (nb, cat, theme, titre) in PROGRAMME.items():
+        lignes.append(f"| {par} | {cat} | {nb} | {titre} | {Compteur.entrainement[par]} |")
+    total = sum(Compteur.entrainement.values())
+    lignes.append(f"| Total | 33 A / 87 C | 120 | | {total} |")
+    return tableau(lignes)
 
 
 # ---------------------------------------------------------------- analyse des sources
@@ -525,7 +548,9 @@ def parser(texte, contexte):
                             [l[len(prefixe):].strip() if l.startswith(prefixe) else l.strip()
                              for l in lignes])
         elif tete.strip() == "[[CORRIGE]]":
-            flux += corrige_examen()
+            flux += corrige_examen(contexte)
+        elif tete.strip() == "[[CORRESPONDANCE]]":
+            flux += correspondance()
         elif tete.strip() == "[[SAUT]]":
             flux.append(PageBreak())
         elif tete.startswith("[[FIG:"):

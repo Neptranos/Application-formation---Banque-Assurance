@@ -253,181 +253,181 @@ Le CIF peut exercer un **conseil indépendant** (rémunéré par ses honoraires,
 
 ## QCM d'entraînement
 
-?? [A] Constitue un acte de démarchage :
+?? [5.1] Constitue un acte de démarchage :
 a) la visite d'un conseiller au domicile d'un particulier, même à la demande de celui-ci
 b) la venue spontanée d'un client dans une agence bancaire
 c) une affiche publicitaire dans une gare
 =a Pour le déplacement physique, l'initiative est indifférente.
 
-?? [A] Ne constitue pas un acte de démarchage :
+?? [5.1] Ne constitue pas un acte de démarchage :
 a) un appel non sollicité à un prospect pour lui proposer un fonds
 b) la prise de contact avec un client existant pour lui proposer un produit de même nature que ceux qu'il a déjà souscrits
 c) une présentation de produits financiers dans les locaux d'une entreprise
 =b C'est une exception prévue par les textes.
 
-?? [A] Le mandant d'un démarcheur :
+?? [5.1] Le mandant d'un démarcheur :
 a) n'est pas responsable des fautes de son démarcheur
 b) est civilement responsable des agissements de ses démarcheurs
 c) n'est responsable que si le démarcheur est son salarié
 =b Il répond des démarcheurs qu'il a mandatés, agissant en cette qualité.
 
-?? [A] Lequel de ces produits ne peut pas faire l'objet d'un démarchage ?
+?? [5.1] Lequel de ces produits ne peut pas faire l'objet d'un démarchage ?
 a) une part d'OPCVM actions
 b) un produit dont le risque de perte peut être supérieur au montant de l'apport initial
 c) une obligation d'État
 =b Sauf exceptions prévues par les textes.
 
-?? [A] Après un démarchage, le délai de rétractation applicable à la souscription d'un contrat de service est de :
+?? [5.1] Après un démarchage, le délai de rétractation applicable à la souscription d'un contrat de service est de :
 a) 7 jours calendaires
 b) 14 jours calendaires
 c) 30 jours calendaires
 =b Il n'existe pas pour les instruments dont le prix dépend des fluctuations des marchés.
 
-?? [A] Une personne démarchée qui souhaite ouvrir un service de réception et transmission d'ordres :
+?? [5.1] Une personne démarchée qui souhaite ouvrir un service de réception et transmission d'ordres :
 a) bénéficie d'un délai de rétractation de 14 jours
 b) ne peut s'engager qu'après un délai de réflexion de 48 heures
 c) peut passer des ordres immédiatement
 =b Il n'y a pas de rétractation pour ces services, mais un délai de réflexion.
 
-?? [A] Le démarcheur doit notamment :
+?? [5.1] Le démarcheur doit notamment :
 a) s'enquérir de la situation financière, de l'expérience et des objectifs de la personne démarchée
 b) garantir la performance du produit
 c) encaisser les fonds en espèces
 =a Il communique aussi son identité et celle de son mandant.
 
-?? [A] Le non-respect des règles du démarchage peut entraîner :
+?? [5.1] Le non-respect des règles du démarchage peut entraîner :
 a) uniquement un avertissement
 b) des sanctions pénales et la responsabilité civile du démarcheur et de son mandant
 c) aucune conséquence
 =b Le démarchage est un domaine très encadré.
 
-?? [A] En cas de vente à distance d'un contrat d'assurance-vie, le délai de rétractation est de :
+?? [5.1] En cas de vente à distance d'un contrat d'assurance-vie, le délai de rétractation est de :
 a) 14 jours calendaires
 b) 30 jours calendaires
 c) 48 heures
 =b Il est de 14 jours pour la plupart des autres services financiers.
 
-?? [A] Depuis le 19 juin 2026, un professionnel qui vend des services financiers en ligne doit notamment :
+?? [5.1] Depuis le 19 juin 2026, un professionnel qui vend des services financiers en ligne doit notamment :
 a) proposer une fonctionnalité de rétractation facilement accessible sur son interface
 b) supprimer le droit de rétractation
 c) imposer une signature manuscrite
 =a Le consommateur peut aussi demander une intervention humaine face à un outil automatisé.
 
-?? [A] Une communication publicitaire sur un fonds doit :
+?? [5.1] Une communication publicitaire sur un fonds doit :
 a) mettre en avant les performances passées comme élément principal
 b) présenter les risques de façon aussi visible que les avantages
 c) garantir un rendement minimal
 =b Elle doit être claire, exacte et non trompeuse.
 
-?? [A] Lorsqu'une publicité mentionne des performances passées, elle doit :
+?? [5.1] Lorsqu'une publicité mentionne des performances passées, elle doit :
 a) préciser qu'elles ne préjugent pas des performances futures et porter, si possible, sur au moins 5 ans
 b) se limiter à la meilleure année
 c) ne jamais indiquer la source
 =a Elles ne doivent pas être l'élément le plus visible.
 
-?? [C] La loi Sapin 2 a interdit :
+?? [6.9] La loi Sapin 2 a interdit :
 a) toute publicité pour les OPCVM
 b) la publicité par voie électronique pour certains contrats financiers très risqués comme les CFD et les options binaires
 c) le démarchage téléphonique pour les livrets d'épargne
 =b Les options binaires sont en outre interdites à la commercialisation auprès des particuliers.
 
-?? [A] Le DIC d'un produit d'investissement packagé :
+?? [5.2] Le DIC d'un produit d'investissement packagé :
 a) comporte au maximum 3 pages et un indicateur synthétique de risque de 1 à 7
 b) est remis après la souscription
 c) est facultatif pour les clients non professionnels
 =a Il est remis gratuitement avant la souscription.
 
-?? [C] L'indicateur synthétique de risque (SRI) du DIC combine :
+?? [5.2] L'indicateur synthétique de risque (SRI) du DIC combine :
 a) le risque de marché et le risque de crédit
 b) uniquement la volatilité passée
 c) les frais et la fiscalité
 =a Un produit à capital protégé peut avoir un SRI élevé si l'émetteur est fragile.
 
-?? [A] Depuis le 1er janvier 2023, les OPCVM proposés aux investisseurs de détail sont accompagnés :
+?? [5.2] Depuis le 1er janvier 2023, les OPCVM proposés aux investisseurs de détail sont accompagnés :
 a) d'un DICI
 b) d'un DIC PRIIPs
 c) d'aucun document
 =b Le DIC PRIIPs a remplacé le DICI.
 
-?? [A] Dans le cadre de la gouvernance des produits, le marché cible est défini :
+?? [5.1] Dans le cadre de la gouvernance des produits, le marché cible est défini :
 a) par le producteur, puis affiné par le distributeur
 b) uniquement par l'AMF
 c) par le client
 =a Le producteur définit aussi un marché cible négatif.
 
-?? [A] Le test d'adéquation est requis :
+?? [6.3] Le test d'adéquation est requis :
 a) pour l'exécution simple d'ordres
 b) pour le conseil en investissement et la gestion de portefeuille
 c) pour la réception-transmission d'ordres uniquement
 =b Le test du caractère approprié s'applique aux autres services.
 
-?? [A] Le test d'adéquation porte sur :
+?? [6.3] Le test d'adéquation porte sur :
 a) les seules connaissances et expérience du client
 b) les connaissances et l'expérience, la situation financière (dont la capacité à subir des pertes) et les objectifs (dont la tolérance au risque et les préférences de durabilité)
 c) la seule situation fiscale du client
 =b Le test du caractère approprié ne porte que sur les connaissances et l'expérience.
 
-?? [A] Un client refuse de répondre au questionnaire d'adéquation. Le prestataire :
+?? [6.3] Un client refuse de répondre au questionnaire d'adéquation. Le prestataire :
 a) peut lui fournir un conseil en investissement en l'avertissant
 b) ne peut ni lui fournir de conseil en investissement ni gérer son portefeuille
 c) doit clôturer tous ses comptes
 =b Il peut en revanche lui fournir d'autres services.
 
-?? [A] Dans le cadre d'une réception-transmission d'ordres, un produit complexe paraît inapproprié au client. Le prestataire :
+?? [6.3] Dans le cadre d'une réception-transmission d'ordres, un produit complexe paraît inapproprié au client. Le prestataire :
 a) doit refuser l'ordre dans tous les cas
 b) avertit le client et peut exécuter l'ordre s'il maintient sa demande
 c) exécute sans rien dire
 =b L'avertissement est donné sur support durable.
 
-?? [A] L'exécution simple (execution only) n'est possible que :
+?? [6.3] L'exécution simple (execution only) n'est possible que :
 a) pour des instruments non complexes, à l'initiative du client, qui est averti que le caractère approprié n'est pas évalué
 b) pour tous les instruments, sans condition
 c) pour les produits dérivés
 =a Les dérivés sont des instruments complexes.
 
-?? [A] Parmi ces instruments, lequel est en principe non complexe ?
+?? [6.3] Parmi ces instruments, lequel est en principe non complexe ?
 a) une part d'OPCVM non structuré
 b) un warrant
 c) un CFD
 =a Les dérivés sont complexes.
 
-?? [A] Un prestataire qui fournit un conseil en investissement indépendant :
+?? [6.2] Un prestataire qui fournit un conseil en investissement indépendant :
 a) peut conserver les rétrocessions des sociétés de gestion
 b) doit analyser une gamme suffisamment large d'instruments et reverser au client les rétrocessions perçues
 c) ne peut conseiller que les produits de son groupe
 =b Seuls les avantages non monétaires mineurs restent admis.
 
-?? [A] La déclaration d'adéquation remise au client non professionnel :
+?? [6.3] La déclaration d'adéquation remise au client non professionnel :
 a) explique en quoi la recommandation correspond à ses objectifs et à sa situation
 b) est facultative
 c) est rédigée par l'AMF
 =a Elle est remise avant la transaction, sur support durable.
 
-?? [A] Les préférences du client en matière de durabilité sont recueillies :
+?? [6.3] Les préférences du client en matière de durabilité sont recueillies :
 a) avant tout autre élément du test d'adéquation
 b) après l'évaluation des autres objectifs d'investissement, sans les influencer
 c) uniquement pour les clients professionnels
 =b Obligation en vigueur depuis le 2 août 2022.
 
-?? [A] L'information sur les coûts et frais doit être fournie :
+?? [5.2] L'information sur les coûts et frais doit être fournie :
 a) uniquement à la demande du client
 b) avant la prestation et au moins une fois par an après
 c) seulement en cas de perte
 =b En montant et en pourcentage, avec l'effet cumulé sur le rendement.
 
-?? [A] Un conseiller en investissements financiers doit notamment :
+?? [1.3] Un conseiller en investissements financiers doit notamment :
 a) être agréé par l'ACPR
 b) être immatriculé à l'ORIAS et adhérer à une association professionnelle agréée par l'AMF
 c) détenir les fonds de ses clients
 =b Il remet un document d'entrée en relation et une lettre de mission.
 
-?? [A] Un CIF peut :
+?? [1.3] Un CIF peut :
 a) recevoir les fonds que son client souhaite investir
 b) transmettre des ordres sur des parts d'OPC sur lesquelles il a fourni un conseil
 c) tenir des comptes-titres
 =b Il ne peut recevoir d'autres fonds que ceux destinés à rémunérer son activité.
 
-?? [C] L'obligation de formation continue d'un CIF est d'au moins :
+?? [1.3] L'obligation de formation continue d'un CIF est d'au moins :
 a) 7 heures par an
 b) 35 heures par an
 c) 7 heures tous les cinq ans

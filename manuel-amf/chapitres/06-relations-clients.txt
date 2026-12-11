@@ -314,337 +314,337 @@ i> M. Martin n'a fait aucune opération ni aucun contact sur son compte-titres d
 
 ## QCM d'entraînement
 
-?? [A] À défaut de classification particulière, un client particulier est traité comme :
+?? [6.1.1] À défaut de classification particulière, un client particulier est traité comme :
 a) client professionnel
 b) client non professionnel
 c) contrepartie éligible
 =b C'est la catégorie par défaut, qui bénéficie de la protection maximale.
 
-?? [A] Une grande entreprise est cliente professionnelle par nature si elle dépasse au moins deux des trois seuils suivants :
+?? [6.1.1] Une grande entreprise est cliente professionnelle par nature si elle dépasse au moins deux des trois seuils suivants :
 a) total du bilan de 20 M€, chiffre d'affaires net de 40 M€, capitaux propres de 2 M€
 b) total du bilan de 5 M€, chiffre d'affaires net de 10 M€, 50 salariés
 c) capitalisation boursière de 100 M€, 250 salariés, cotation sur un marché réglementé
 =a Ces seuils sont fixés par la réglementation MIF 2.
 
-?? [A] La catégorie de contrepartie éligible ne concerne que les services de :
+?? [6.1.1] La catégorie de contrepartie éligible ne concerne que les services de :
 a) conseil en investissement et gestion de portefeuille
 b) réception-transmission d'ordres, exécution d'ordres et négociation pour compte propre
 c) tenue de compte-conservation
 =b Pour les autres services, l'institution est traitée comme cliente professionnelle.
 
-?? [A] Pour être traité comme client professionnel sur option, un client non professionnel doit remplir au moins :
+?? [6.1.1] Pour être traité comme client professionnel sur option, un client non professionnel doit remplir au moins :
 a) un critère sur trois
 b) deux critères sur trois
 c) les trois critères
 =b Et suivre une procédure écrite.
 
-?? [A] Parmi les critères de l'opt-up figure la détention d'un portefeuille d'instruments financiers (dépôts compris) supérieur à :
+?? [6.1.1] Parmi les critères de l'opt-up figure la détention d'un portefeuille d'instruments financiers (dépôts compris) supérieur à :
 a) 100 000 €
 b) 500 000 €
 c) 1 000 000 €
 =b Les autres critères portent sur la fréquence des transactions et l'expérience professionnelle.
 
-?? [A] Le critère de fréquence de l'opt-up exige des transactions d'une taille significative à raison d'une moyenne de :
+?? [6.1.1] Le critère de fréquence de l'opt-up exige des transactions d'une taille significative à raison d'une moyenne de :
 a) 10 par trimestre au cours des quatre trimestres précédents
 b) 10 par an
 c) 1 par mois au cours des cinq dernières années
 =a Ce critère s'apprécie sur le marché concerné.
 
-?? [A] Un client qui détient un portefeuille de 2 millions d'euros mais ne passe que quelques ordres par an et n'a jamais travaillé dans la finance :
+?? [6.1.1] Un client qui détient un portefeuille de 2 millions d'euros mais ne passe que quelques ordres par an et n'a jamais travaillé dans la finance :
 a) peut être traité comme client professionnel grâce à son patrimoine
 b) ne peut pas être traité comme client professionnel, car il ne remplit qu'un critère
 c) devient automatiquement contrepartie éligible
 =b Deux critères sur trois sont nécessaires.
 
-?? [A] Lors d'une demande d'opt-up, le prestataire doit notamment :
+?? [6.1.1] Lors d'une demande d'opt-up, le prestataire doit notamment :
 a) accepter automatiquement la demande
 b) avertir clairement le client, par écrit, des protections qu'il risque de perdre
 c) en informer l'AMF pour autorisation
 =b Le client confirme par écrit, dans un document distinct, qu'il en est conscient.
 
-?? [A] Un client professionnel par nature souhaite bénéficier de la protection d'un client non professionnel. Il :
+?? [6.1.1] Un client professionnel par nature souhaite bénéficier de la protection d'un client non professionnel. Il :
 a) ne le peut pas
 b) peut le demander au prestataire
 c) doit justifier de deux critères sur trois
 =b L'opt-down est toujours possible sur demande.
 
-?? [A] La convention de compte-titres doit notamment préciser :
+?? [6.6] La convention de compte-titres doit notamment préciser :
 a) les services fournis, les modalités de transmission des ordres, les tarifs et les conditions de résiliation
 b) uniquement le nom du conseiller
 c) la performance garantie du portefeuille
 =a Elle est conclue avant la fourniture du service.
 
-?? [A] Le plafond des versements sur un PEA classique est de :
+?? [12.3] Le plafond des versements sur un PEA classique est de :
 a) 75 000 €
 b) 150 000 €
 c) 225 000 €
 =b Les versements cumulés PEA et PEA-PME ne peuvent dépasser 225 000 €.
 
-?? [A] Un parent qui administre seul les biens de son enfant mineur peut accomplir seul :
+?? [6.6] Un parent qui administre seul les biens de son enfant mineur peut accomplir seul :
 a) les actes d'administration
 b) tous les actes de disposition
 c) la vente d'un immeuble du mineur
 =a Les actes de disposition exigent l'accord des deux parents, voire l'autorisation du juge.
 
-?? [A] Une personne placée sous curatelle simple souhaite vendre des titres et réinvestir le produit. Elle :
+?? [6.6] Une personne placée sous curatelle simple souhaite vendre des titres et réinvestir le produit. Elle :
 a) agit seule
 b) doit être assistée de son curateur
 c) doit obtenir l'autorisation du juge à chaque ordre
 =b L'emploi des capitaux nécessite l'assistance du curateur.
 
-?? [A] Pour une personne sous tutelle, les ordres de bourse sont donnés :
+?? [6.6] Pour une personne sous tutelle, les ordres de bourse sont donnés :
 a) par la personne protégée elle-même
 b) par le tuteur, qui la représente, avec l'autorisation du juge pour les actes de disposition
 c) par n'importe quel membre de la famille
 =b En tutelle, la personne est représentée.
 
-?? [A] Une personne placée sous sauvegarde de justice :
+?? [6.6] Une personne placée sous sauvegarde de justice :
 a) conserve l'exercice de ses droits
 b) est représentée par un tuteur
 c) ne peut plus détenir de compte
 =a Ses actes peuvent toutefois être réduits ou annulés s'ils sont excessifs.
 
-?? [A] L'habilitation familiale permet :
+?? [6.6] L'habilitation familiale permet :
 a) à un proche, habilité par le juge, de représenter ou d'assister une personne qui ne peut plus pourvoir seule à ses intérêts
 b) à tout membre de la famille de gérer les comptes sans autorisation
 c) au banquier de gérer les comptes du client
 =a Elle a été créée en 2016 comme alternative plus souple à la tutelle et à la curatelle.
 
-?? [A] Un époux marié sous le régime de la communauté souhaite ouvrir seul un compte-titres à son nom :
+?? [6.6] Un époux marié sous le régime de la communauté souhaite ouvrir seul un compte-titres à son nom :
 a) il doit obtenir l'accord écrit de son conjoint
 b) il le peut seul et est réputé, à l'égard de la banque, avoir la libre disposition des titres
 c) il doit produire son contrat de mariage
 =b C'est l'article 221 du code civil.
 
-?? [A] Sur un compte joint, chaque cotitulaire :
+?? [6.6] Sur un compte joint, chaque cotitulaire :
 a) peut faire fonctionner seul le compte
 b) doit obtenir la signature de tous les autres cotitulaires
 c) ne peut que consulter le solde
 =a Sur un compte indivis, la signature de tous est requise.
 
-?? [A] Sur un compte indivis, les opérations nécessitent :
+?? [6.6] Sur un compte indivis, les opérations nécessitent :
 a) la signature d'un seul cotitulaire
 b) la signature de tous les cotitulaires ou d'un mandataire commun
 c) l'autorisation du juge
 =b C'est la différence avec le compte joint.
 
-?? [A] Lorsque des titres sont démembrés, les dividendes reviennent en principe :
+?? [6.6] Lorsque des titres sont démembrés, les dividendes reviennent en principe :
 a) au nu-propriétaire
 b) à l'usufruitier
 c) à la banque
 =b La vente des titres suppose en principe l'accord des deux.
 
-?? [A] Une procuration donnée sur un compte-titres prend fin notamment :
+?? [6.6] Une procuration donnée sur un compte-titres prend fin notamment :
 a) au décès du mandant
 b) au premier ordre passé par le mandataire
 c) à la fin de chaque année civile
 =a Elle prend aussi fin par la révocation ou la renonciation.
 
-?? [A] Les informations fournies au client, y compris publicitaires, doivent être :
+?? [6.2] Les informations fournies au client, y compris publicitaires, doivent être :
 a) correctes, claires et non trompeuses
 b) validées par l'AMF
 c) rédigées en anglais
 =a Elles sont fournies en temps utile et sous une forme compréhensible.
 
-?? [A] Depuis la révision de MIF 2 de 2021, les informations destinées aux clients sont fournies par défaut :
+?? [6.2] Depuis la révision de MIF 2 de 2021, les informations destinées aux clients sont fournies par défaut :
 a) sur papier, par lettre recommandée
 b) sous forme électronique, un client non professionnel pouvant demander gratuitement le papier
 c) oralement
 =b Le support doit être durable.
 
-?? [A] Les ordres comparables des clients doivent être exécutés :
+?? [6.4] Les ordres comparables des clients doivent être exécutés :
 a) selon l'importance du client
 b) rapidement, équitablement et dans leur ordre d'arrivée
 c) en fin de journée, tous ensemble
 =b Sauf si les conditions du marché ou l'intérêt du client exigent de procéder autrement.
 
-?? [A] Le groupage des ordres de plusieurs clients est :
+?? [6.4] Le groupage des ordres de plusieurs clients est :
 a) interdit
 b) possible s'il est peu probable qu'il désavantage globalement un client, avec une politique de répartition préétablie
 c) obligatoire
 =b Le client est averti qu'il peut ponctuellement être désavantagé.
 
-?? [A] Pour un client non professionnel, la meilleure exécution s'apprécie en fonction :
+?? [6.4] Pour un client non professionnel, la meilleure exécution s'apprécie en fonction :
 a) du seul prix de l'instrument
 b) du coût total, comprenant le prix de l'instrument et les coûts liés à l'exécution
 c) de la seule rapidité d'exécution
 =b C'est une obligation de moyens.
 
-?? [A] La politique d'exécution des ordres :
+?? [6.4] La politique d'exécution des ordres :
 a) est confidentielle et n'est pas communiquée au client
 b) est communiquée au client, qui y consent au préalable, et réexaminée au moins une fois par an
 c) est fixée par l'AMF pour tous les prestataires
 =b L'exécution hors plateforme nécessite le consentement exprès du client.
 
-?? [A] Un prestataire qui transmet les ordres de ses clients à un autre intermédiaire pour exécution est tenu :
+?? [6.4] Un prestataire qui transmet les ordres de ses clients à un autre intermédiaire pour exécution est tenu :
 a) d'une obligation de meilleure sélection
 b) d'aucune obligation particulière
 c) de garantir le meilleur prix
 =a Il choisit les intermédiaires permettant d'obtenir le meilleur résultat.
 
-?? [A] Lorsqu'un client donne une instruction spécifique sur le lieu d'exécution de son ordre :
+?? [6.4] Lorsqu'un client donne une instruction spécifique sur le lieu d'exécution de son ordre :
 a) le prestataire doit l'ignorer pour appliquer sa politique
 b) le prestataire exécute selon cette instruction et satisfait ainsi à son obligation pour cet aspect
 c) l'ordre doit être refusé
 =b L'instruction du client prime pour l'aspect qu'elle couvre.
 
-?? [A] Un client ne reconstitue pas la couverture insuffisante de ses positions malgré une mise en demeure. Le prestataire :
+?? [6.4] Un client ne reconstitue pas la couverture insuffisante de ses positions malgré une mise en demeure. Le prestataire :
 a) doit maintenir les positions sans limite
 b) peut liquider tout ou partie des positions dans les conditions prévues par la convention
 c) doit saisir le juge
 =b La couverture garantit les engagements du client.
 
-?? [A] L'avis d'opéré d'un client non professionnel doit lui être adressé :
+?? [6.2] L'avis d'opéré d'un client non professionnel doit lui être adressé :
 a) au plus tard le premier jour ouvrable suivant l'exécution
 b) dans le mois suivant l'exécution
 c) avec le relevé annuel
 =a Ou suivant la réception de la confirmation du tiers exécutant.
 
-?? [A] Le relevé des instruments financiers et des fonds détenus par le client est adressé au moins :
+?? [6.2] Le relevé des instruments financiers et des fonds détenus par le client est adressé au moins :
 a) chaque jour
 b) chaque trimestre
 c) chaque année
 =b Le relevé de gestion sous mandat est aussi au moins trimestriel.
 
-?? [A] En gestion sous mandat, le client doit être informé lorsque la valeur de son portefeuille baisse, par rapport au dernier relevé, de :
+?? [6.2] En gestion sous mandat, le client doit être informé lorsque la valeur de son portefeuille baisse, par rapport au dernier relevé, de :
 a) 5 %
 b) 10 %, puis à chaque multiple de 10 %
 c) 25 %
 =b Au plus tard à la fin du jour ouvrable où le seuil est franchi.
 
-?? [A] L'information ex post sur les coûts et frais réellement supportés est fournie au client :
+?? [6.2] L'information ex post sur les coûts et frais réellement supportés est fournie au client :
 a) au moins une fois par an
 b) uniquement à la clôture du compte
 c) jamais
 =a Elle complète l'information ex ante.
 
-?? [A] La ségrégation des avoirs des clients a pour effet principal :
+?? [6.8] La ségrégation des avoirs des clients a pour effet principal :
 a) de permettre au prestataire d'utiliser librement les titres
 b) de protéger les avoirs des clients contre les créanciers du prestataire en cas de défaillance
 c) de supprimer les droits de garde
 =b Les avoirs des clients ne font pas partie du patrimoine du prestataire.
 
-?? [A] Un prestataire peut prêter les titres d'un client :
+?? [6.8] Un prestataire peut prêter les titres d'un client :
 a) librement
 b) uniquement avec le consentement exprès préalable du client
 c) uniquement avec l'accord de l'AMF
 =b Et dans les conditions convenues avec le client.
 
-?? [A] Avec un client non professionnel, les transferts de propriété de titres à titre de garantie sont :
+?? [6.8] Avec un client non professionnel, les transferts de propriété de titres à titre de garantie sont :
 a) autorisés
 b) interdits
 c) obligatoires pour les opérations à terme
 =b Cette interdiction protège les clients de détail.
 
-?? [A] Le secret professionnel du banquier n'est pas opposable :
+?? [6.1.2] Le secret professionnel du banquier n'est pas opposable :
 a) au conjoint du client
 b) à l'autorité judiciaire agissant dans le cadre d'une procédure pénale
 c) à un créancier du client
 =b Ni aux autorités de contrôle, à Tracfin, au fisc et aux douanes.
 
-?? [A] La violation du secret professionnel est punie de :
+?? [6.1.2] La violation du secret professionnel est punie de :
 a) 1 an d'emprisonnement et 15 000 € d'amende
 b) 5 ans d'emprisonnement et 375 000 € d'amende
 c) une simple sanction disciplinaire
 =a Article 226-13 du code pénal.
 
-?? [A] Le client peut :
+?? [6.1.2] Le client peut :
 a) lever le secret professionnel au profit d'un tiers qu'il désigne
 b) jamais lever le secret professionnel
 c) lever le secret uniquement avec l'accord de l'AMF
 =a Le secret existe dans son intérêt.
 
-?? [C] Selon le RGPD, une violation de données personnelles doit être notifiée à la CNIL :
+?? [6.1.2] Selon le RGPD, une violation de données personnelles doit être notifiée à la CNIL :
 a) dans les 72 heures
 b) dans les 30 jours
 c) dans l'année
 =a Sauf si elle n'est pas susceptible d'engendrer un risque pour les personnes.
 
-?? [C] Parmi ces droits, lequel est reconnu à la personne par le RGPD ?
+?? [6.1.2] Parmi ces droits, lequel est reconnu à la personne par le RGPD ?
 a) le droit d'accès à ses données
 b) le droit d'exiger la suppression des données que la banque doit conserver au titre de la LCB-FT
 c) le droit de consulter les données des autres clients
 =a Le droit à l'effacement cède devant une obligation légale de conservation.
 
-?? [A] Une demande d'information d'un client sur le fonctionnement d'un produit :
+?? [2.3] Une demande d'information d'un client sur le fonctionnement d'un produit :
 a) est une réclamation
 b) n'est pas une réclamation
 c) doit être transmise au médiateur
 =b Une réclamation exprime un mécontentement.
 
-?? [A] Le professionnel doit accuser réception d'une réclamation dans un délai maximal de :
+?? [2.3] Le professionnel doit accuser réception d'une réclamation dans un délai maximal de :
 a) 48 heures
 b) 10 jours ouvrables
 c) 2 mois
 =b Sauf si la réponse elle-même est apportée dans ce délai.
 
-?? [A] Le professionnel doit répondre à une réclamation dans un délai maximal de :
+?? [2.3] Le professionnel doit répondre à une réclamation dans un délai maximal de :
 a) 10 jours ouvrables
 b) 2 mois, sauf circonstances particulières dûment justifiées
 c) 6 mois
 =b Le traitement est gratuit.
 
-?? [A] Le médiateur de l'AMF peut être saisi :
+?? [2.3] Le médiateur de l'AMF peut être saisi :
 a) directement, sans réclamation préalable auprès du professionnel
 b) après une réclamation écrite préalable auprès du professionnel
 c) uniquement par l'intermédiaire d'un avocat
 =b Et si le litige n'a pas été porté devant un tribunal.
 
-?? [A] L'avis rendu par le médiateur de l'AMF :
+?? [2.3] L'avis rendu par le médiateur de l'AMF :
 a) s'impose aux deux parties
 b) n'est pas contraignant : les parties restent libres de le suivre ou de saisir la justice
 c) peut être assorti d'une amende
 =b Le médiateur ne prononce aucune sanction.
 
-?? [A] Pendant la médiation de l'AMF, la prescription de l'action en justice :
+?? [2.3] Pendant la médiation de l'AMF, la prescription de l'action en justice :
 a) continue de courir
 b) est suspendue
 c) est définitivement acquise
 =b L'épargnant ne perd donc pas ses droits en tentant la médiation.
 
-?? [A] Un litige portant sur les frais de tenue d'un compte courant relève :
+?? [2.3] Un litige portant sur les frais de tenue d'un compte courant relève :
 a) du médiateur de l'AMF
 b) du médiateur bancaire
 c) du médiateur de l'assurance
 =b Le médiateur de l'AMF est compétent pour les placements financiers.
 
-?? [A] Un litige sur un contrat d'assurance-vie relève en principe :
+?? [2.3] Un litige sur un contrat d'assurance-vie relève en principe :
 a) du médiateur de l'assurance
 b) du médiateur de l'AMF
 c) de la Commission des sanctions de l'AMF
 =a Les contrats d'assurance sont contrôlés par l'ACPR.
 
-?? [A] Au décès du titulaire d'un compte-titres individuel :
+?? [6.8] Au décès du titulaire d'un compte-titres individuel :
 a) le compte continue de fonctionner sous la signature du mandataire
 b) le compte est bloqué jusqu'au règlement de la succession et les procurations prennent fin
 c) les titres sont vendus d'office
 =b Les avoirs sont remis aux héritiers ou au notaire.
 
-?? [A] Au décès d'un cotitulaire d'un compte joint :
+?? [6.6] Au décès d'un cotitulaire d'un compte joint :
 a) le compte continue en principe de fonctionner sous la signature du survivant, sauf opposition d'un héritier
 b) le compte est clôturé immédiatement
 c) le compte devient un compte indivis
 =a C'est l'un des intérêts du compte joint.
 
-?? [A] Un compte-titres est réputé inactif, selon la loi Eckert, au terme d'une période sans opération ni manifestation du titulaire de :
+?? [6.8] Un compte-titres est réputé inactif, selon la loi Eckert, au terme d'une période sans opération ni manifestation du titulaire de :
 a) 12 mois
 b) 5 ans
 c) 10 ans
 =b Le délai est de 12 mois pour un compte de dépôt.
 
-?? [A] Les avoirs d'un compte inactif sont transférés à la Caisse des dépôts au terme de :
+?? [6.8] Les avoirs d'un compte inactif sont transférés à la Caisse des dépôts au terme de :
 a) 5 ans d'inactivité
 b) 10 ans d'inactivité, ou 3 ans après le décès du titulaire
 c) 30 ans d'inactivité
 =b Les titres sont préalablement liquidés.
 
-?? [A] Les sommes transférées à la Caisse des dépôts au titre de la loi Eckert sont acquises à l'État :
+?? [6.8] Les sommes transférées à la Caisse des dépôts au titre de la loi Eckert sont acquises à l'État :
 a) immédiatement
 b) 20 ans après leur dépôt, ou 27 ans en cas de décès du titulaire
 c) jamais
 =b Les ayants droit peuvent les rechercher sur le site Ciclade.
 
-?? [A] Lors du transfert d'un compte-titres inactif à la Caisse des dépôts, les titres :
+?? [6.8] Lors du transfert d'un compte-titres inactif à la Caisse des dépôts, les titres :
 a) sont transférés tels quels
 b) sont liquidés et le produit de la vente est transféré
 c) sont détruits

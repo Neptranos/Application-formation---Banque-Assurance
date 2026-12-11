@@ -314,217 +314,217 @@ c> L'assurance-vie se transmet **hors succession** au(x) bénéficiaire(s) dési
 
 ## QCM d'entraînement
 
-?? [C] 20 000 € placés à 2,5 % en intérêts simples pendant 180 jours (base 360) rapportent :
+?? [12.1] 20 000 € placés à 2,5 % en intérêts simples pendant 180 jours (base 360) rapportent :
 a) 250 €
 b) 500 €
 c) 125 €
 =a 20 000 × 2,5 % × 180 / 360 = 250 €.
 
-?? [C] 5 000 € placés à 3 % en intérêts composés pendant 2 ans deviennent :
+?? [12.1] 5 000 € placés à 3 % en intérêts composés pendant 2 ans deviennent :
 a) 5 300,00 €
 b) 5 304,50 €
 c) 5 150,00 €
 =b 5 000 × 1,03² = 5 304,50 €.
 
-?? [C] Selon la règle de 72, un capital placé à 8 % par an double en environ :
+?? [12.1] Selon la règle de 72, un capital placé à 8 % par an double en environ :
 a) 6 ans
 b) 9 ans
 c) 12 ans
 =b 72 / 8 = 9 ans.
 
-?? [C] La valeur actuelle de 1 100 € reçus dans un an, au taux de 10 %, est de :
+?? [12.1] La valeur actuelle de 1 100 € reçus dans un an, au taux de 10 %, est de :
 a) 990 €
 b) 1 000 €
 c) 1 210 €
 =b 1 100 / 1,10 = 1 000 €.
 
-?? [C] Le taux mensuel équivalent à un taux annuel de 6 % est :
+?? [12.1] Le taux mensuel équivalent à un taux annuel de 6 % est :
 a) égal à 0,5 %
 b) légèrement inférieur à 0,5 %
 c) légèrement supérieur à 0,5 %
 =b Environ 0,487 % ; 0,5 % est le taux proportionnel.
 
-?? [C] Un placement rapporte 4 % alors que l'inflation est de 3 %. Son taux réel est d'environ :
+?? [12.1] Un placement rapporte 4 % alors que l'inflation est de 3 %. Son taux réel est d'environ :
 a) 7 %
 b) 1 %
 c) 3 %
 =b Taux réel ≈ taux nominal − inflation.
 
-?? [C] Le taux de rendement interne (TRI) d'un projet est le taux qui :
+?? [12.1] Le taux de rendement interne (TRI) d'un projet est le taux qui :
 a) maximise la VAN
 b) annule la VAN
 c) est égal au taux sans risque
 =b Un projet est acceptable si son TRI dépasse le taux exigé.
 
-?? [C] Un projet dont la VAN est négative au taux exigé :
+?? [12.1] Un projet dont la VAN est négative au taux exigé :
 a) a un TRI supérieur au taux exigé
 b) a un TRI inférieur au taux exigé
 c) est toujours rentable
 =b Il détruit de la valeur au regard de la rentabilité exigée.
 
-?? [C] Une obligation à taux fixe cote en dessous du pair. Son taux de rendement actuariel est :
+?? [7.3] Une obligation à taux fixe cote en dessous du pair. Son taux de rendement actuariel est :
 a) égal au taux du coupon
 b) supérieur au taux du coupon
 c) inférieur au taux du coupon
 =b L'acheteur gagne aussi l'écart jusqu'au remboursement au pair.
 
-?? [C] Les dotations aux amortissements :
+?? [12.1] Les dotations aux amortissements :
 a) sont des charges qui ne donnent pas lieu à un décaissement
 b) sont des produits exceptionnels
 c) augmentent le résultat net
 =a Elles constatent la dépréciation des immobilisations.
 
-?? [C] L'excédent brut d'exploitation se calcule avant :
+?? [12.1] L'excédent brut d'exploitation se calcule avant :
 a) les charges de personnel
 b) les dotations aux amortissements et le résultat financier
 c) les consommations en provenance des tiers
 =b Il est proche de l'EBITDA.
 
-?? [C] Une entreprise a une valeur ajoutée de 400, des charges de personnel de 250, des impôts et taxes de 10 et des dotations aux amortissements de 40. Son EBE est de :
+?? [12.1] Une entreprise a une valeur ajoutée de 400, des charges de personnel de 250, des impôts et taxes de 10 et des dotations aux amortissements de 40. Son EBE est de :
 a) 140
 b) 100
 c) 150
 =a 400 − 250 − 10 = 140 ; le résultat d'exploitation serait de 100.
 
-?? [C] Une entreprise réalise un résultat net de 50 avec 30 de dotations aux amortissements et 5 de reprises de provisions. Sa CAF est d'environ :
+?? [12.1] Une entreprise réalise un résultat net de 50 avec 30 de dotations aux amortissements et 5 de reprises de provisions. Sa CAF est d'environ :
 a) 75
 b) 85
 c) 50
 =a 50 + 30 − 5 = 75.
 
-?? [C] Le fonds de roulement se calcule comme :
+?? [12.1] Le fonds de roulement se calcule comme :
 a) capitaux permanents − actif immobilisé
 b) stocks + créances clients − dettes fournisseurs
 c) chiffre d'affaires − charges
 =a Le second calcul est celui du BFR.
 
-?? [C] Une entreprise a un fonds de roulement de 200 et un BFR de 260. Sa trésorerie nette est de :
+?? [12.1] Une entreprise a un fonds de roulement de 200 et un BFR de 260. Sa trésorerie nette est de :
 a) + 60
 b) − 60
 c) + 460
 =b Trésorerie nette = FR − BFR : elle doit recourir à des financements à court terme.
 
-?? [C] Le BFR augmente notamment lorsque :
+?? [12.1] Le BFR augmente notamment lorsque :
 a) les délais de paiement accordés aux clients s'allongent
 b) les délais de paiement obtenus des fournisseurs s'allongent
 c) les stocks diminuent
 =a Les créances clients sont un emploi d'exploitation.
 
-?? [C] Une société réalise un résultat net de 15 M€ pour des capitaux propres de 120 M€. Son ROE est de :
+?? [12.1] Une société réalise un résultat net de 15 M€ pour des capitaux propres de 120 M€. Son ROE est de :
 a) 8 %
 b) 12,5 %
 c) 15 %
 =b 15 / 120 = 12,5 %.
 
-?? [C] L'effet de levier financier est favorable à l'actionnaire lorsque :
+?? [12.1] L'effet de levier financier est favorable à l'actionnaire lorsque :
 a) la rentabilité économique est supérieure au coût de la dette
 b) la rentabilité économique est inférieure au coût de la dette
 c) l'entreprise n'a aucune dette
 =a Dans le cas contraire, l'endettement dégrade la rentabilité des capitaux propres.
 
-?? [C] Une société a une dette nette de 300 M€ et un EBITDA de 100 M€. Son levier d'endettement est de :
+?? [12.1] Une société a une dette nette de 300 M€ et un EBITDA de 100 M€. Son levier d'endettement est de :
 a) 0,33
 b) 3
 c) 30
 =b Dette nette / EBITDA = 3 années.
 
-?? [C] Les comptes consolidés des sociétés cotées de l'Union européenne sont établis selon :
+?? [12.1] Les comptes consolidés des sociétés cotées de l'Union européenne sont établis selon :
 a) le plan comptable général
 b) les normes IFRS
 c) les normes américaines
 =b Obligation en vigueur depuis 2005.
 
-?? [C] Une filiale contrôlée de manière exclusive est consolidée par :
+?? [12.1] Une filiale contrôlée de manière exclusive est consolidée par :
 a) intégration globale
 b) mise en équivalence
 c) simple inscription des dividendes reçus
 =a La mise en équivalence s'applique en cas d'influence notable.
 
-?? [C] La norme IFRS 16 concerne :
+?? [12.1] La norme IFRS 16 concerne :
 a) les contrats d'assurance
 b) les contrats de location
 c) les instruments financiers
 =b IFRS 17 traite des contrats d'assurance, IFRS 9 des instruments financiers.
 
-?? [C] La valeur d'entreprise est égale à :
+?? [12.1] La valeur d'entreprise est égale à :
 a) la capitalisation boursière diminuée de la dette nette
 b) la valeur des capitaux propres augmentée de la dette nette
 c) le total de l'actif comptable
 =b C'est la valeur de l'outil économique.
 
-?? [C] Selon le modèle de Gordon-Shapiro, une action dont le prochain dividende est de 2 €, avec une rentabilité exigée de 9 % et une croissance perpétuelle de 4 %, vaut :
+?? [12.1] Selon le modèle de Gordon-Shapiro, une action dont le prochain dividende est de 2 €, avec une rentabilité exigée de 9 % et une croissance perpétuelle de 4 %, vaut :
 a) 22,22 €
 b) 40 €
 c) 50 €
 =b 2 / (0,09 − 0,04) = 40 €.
 
-?? [C] Selon le MEDAF, avec un taux sans risque de 3 %, une prime de risque de marché de 5 % et un bêta de 0,8, la rentabilité exigée est de :
+?? [12.1] Selon le MEDAF, avec un taux sans risque de 3 %, une prime de risque de marché de 5 % et un bêta de 0,8, la rentabilité exigée est de :
 a) 7 %
 b) 8 %
 c) 6,4 %
 =a 3 % + 0,8 × 5 % = 7 %.
 
-?? [C] La diversification d'un portefeuille permet de réduire :
+?? [12.1] La diversification d'un portefeuille permet de réduire :
 a) le risque systématique
 b) le risque spécifique
 c) tous les risques
 =b Le risque de marché n'est pas diversifiable.
 
-?? [C] Deux actifs dont la corrélation est de + 1 :
+?? [12.1] Deux actifs dont la corrélation est de + 1 :
 a) offrent le bénéfice maximal de diversification
 b) n'offrent aucun bénéfice de diversification
 c) ont nécessairement le même rendement
 =b La diversification est d'autant plus efficace que la corrélation est faible.
 
-?? [C] Le taux normal de l'impôt sur les sociétés est de :
+?? [12.4] Le taux normal de l'impôt sur les sociétés est de :
 a) 25 %
 b) 33,33 %
 c) 15 %
 =a Un taux réduit de 15 % s'applique jusqu'à 42 500 € pour certaines PME.
 
-?? [C] Le régime mère-fille permet d'exonérer les dividendes reçus d'une filiale, sauf une quote-part de frais et charges de 5 %, à condition notamment de détenir au moins :
+?? [12.4] Le régime mère-fille permet d'exonérer les dividendes reçus d'une filiale, sauf une quote-part de frais et charges de 5 %, à condition notamment de détenir au moins :
 a) 5 % du capital pendant au moins 2 ans
 b) 50 % du capital pendant au moins 5 ans
 c) 95 % du capital
 =a 95 % est le seuil de l'intégration fiscale.
 
-?? [C] Un contribuable dont le revenu imposable par part atteint 40 000 € a un taux marginal d'imposition de :
+?? [12.3] Un contribuable dont le revenu imposable par part atteint 40 000 € a un taux marginal d'imposition de :
 a) 11 %
 b) 30 %
 c) 41 %
 =b La tranche à 30 % s'applique de 29 580 € à 84 577 € par part.
 
-?? [C] En 2026, le prélèvement forfaitaire unique applicable à la plupart des dividendes et plus-values mobilières représente au total :
+?? [12.3] En 2026, le prélèvement forfaitaire unique applicable à la plupart des dividendes et plus-values mobilières représente au total :
 a) 30 %
 b) 31,4 %
 c) 12,8 %
 =b 12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux.
 
-?? [C] L'option pour le barème progressif de l'impôt sur le revenu, à la place du PFU :
+?? [12.3] L'option pour le barème progressif de l'impôt sur le revenu, à la place du PFU :
 a) est globale et porte sur l'ensemble des revenus et plus-values de l'année concernés
 b) peut être choisie titre par titre
 c) est réservée aux non-résidents
 =a Elle permet notamment de bénéficier de l'abattement de 40 % sur les dividendes.
 
-?? [C] Un retrait sur un PEA ouvert depuis plus de 5 ans :
+?? [12.3] Un retrait sur un PEA ouvert depuis plus de 5 ans :
 a) entraîne la clôture du plan et l'imposition au PFU
 b) est exonéré d'impôt sur le revenu, seuls les prélèvements sociaux étant dus, sans clôture du plan
 c) est interdit
 =b Depuis la loi PACTE, les retraits partiels après 5 ans n'entraînent plus la clôture.
 
-?? [C] Pour un contrat d'assurance-vie de plus de 8 ans, les gains rachetés bénéficient d'un abattement annuel de :
+?? [12.3] Pour un contrat d'assurance-vie de plus de 8 ans, les gains rachetés bénéficient d'un abattement annuel de :
 a) 4 600 € pour une personne seule et 9 200 € pour un couple
 b) 30 500 €
 c) 152 500 €
 =a Au-delà, le taux est de 7,5 % jusqu'à 150 000 € de primes.
 
-?? [C] Au décès de l'assuré, les capitaux d'assurance-vie issus de primes versées avant 70 ans bénéficient d'un abattement par bénéficiaire de :
+?? [12.3] Au décès de l'assuré, les capitaux d'assurance-vie issus de primes versées avant 70 ans bénéficient d'un abattement par bénéficiaire de :
 a) 30 500 €
 b) 100 000 €
 c) 152 500 €
 =c Pour les primes versées après 70 ans, l'abattement est de 30 500 €, global.
 
-?? [C] L'impôt sur la fortune immobilière porte sur :
+?? [12.3] L'impôt sur la fortune immobilière porte sur :
 a) l'ensemble du patrimoine, y compris les actions
 b) le seul patrimoine immobilier net, au-delà de 1,3 million d'euros
 c) les seuls comptes bancaires

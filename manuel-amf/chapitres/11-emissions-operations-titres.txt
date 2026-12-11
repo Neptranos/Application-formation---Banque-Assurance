@@ -283,199 +283,199 @@ Les comptes **consolidés** des sociétés cotées sont établis selon les norme
 
 ## QCM d'entraînement
 
-?? [C] Dans une prise ferme :
+?? [11.1] Dans une prise ferme :
 a) la banque achète les titres à l'émetteur et supporte le risque de placement
 b) la banque place les titres sans aucune garantie
 c) l'émetteur vend directement ses titres aux particuliers
 =a L'émetteur est certain du montant levé.
 
-?? [C] Un placement non garanti (best efforts) signifie que :
+?? [11.1] Un placement non garanti (best efforts) signifie que :
 a) la banque garantit le montant levé
 b) la banque fait ses meilleurs efforts sans garantir le montant levé
 c) l'opération est interdite
 =b Le montant levé peut être inférieur à l'objectif.
 
-?? [C] Un placement privé s'adresse notamment :
+?? [11.1] Un placement privé s'adresse notamment :
 a) à des investisseurs qualifiés ou à moins de 150 personnes par État membre
 b) à l'ensemble du public
 c) uniquement aux salariés de l'émetteur
 =a Il n'exige pas de prospectus pour l'offre.
 
-?? [C] Les titres d'État français sont émis principalement :
+?? [11.1] Les titres d'État français sont émis principalement :
 a) par adjudication organisée par l'Agence France Trésor
 b) par introduction en bourse
 c) par financement participatif
 =a Les SVT participent aux adjudications.
 
-?? [C] La procédure d'introduction destinée aux particuliers, avec une fourchette de prix indicative, est :
+?? [11.2] La procédure d'introduction destinée aux particuliers, avec une fourchette de prix indicative, est :
 a) le placement global
 b) l'offre à prix ouvert
 c) la cotation directe
 =b Le placement global vise les institutionnels.
 
-?? [C] Dans une offre à prix ferme (OPF), si la demande excède l'offre :
+?? [11.2] Dans une offre à prix ferme (OPF), si la demande excède l'offre :
 a) les ordres sont servis par réduction proportionnelle
 b) le prix est relevé
 c) l'offre est annulée
 =a Le prix est fixé à l'avance.
 
-?? [C] L'option de surallocation (greenshoe) permet d'augmenter la taille d'une offre d'au plus :
+?? [11.2] L'option de surallocation (greenshoe) permet d'augmenter la taille d'une offre d'au plus :
 a) 5 %
 b) 15 %
 c) 30 %
 =b Elle est exercée en cas de forte demande.
 
-?? [C] Un engagement de lock-up est :
+?? [11.2] Un engagement de lock-up est :
 a) un engagement des actionnaires historiques de ne pas céder leurs titres pendant une durée déterminée
 b) une suspension de cotation
 c) une garantie de cours
 =a Il rassure le marché après l'introduction.
 
-?? [C] L'AMF approuve en principe un prospectus dans un délai de :
+?? [11.1] L'AMF approuve en principe un prospectus dans un délai de :
 a) 10 jours ouvrables, ou 20 pour un premier appel au marché
 b) 2 mois
 c) 48 heures
 =a Le document d'enregistrement universel accélère les approbations suivantes.
 
-?? [C] Un prospectus approuvé est valable pour d'autres offres pendant :
+?? [11.1] Un prospectus approuvé est valable pour d'autres offres pendant :
 a) 6 mois
 b) 12 mois
 c) 24 mois
 =b À condition d'être complété par des suppléments.
 
-?? [C] La publication d'un supplément au prospectus ouvre aux investisseurs un droit de retrait de :
+?? [11.1] La publication d'un supplément au prospectus ouvre aux investisseurs un droit de retrait de :
 a) 24 heures
 b) trois jours ouvrables
 c) quatorze jours calendaires
 =b Pour révoquer les ordres passés avant sa publication.
 
-?? [C] Est dispensée de prospectus une offre de titres dont la valeur nominale unitaire est d'au moins :
+?? [11.1] Est dispensée de prospectus une offre de titres dont la valeur nominale unitaire est d'au moins :
 a) 1 000 €
 b) 100 000 €
 c) 1 000 000 €
 =b D'autres dispenses existent (investisseurs qualifiés, moins de 150 personnes…).
 
-?? [C] Depuis le Listing Act, une émission d'actions fongibles avec des actions déjà admises est dispensée de prospectus si elle représente moins de :
+?? [11.1] Depuis le Listing Act, une émission d'actions fongibles avec des actions déjà admises est dispensée de prospectus si elle représente moins de :
 a) 10 % des titres déjà admis sur 12 mois
 b) 30 % des titres déjà admis sur 12 mois
 c) 50 % des titres déjà admis sur 12 mois
 =b Le seuil était auparavant de 20 %.
 
-?? [C] Les plateformes de financement participatif proposant des titres ou des prêts aux entreprises sont :
+?? [11.1] Les plateformes de financement participatif proposant des titres ou des prêts aux entreprises sont :
 a) agréées par l'AMF comme prestataires de services de financement participatif
 b) libres de toute autorisation
 c) agréées par l'ESMA
 =a Règlement européen 2020/1503.
 
-?? [C] Un investisseur non averti sur une plateforme de financement participatif bénéficie d'un délai de réflexion de :
+?? [11.1] Un investisseur non averti sur une plateforme de financement participatif bénéficie d'un délai de réflexion de :
 a) 48 heures
 b) 4 jours calendaires
 c) 14 jours calendaires
 =b Il peut révoquer son offre sans frais ni motif.
 
-?? [C] Le montant maximal qu'un porteur de projet peut lever via les plateformes de financement participatif européennes est de :
+?? [11.1] Le montant maximal qu'un porteur de projet peut lever via les plateformes de financement participatif européennes est de :
 a) 1 M€ sur 12 mois
 b) 5 M€ sur 12 mois
 c) 12 M€ sur 12 mois
 =b Au-delà, d'autres régimes s'appliquent.
 
-?? [C] Une société émet 1 action nouvelle pour 5 anciennes au prix de 30 € ; le cours est de 42 €. La valeur théorique du DPS est de :
+?? [11.2] Une société émet 1 action nouvelle pour 5 anciennes au prix de 30 € ; le cours est de 42 €. La valeur théorique du DPS est de :
 a) 2 €
 b) 2,40 €
 c) 12 €
 =a (42 − 30) × 1 / 6 = 2 €.
 
-?? [C] Dans le même exemple, le cours théorique ex-droit est de :
+?? [11.2] Dans le même exemple, le cours théorique ex-droit est de :
 a) 40 €
 b) 42 €
 c) 36 €
 =a (5 × 42 + 30) / 6 = 40 €, soit 42 − 2.
 
-?? [C] Le droit préférentiel de souscription :
+?? [11.2] Le droit préférentiel de souscription :
 a) est détachable et négociable pendant la période de souscription
 b) n'existe que pour les augmentations de capital par incorporation de réserves
 c) ne peut jamais être supprimé
 =a Il peut être supprimé par l'assemblée générale extraordinaire.
 
-?? [C] La période de souscription d'une augmentation de capital avec DPS ne peut être inférieure à :
+?? [11.2] La période de souscription d'une augmentation de capital avec DPS ne peut être inférieure à :
 a) 2 jours de bourse
 b) 5 jours de bourse
 c) 30 jours de bourse
 =b Les droits sont négociables pendant cette période.
 
-?? [C] Après une division du nominal par 10, un actionnaire qui détenait 50 actions à 300 € détient en théorie :
+?? [11.2] Après une division du nominal par 10, un actionnaire qui détenait 50 actions à 300 € détient en théorie :
 a) 50 actions à 30 €
 b) 500 actions à 30 €
 c) 500 actions à 300 €
 =b La valeur du portefeuille (15 000 €) est inchangée.
 
-?? [C] Pour percevoir un dividende, un investisseur doit avoir acheté l'action au plus tard :
+?? [11.2] Pour percevoir un dividende, un investisseur doit avoir acheté l'action au plus tard :
 a) le jour du détachement
 b) la veille du jour du détachement
 c) le jour de la mise en paiement
 =b Le jour du détachement, l'action cote sans le dividende.
 
-?? [C] Avec un cycle de règlement à J+2, la date d'arrêté des positions (record date) d'un dividende intervient :
+?? [11.2] Avec un cycle de règlement à J+2, la date d'arrêté des positions (record date) d'un dividende intervient :
 a) la veille du détachement
 b) un jour ouvré après la date de détachement
 c) le jour de l'assemblée générale
 =b Avec J+1, elle coïncidera avec la date de détachement.
 
-?? [C] Le dépôt d'une offre publique est obligatoire lorsqu'une personne vient à détenir plus de :
+?? [11.2] Le dépôt d'une offre publique est obligatoire lorsqu'une personne vient à détenir plus de :
 a) 25 % du capital ou des droits de vote
 b) 30 % du capital ou des droits de vote
 c) 50 % du capital ou des droits de vote
 =b Pour les sociétés cotées sur un marché réglementé.
 
-?? [C] Une personne qui détient 40 % des droits de vote d'une société cotée et augmente sa participation de 2 % en six mois :
+?? [11.2] Une personne qui détient 40 % des droits de vote d'une société cotée et augmente sa participation de 2 % en six mois :
 a) n'a aucune obligation
 b) doit déposer une offre publique
 c) perd ses droits de vote
 =b C'est l'« excès de vitesse » : au moins 1 % en moins de douze mois entre 30 et 50 %.
 
-?? [C] Une offre publique en procédure normale dure au moins :
+?? [11.2] Une offre publique en procédure normale dure au moins :
 a) 10 jours de bourse
 b) 25 jours de bourse
 c) 3 mois
 =b La procédure simplifiée est plus courte.
 
-?? [C] Une offre publique est caduque si, à sa clôture, l'initiateur ne détient pas plus de :
+?? [11.2] Une offre publique est caduque si, à sa clôture, l'initiateur ne détient pas plus de :
 a) 30 % du capital ou des droits de vote
 b) 50 % du capital ou des droits de vote
 c) 90 % du capital ou des droits de vote
 =b C'est le seuil de caducité.
 
-?? [C] Le retrait obligatoire est possible lorsque les minoritaires ne détiennent pas plus de :
+?? [11.2] Le retrait obligatoire est possible lorsque les minoritaires ne détiennent pas plus de :
 a) 5 % du capital et des droits de vote
 b) 10 % du capital et des droits de vote
 c) 25 % du capital et des droits de vote
 =b Seuil issu de la loi PACTE de 2019.
 
-?? [C] Dans une fusion-absorption, les actionnaires de la société absorbée :
+?? [11.2] Dans une fusion-absorption, les actionnaires de la société absorbée :
 a) reçoivent des actions de la société absorbante selon une parité d'échange
 b) perdent leurs titres sans contrepartie
 c) reçoivent obligatoirement du numéraire
 =a Un commissaire à la fusion se prononce sur la parité.
 
-?? [C] Un programme de rachat d'actions est limité à :
+?? [11.2] Un programme de rachat d'actions est limité à :
 a) 5 % du capital, pour 12 mois
 b) 10 % du capital, pour 18 mois au maximum
 c) 20 % du capital, pour 24 mois
 =b Les actions autodétenues sont privées de droit de vote et de dividende.
 
-?? [C] En assemblée générale extraordinaire, les décisions sont prises à la majorité :
+?? [11.2] En assemblée générale extraordinaire, les décisions sont prises à la majorité :
 a) simple des voix exprimées
 b) des deux tiers des voix exprimées
 c) des trois quarts des actionnaires présents
 =b Le quorum est d'un quart sur première convocation.
 
-?? [C] En assemblée générale ordinaire sur deuxième convocation, le quorum requis est de :
+?? [11.2] En assemblée générale ordinaire sur deuxième convocation, le quorum requis est de :
 a) un cinquième des actions
 b) un quart des actions
 c) aucun quorum
 =c Sur première convocation, il est d'un cinquième.
 
-?? [C] Le rapport financier annuel d'une société cotée doit être publié dans un délai de :
+?? [12.2] Le rapport financier annuel d'une société cotée doit être publié dans un délai de :
 a) 3 mois suivant la clôture
 b) 4 mois suivant la clôture
 c) 6 mois suivant la clôture
