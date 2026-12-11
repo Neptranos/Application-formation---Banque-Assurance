@@ -231,34 +231,34 @@ Le programme cite, parmi les exemples de pratiques interdites, le **front runnin
 ## QCM d'entraînement
 
 ?? [4] Pour qu'une information soit privilégiée, elle doit notamment :
-a) être précise, non publique et susceptible d'influencer sensiblement le cours
+a) permettre de savoir avec certitude si le cours montera ou baissera
 b) avoir été publiée par l'émetteur
-c) permettre de savoir avec certitude si le cours montera ou baissera
-=a Il n'est pas nécessaire de connaître le sens de la variation du cours.
+c) être précise, non publique et susceptible d'influencer sensiblement le cours
+=c Il n'est pas nécessaire de connaître le sens de la variation du cours.
 
 ?? [4] Le critère de l'influence sensible sur le cours s'apprécie au regard :
-a) de la variation effectivement constatée le lendemain
-b) de l'usage qu'en ferait un investisseur raisonnable pour fonder sa décision
-c) de l'avis de l'émetteur
-=b C'est le test de l'investisseur raisonnable.
+a) de l'avis de l'émetteur
+b) de la variation effectivement constatée le lendemain
+c) de l'usage qu'en ferait un investisseur raisonnable pour fonder sa décision
+=c C'est le test de l'investisseur raisonnable.
 
 ?? [4] Le règlement MAR s'applique à une opération de gré à gré sur un dérivé dont le sous-jacent est une action cotée sur Euronext Paris :
-a) non, car l'opération n'a pas lieu sur un marché
-b) oui, MAR couvre les instruments dont le prix dépend d'instruments cotés, quel que soit le lieu de la transaction
-c) seulement si le montant dépasse 1 million d'euros
-=b Le lieu de la transaction est indifférent.
+a) oui, MAR couvre les instruments dont le prix dépend d'instruments cotés, quel que soit le lieu de la transaction
+b) seulement si le montant dépasse 1 million d'euros
+c) non, car l'opération n'a pas lieu sur un marché
+=a Le lieu de la transaction est indifférent.
 
 ?? [4] L'annulation d'un ordre de bourse, décidée grâce à une information privilégiée obtenue après la passation de l'ordre :
-a) est toujours licite
+a) n'est visée que si l'ordre portait sur plus de 5 % du capital
 b) peut constituer une opération d'initié
-c) n'est visée que si l'ordre portait sur plus de 5 % du capital
+c) est toujours licite
 =b MAR vise expressément l'annulation ou la modification d'un ordre.
 
 ?? [4] Peut être qualifiée d'initiée :
-a) seulement un dirigeant de l'émetteur
-b) toute personne qui détient une information privilégiée et sait ou devrait savoir qu'elle l'est
+a) toute personne qui détient une information privilégiée et sait ou devrait savoir qu'elle l'est
+b) seulement un dirigeant de l'émetteur
 c) seulement un professionnel de la finance
-=b Y compris une personne qui l'a obtenue de façon fortuite.
+=a Y compris une personne qui l'a obtenue de façon fortuite.
 
 ?? [4] Un dirigeant qui confie à un ami, au cours d'un dîner, que sa société va être rachetée, sans que l'ami n'achète de titres :
 a) ne commet aucun manquement puisque l'ami n'a rien acheté
@@ -267,10 +267,10 @@ c) commet une manipulation de marché
 =b La divulgation est sanctionnée même si l'information n'est pas utilisée.
 
 ?? [4] La communication d'une information privilégiée à l'avocat qui prépare l'opération concernée :
-a) est une divulgation illicite
-b) est licite, car elle a lieu dans le cadre normal de l'exercice d'une profession
-c) doit être autorisée par l'AMF
-=b L'avocat est inscrit sur la liste d'initiés.
+a) doit être autorisée par l'AMF
+b) est une divulgation illicite
+c) est licite, car elle a lieu dans le cadre normal de l'exercice d'une profession
+=c L'avocat est inscrit sur la liste d'initiés.
 
 ?? [4] Passer de nombreux ordres d'achat sans intention de les exécuter, pour faire croire à une forte demande, puis les annuler, est :
 a) une pratique de marché admise
@@ -280,21 +280,21 @@ c) une opération d'initié
 
 ?? [4] Un internaute qui diffuse sur un forum une fausse information sur une société cotée, sans acheter ni vendre de titres :
 a) ne commet aucun abus puisqu'il n'a pas opéré
-b) peut commettre une manipulation de marché par diffusion d'informations fausses ou trompeuses
-c) commet une opération d'initié
-=b Aucune transaction n'est nécessaire.
+b) commet une opération d'initié
+c) peut commettre une manipulation de marché par diffusion d'informations fausses ou trompeuses
+=c Aucune transaction n'est nécessaire.
 
 ?? [4] Acheter massivement une action quelques minutes avant la clôture pour en fixer artificiellement le cours de clôture est :
-a) du *marking the close*, une manipulation de marché
+a) une opération de stabilisation
 b) un contrat de liquidité
-c) une opération de stabilisation
-=a Il s'agit de fixer le cours à un niveau artificiel.
+c) du *marking the close*, une manipulation de marché
+=c Il s'agit de fixer le cours à un niveau artificiel.
 
 ?? [4] En France, le contrat de liquidité conclu entre un émetteur et un prestataire est :
-a) interdit
-b) une pratique de marché admise par l'AMF
-c) une opération d'initié par nature
-=b Il bénéficie d'une présomption de légitimité s'il respecte les conditions fixées.
+a) une opération d'initié par nature
+b) interdit
+c) une pratique de marché admise par l'AMF
+=c Il bénéficie d'une présomption de légitimité s'il respecte les conditions fixées.
 
 ?? [4] Un programme de rachat d'actions bénéficie de la présomption de légitimité prévue par MAR :
 a) dans tous les cas
@@ -309,21 +309,21 @@ c) jamais
 =a Il permet de tester l'intérêt d'investisseurs avant une opération.
 
 ?? [4] Un émetteur doit rendre publique une information privilégiée qui le concerne directement :
-a) dès que possible
+a) lors de la prochaine assemblée générale
 b) dans un délai d'un mois
-c) lors de la prochaine assemblée générale
-=a Sauf différé justifié.
+c) dès que possible
+=c Sauf différé justifié.
 
 ?? [4] Parmi ces conditions, laquelle est exigée pour différer la publication d'une information privilégiée ?
-a) l'accord préalable de l'AMF
-b) la capacité de l'émetteur à assurer la confidentialité de l'information
+a) la capacité de l'émetteur à assurer la confidentialité de l'information
+b) l'accord préalable de l'AMF
 c) l'accord des principaux actionnaires
-=b L'AMF est informée du différé au moment de la publication, pas avant.
+=a L'AMF est informée du différé au moment de la publication, pas avant.
 
 ?? [4] Si une rumeur précise montre que la confidentialité d'une information dont la publication a été différée n'est plus assurée, l'émetteur doit :
-a) maintenir le différé
+a) démentir la rumeur
 b) publier l'information immédiatement
-c) démentir la rumeur
+c) maintenir le différé
 =b La condition de confidentialité n'est plus remplie.
 
 ?? [4] Les listes d'initiés doivent être conservées au moins :
@@ -345,22 +345,22 @@ c) 60 jours calendaires
 =b Elle s'applique même au dirigeant qui ne détient aucune information privilégiée.
 
 ?? [4] La conjointe d'un dirigeant d'une société cotée qui achète des actions de cette société :
-a) n'a aucune déclaration à faire
-b) doit déclarer son opération en tant que personne étroitement liée, au-delà du seuil applicable
+a) doit déclarer son opération en tant que personne étroitement liée, au-delà du seuil applicable
+b) n'a aucune déclaration à faire
 c) doit obtenir l'autorisation de l'AMF
-=b Les personnes étroitement liées aux dirigeants sont soumises à la même obligation.
+=a Les personnes étroitement liées aux dirigeants sont soumises à la même obligation.
 
 ?? [4] Un prestataire qui suspecte qu'un ordre de son client, finalement annulé, pourrait constituer une manipulation de marché doit :
-a) ne rien faire, puisque l'ordre n'a pas été exécuté
-b) déclarer sans délai l'ordre suspect à l'AMF (STOR)
-c) en informer le client
-=b La STOR couvre aussi les ordres non exécutés et reste confidentielle.
+a) déclarer sans délai l'ordre suspect à l'AMF (STOR)
+b) en informer le client
+c) ne rien faire, puisque l'ordre n'a pas été exécuté
+=a La STOR couvre aussi les ordres non exécutés et reste confidentielle.
 
 ?? [4] La déclaration d'ordres et de transactions suspects d'abus de marché est adressée :
-a) à Tracfin
-b) à l'AMF
-c) à Euronext
-=b Tracfin reçoit les déclarations de soupçon de blanchiment.
+a) à l'AMF
+b) à Euronext
+c) à Tracfin
+=a Tracfin reçoit les déclarations de soupçon de blanchiment.
 
 ?? [4] Une opération d'initié est punie pénalement au maximum de :
 a) 2 ans d'emprisonnement et 1,5 million d'euros d'amende
@@ -370,9 +370,9 @@ c) 10 ans d'emprisonnement et 750 000 € d'amende
 
 ?? [4] Depuis la loi du 21 juin 2016, une personne soupçonnée d'opération d'initié :
 a) peut être sanctionnée par l'AMF puis condamnée pénalement pour les mêmes faits
-b) ne peut être poursuivie que par une seule voie, administrative ou pénale, choisie après concertation entre l'AMF et le PNF
-c) ne peut plus être poursuivie pénalement
-=b C'est le mécanisme d'aiguillage.
+b) ne peut plus être poursuivie pénalement
+c) ne peut être poursuivie que par une seule voie, administrative ou pénale, choisie après concertation entre l'AMF et le PNF
+=c C'est le mécanisme d'aiguillage.
 
 ?? [12.2] Un investisseur qui franchit à la hausse le seuil de 10 % du capital d'une société cotée sur Euronext Paris doit le déclarer à la société et à l'AMF :
 a) le jour même
@@ -387,19 +387,19 @@ c) 33,33 % et 66,67 %
 =b Elle porte sur les six mois à venir.
 
 ?? [12.2] Le défaut de déclaration d'un franchissement de seuil légal est notamment sanctionné par :
-a) la nullité des achats
-b) la privation des droits de vote excédant la fraction non déclarée pendant deux ans
+a) la privation des droits de vote excédant la fraction non déclarée pendant deux ans
+b) la nullité des achats
 c) la radiation de la société de la cote
-=b L'AMF peut aussi prononcer des sanctions.
+=a L'AMF peut aussi prononcer des sanctions.
 
 ?? [4] Accepter l'ordre de souscription d'un client après l'heure limite de centralisation, tout en l'exécutant sur la valeur liquidative du jour, constitue :
-a) du late trading
-b) une pratique de marché admise
-c) une opération de stabilisation
-=a Cette pratique est interdite.
+a) une pratique de marché admise
+b) une opération de stabilisation
+c) du late trading
+=c Cette pratique est interdite.
 
 ?? [4] Les allers-retours rapides sur un OPC visant à profiter de décalages entre sa valeur liquidative et la valeur réelle de ses actifs constituent :
 a) du market timing
-b) un contrat de liquidité
-c) une gestion indicielle
+b) une gestion indicielle
+c) un contrat de liquidité
 =a L'exécution à cours inconnu et les droits acquis au fonds permettent de le décourager.

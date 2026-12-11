@@ -259,45 +259,45 @@ La finance durable représente à elle seule **15 questions** de l'examen (parag
 ## QCM d'entraînement
 
 ?? [8.5] Un OPCVM est régi par :
-a) la directive AIFM
-b) la directive UCITS
-c) le règlement MiCA
-=b Les FIA relèvent de la directive AIFM.
+a) la directive UCITS
+b) le règlement MiCA
+c) la directive AIFM
+=a Les FIA relèvent de la directive AIFM.
 
 ?? [8.5] Un fonds qui n'est pas un OPCVM est :
-a) un FIA
-b) un fonds interdit
+a) un fonds interdit
+b) un FIA
 c) un produit structuré
-=a Tout OPC non coordonné est un fonds d'investissement alternatif.
+=b Tout OPC non coordonné est un fonds d'investissement alternatif.
 
 ?? [8.4] La directive AIFM encadre principalement :
-a) le gestionnaire du fonds
-b) les seuls actifs éligibles
-c) la fiscalité des porteurs
-=a La directive UCITS encadre surtout le produit.
+a) la fiscalité des porteurs
+b) le gestionnaire du fonds
+c) les seuls actifs éligibles
+=b La directive UCITS encadre surtout le produit.
 
 ?? [8.2.1] Un OPCVM doit permettre le rachat de ses parts au moins :
-a) une fois par an
-b) deux fois par mois
-c) une fois par trimestre
-=b En pratique, la plupart sont quotidiens.
+a) une fois par trimestre
+b) une fois par an
+c) deux fois par mois
+=c En pratique, la plupart sont quotidiens.
 
 ?? [8.5] Le souscripteur d'une SICAV est :
 a) un actionnaire disposant d'un droit de vote en assemblée générale
-b) un porteur de parts sans droit de vote
-c) un créancier de la société de gestion
+b) un créancier de la société de gestion
+c) un porteur de parts sans droit de vote
 =a La SICAV est une société.
 
 ?? [8.5] Un FCP :
-a) est une société anonyme
-b) est une copropriété d'instruments financiers sans personnalité morale
-c) est obligatoirement un FIA
-=b La société de gestion agit au nom des porteurs.
+a) est une copropriété d'instruments financiers sans personnalité morale
+b) est obligatoirement un FIA
+c) est une société anonyme
+=a La société de gestion agit au nom des porteurs.
 
 ?? [8.5] Les parts de capitalisation d'un OPC :
-a) versent chaque année leurs revenus aux porteurs
+a) ne peuvent pas être rachetées
 b) réinvestissent les revenus, qui viennent augmenter la valeur liquidative
-c) ne peuvent pas être rachetées
+c) versent chaque année leurs revenus aux porteurs
 =b Les parts de distribution versent les revenus.
 
 ?? [8.5] Un FCPI doit investir au moins :
@@ -307,40 +307,40 @@ c) 90 % dans des PME innovantes
 =b Le FCPR doit investir au moins 50 % en titres non cotés.
 
 ?? [8.5] Un OPCI doit détenir au moins :
-a) 60 % d'actifs immobiliers
-b) 90 % d'actifs immobiliers
-c) 30 % d'actifs immobiliers
-=a Il détient aussi une poche de liquidités.
+a) 30 % d'actifs immobiliers
+b) 60 % d'actifs immobiliers
+c) 90 % d'actifs immobiliers
+=b Il détient aussi une poche de liquidités.
 
 ?? [8.5] Les parts de SCPI présentent notamment :
-a) une liquidité quotidienne garantie
+a) une garantie du capital
 b) une liquidité réduite et des frais d'entrée élevés
-c) une garantie du capital
+c) une liquidité quotidienne garantie
 =b Elles sont destinées à un placement de long terme.
 
 ?? [8.5] Un fonds monétaire :
-a) est garanti comme un dépôt bancaire
+a) est réservé aux banques
 b) investit dans des instruments du marché monétaire à court terme et n'est pas garanti
-c) est réservé aux banques
+c) est garanti comme un dépôt bancaire
 =b Son rendement suit les taux monétaires.
 
 ?? [8.5] Un ETF à réplication synthétique :
-a) détient toutes les valeurs de l'indice
+a) n'est pas coté
 b) obtient la performance de l'indice grâce à un swap, d'où un risque de contrepartie
-c) n'est pas coté
+c) détient toutes les valeurs de l'indice
 =b Le risque de contrepartie est plafonné à 10 % de l'actif pour un OPCVM.
 
 ?? [8.5] Les parts d'un ETF :
-a) se négocient en bourse tout au long de la séance
+a) sont réservées aux investisseurs professionnels
 b) ne peuvent être rachetées qu'une fois par mois
-c) sont réservées aux investisseurs professionnels
-=a Des teneurs de marché assurent la liquidité.
+c) se négocient en bourse tout au long de la séance
+=c Des teneurs de marché assurent la liquidité.
 
 ?? [8.1] Le dépositaire d'un OPC :
-a) prend les décisions d'investissement
-b) conserve les actifs et contrôle la régularité des décisions de la société de gestion
+a) conserve les actifs et contrôle la régularité des décisions de la société de gestion
+b) prend les décisions d'investissement
 c) certifie les comptes du fonds
-=b La certification revient au commissaire aux comptes.
+=a La certification revient au commissaire aux comptes.
 
 ?? [8.1] Le dépositaire d'un OPCVM doit être :
 a) la société de gestion elle-même
@@ -349,58 +349,58 @@ c) l'AMF
 =b Il est responsable de la restitution des instruments conservés.
 
 ?? [8.1] Les comptes d'un OPC sont certifiés par :
-a) le dépositaire
+a) le centralisateur
 b) le commissaire aux comptes
-c) le centralisateur
+c) le dépositaire
 =b Il contrôle aussi la composition de l'actif.
 
 ?? [7.8] Un fonds a un actif de 61 M€, des dettes de 1 M€ et 500 000 parts. Sa valeur liquidative est de :
-a) 122 €
+a) 12 €
 b) 120 €
-c) 12 €
+c) 122 €
 =b (61 − 1) / 0,5 = 120 €.
 
 ?? [7.8] Les ordres de souscription et de rachat de parts d'OPC sont exécutés :
-a) à cours connu
-b) à cours inconnu, sur la prochaine valeur liquidative
-c) au cours choisi par le client
-=b Cette règle évite le market timing.
+a) à cours inconnu, sur la prochaine valeur liquidative
+b) au cours choisi par le client
+c) à cours connu
+=a Cette règle évite le market timing.
 
 ?? [7.8] Un droit d'entrée « acquis au fonds » :
-a) rémunère le distributeur
-b) bénéficie aux porteurs existants en couvrant les coûts d'investissement des sommes nouvelles
-c) est reversé à l'AMF
-=b Les droits non acquis rémunèrent la société de gestion ou le distributeur.
+a) est reversé à l'AMF
+b) rémunère le distributeur
+c) bénéficie aux porteurs existants en couvrant les coûts d'investissement des sommes nouvelles
+=c Les droits non acquis rémunèrent la société de gestion ou le distributeur.
 
 ?? [8.2.1] Selon la règle « 5/10/40 », un OPCVM :
-a) peut détenir jusqu'à 10 % d'un même émetteur si les lignes dépassant 5 % ne représentent pas plus de 40 % de l'actif
+a) ne peut investir plus de 5 % en actions
 b) doit détenir au moins 40 émetteurs
-c) ne peut investir plus de 5 % en actions
-=a C'est la règle de diversification de base.
+c) peut détenir jusqu'à 10 % d'un même émetteur si les lignes dépassant 5 % ne représentent pas plus de 40 % de l'actif
+=c C'est la règle de diversification de base.
 
 ?? [8.2.1] Un OPCVM peut investir jusqu'à 100 % de son actif en titres d'un même État à condition notamment de détenir :
-a) au moins deux émissions
-b) au moins six émissions différentes, aucune ne dépassant 30 % de l'actif
+a) au moins six émissions différentes, aucune ne dépassant 30 % de l'actif
+b) au moins deux émissions
 c) une seule émission notée AAA
-=b Sinon, la limite est de 35 %.
+=a Sinon, la limite est de 35 %.
 
 ?? [8.2.1] Un OPCVM détient six lignes de 7 % chacune (soit 42 % de l'actif) et le reste en lignes inférieures à 5 %. Il :
-a) respecte la règle des 5/10/40
-b) ne respecte pas la règle des 5/10/40
-c) n'est soumis à aucune règle
-=b Les lignes de plus de 5 % dépassent ensemble 40 %.
+a) ne respecte pas la règle des 5/10/40
+b) n'est soumis à aucune règle
+c) respecte la règle des 5/10/40
+=a Les lignes de plus de 5 % dépassent ensemble 40 %.
 
 ?? [8.2.1] Le plafonnement des rachats (gate) consiste à :
-a) suspendre définitivement le fonds
-b) n'exécuter qu'une partie des rachats lorsque les demandes dépassent un seuil, le reste étant reporté
-c) refuser les souscriptions
-=b C'est un outil de gestion de la liquidité.
+a) n'exécuter qu'une partie des rachats lorsque les demandes dépassent un seuil, le reste étant reporté
+b) refuser les souscriptions
+c) suspendre définitivement le fonds
+=a C'est un outil de gestion de la liquidité.
 
 ?? [8.2.1] Le swing pricing consiste à :
-a) ajuster la valeur liquidative pour faire supporter les coûts de mouvement aux investisseurs entrants ou sortants
+a) modifier la stratégie d'investissement
 b) changer de dépositaire
-c) modifier la stratégie d'investissement
-=a Il protège les porteurs qui restent dans le fonds.
+c) ajuster la valeur liquidative pour faire supporter les coûts de mouvement aux investisseurs entrants ou sortants
+=c Il protège les porteurs qui restent dans le fonds.
 
 ?? [8.4] Depuis la directive (UE) 2024/927, les fonds ouverts doivent sélectionner au moins :
 a) un outil de gestion de la liquidité
@@ -410,27 +410,27 @@ c) cinq outils de gestion de la liquidité
 
 ?? [8.4] En gestion sous mandat, le relevé périodique est adressé au client au moins :
 a) chaque mois
-b) chaque trimestre
-c) chaque année
-=b Il est complété par l'alerte en cas de baisse de 10 %.
+b) chaque année
+c) chaque trimestre
+=c Il est complété par l'alerte en cas de baisse de 10 %.
 
 ?? [8.4] En gestion sous mandat, les rétrocessions versées par des sociétés de gestion :
-a) peuvent être conservées si le client en est informé
-b) doivent être reversées au client, sauf avantages non monétaires mineurs
-c) sont versées à l'AMF
-=b Même règle que pour le conseil indépendant.
+a) sont versées à l'AMF
+b) peuvent être conservées si le client en est informé
+c) doivent être reversées au client, sauf avantages non monétaires mineurs
+=c Même règle que pour le conseil indépendant.
 
 ?? [8.5] Les sommes investies dans un plan d'épargne entreprise sont en principe bloquées :
 a) 2 ans
-b) 5 ans
-c) jusqu'à la retraite
-=b Sauf cas de déblocage anticipé prévus par la loi.
+b) jusqu'à la retraite
+c) 5 ans
+=c Sauf cas de déblocage anticipé prévus par la loi.
 
 ?? [8.5] Un FCPE est doté :
-a) d'un conseil de surveillance comprenant des représentants des salariés porteurs de parts
+a) d'un médiateur propre
 b) d'une assemblée générale d'actionnaires
-c) d'un médiateur propre
-=a Il examine la gestion et exerce, le cas échéant, les droits de vote.
+c) d'un conseil de surveillance comprenant des représentants des salariés porteurs de parts
+=c Il examine la gestion et exerce, le cas échéant, les droits de vote.
 
 ?? [8.6] Une gestion « top-down » :
 a) part de l'analyse des entreprises, titre par titre
@@ -445,70 +445,70 @@ c) 8
 =a (10 − 2) / 16 = 0,5.
 
 ?? [8.2.2] Une faible tracking error caractérise :
-a) un fonds de gestion alternative
+a) un FCPR
 b) un fonds indiciel
-c) un FCPR
+c) un fonds de gestion alternative
 =b L'écart de suivi mesure la proximité avec l'indice.
 
 ?? [8.2.2] Le ratio d'information rapporte :
 a) la surperformance par rapport à l'indice à la tracking error
-b) le rendement à la volatilité totale
-c) les frais à la performance
+b) les frais à la performance
+c) le rendement à la volatilité totale
 =a Il mesure la régularité de la surperformance.
 
 ?? [8.1] Dans la gestion alternative, le prime broker est :
-a) le courtier principal qui fournit au fonds financement, prêt de titres, exécution et conservation
+a) le régulateur des fonds alternatifs
 b) le commissaire aux comptes du fonds
-c) le régulateur des fonds alternatifs
-=a Il peut réutiliser, dans les limites prévues, les actifs remis en garantie.
+c) le courtier principal qui fournit au fonds financement, prêt de titres, exécution et conservation
+=c Il peut réutiliser, dans les limites prévues, les actifs remis en garantie.
 
 ?? [8.1] Pour certains FIA investis en immobilier ou en titres non cotés, l'évaluation indépendante des actifs peut être confiée :
-a) à un expert externe en évaluation
-b) au distributeur du fonds
+a) au distributeur du fonds
+b) à un expert externe en évaluation
 c) aux porteurs de parts
-=a Il apporte un regard indépendant sur des actifs difficiles à valoriser.
+=b Il apporte un regard indépendant sur des actifs difficiles à valoriser.
 
 ?? [8.1] Le RCCI d'une société de gestion doit être titulaire :
-a) d'une carte professionnelle délivrée par l'AMF
-b) d'un agrément de la BCE
-c) d'une immatriculation à l'ORIAS
-=a C'est l'une des obligations de la société de gestion vis-à-vis du régulateur.
+a) d'un agrément de la BCE
+b) d'une immatriculation à l'ORIAS
+c) d'une carte professionnelle délivrée par l'AMF
+=c C'est l'une des obligations de la société de gestion vis-à-vis du régulateur.
 
 ?? [8.5] Une SICAF se distingue d'une SICAV par :
 a) son capital fixe : pas de rachats à la demande, les actions s'échangent sur le marché
-b) son capital variable
-c) l'absence de dépositaire
+b) l'absence de dépositaire
+c) son capital variable
 =a SICAF signifie société d'investissement à capital fixe.
 
 ?? [8.5] Un groupement forestier d'investissement (GFI) investit principalement dans :
 a) des forêts
-b) des obligations d'État
-c) des crypto-actifs
+b) des crypto-actifs
+c) des obligations d'État
 =a Ses parts peuvent être offertes au public sous le contrôle de l'AMF.
 
 ?? [8.6] Un fonds investi exclusivement dans les petites et moyennes capitalisations européennes pratique une gestion :
-a) thématique
-b) indicielle
-c) à formule
-=a La gestion thématique peut porter sur une taille de sociétés, un secteur ou une zone géographique.
+a) indicielle
+b) à formule
+c) thématique
+=c La gestion thématique peut porter sur une taille de sociétés, un secteur ou une zone géographique.
 
 ?? [8.6] Une gestion indicielle (passive) consiste à :
-a) répliquer la performance d'un indice de référence au moindre coût
-b) chercher à battre largement son indice par une sélection de titres
-c) rechercher une performance absolue quelle que soit l'évolution des marchés
-=a C'est la gestion des ETF ; la recherche de performance absolue caractérise la gestion alternative.
+a) chercher à battre largement son indice par une sélection de titres
+b) rechercher une performance absolue quelle que soit l'évolution des marchés
+c) répliquer la performance d'un indice de référence au moindre coût
+=c C'est la gestion des ETF ; la recherche de performance absolue caractérise la gestion alternative.
 
 ?? [8.2.1] Une SICAV ou un FCP peut être organisé en plusieurs compartiments :
-a) qui correspondent à des stratégies d'investissement distinctes au sein d'une même structure
-b) qui sont obligatoirement cotés
-c) qui ont chacun un dépositaire différent
-=a Chaque compartiment a son propre actif.
+a) qui sont obligatoirement cotés
+b) qui ont chacun un dépositaire différent
+c) qui correspondent à des stratégies d'investissement distinctes au sein d'une même structure
+=c Chaque compartiment a son propre actif.
 
 ?? [8.2.1] Un OPCVM ne peut placer plus de 20 % de son actif en dépôts auprès :
-a) d'un même établissement de crédit
+a) de tous les établissements de crédit confondus
 b) de la Banque de France
-c) de tous les établissements de crédit confondus
-=a C'est une règle de diversification du risque de contrepartie.
+c) d'un même établissement de crédit
+=c C'est une règle de diversification du risque de contrepartie.
 
 ?? [8.2.1] Les règles de fonctionnement d'un FCP figurent dans :
 a) son règlement
@@ -523,10 +523,10 @@ c) dépasse le plafond de 10 % par émetteur
 =a Aucune ligne ne dépasse 10 % et leur total est de 38 %.
 
 ?? [8.2.1] Les parts de distribution d'un OPC :
-a) versent aux porteurs les revenus perçus par le fonds
-b) réinvestissent les revenus
+a) réinvestissent les revenus
+b) versent aux porteurs les revenus perçus par le fonds
 c) ne peuvent être détenues que par des sociétés
-=a Les parts de capitalisation réinvestissent les revenus.
+=b Les parts de capitalisation réinvestissent les revenus.
 
 ?? [8.2.1] Le risque de contrepartie d'un OPCVM sur un dérivé de gré à gré conclu avec un établissement de crédit est limité à :
 a) 10 % de son actif
@@ -536,6 +536,6 @@ c) 50 % de son actif
 
 ?? [8.2.1] Un OPCVM peut emprunter :
 a) à titre temporaire, dans la limite de 10 % de son actif
-b) sans limite
-c) jamais
+b) jamais
+c) sans limite
 =a Les emprunts ne servent pas à faire levier.

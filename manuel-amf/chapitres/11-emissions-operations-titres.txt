@@ -285,39 +285,39 @@ Les comptes **consolidés** des sociétés cotées sont établis selon les norme
 
 ?? [11.1] Dans une prise ferme :
 a) la banque achète les titres à l'émetteur et supporte le risque de placement
-b) la banque place les titres sans aucune garantie
-c) l'émetteur vend directement ses titres aux particuliers
+b) l'émetteur vend directement ses titres aux particuliers
+c) la banque place les titres sans aucune garantie
 =a L'émetteur est certain du montant levé.
 
 ?? [11.1] Un placement non garanti (best efforts) signifie que :
-a) la banque garantit le montant levé
-b) la banque fait ses meilleurs efforts sans garantir le montant levé
+a) la banque fait ses meilleurs efforts sans garantir le montant levé
+b) la banque garantit le montant levé
 c) l'opération est interdite
-=b Le montant levé peut être inférieur à l'objectif.
+=a Le montant levé peut être inférieur à l'objectif.
 
 ?? [11.1] Un placement privé s'adresse notamment :
 a) à des investisseurs qualifiés ou à moins de 150 personnes par État membre
-b) à l'ensemble du public
-c) uniquement aux salariés de l'émetteur
+b) uniquement aux salariés de l'émetteur
+c) à l'ensemble du public
 =a Il n'exige pas de prospectus pour l'offre.
 
 ?? [11.1] Les titres d'État français sont émis principalement :
-a) par adjudication organisée par l'Agence France Trésor
-b) par introduction en bourse
-c) par financement participatif
-=a Les SVT participent aux adjudications.
+a) par introduction en bourse
+b) par financement participatif
+c) par adjudication organisée par l'Agence France Trésor
+=c Les SVT participent aux adjudications.
 
 ?? [11.2] La procédure d'introduction destinée aux particuliers, avec une fourchette de prix indicative, est :
-a) le placement global
-b) l'offre à prix ouvert
+a) l'offre à prix ouvert
+b) le placement global
 c) la cotation directe
-=b Le placement global vise les institutionnels.
+=a Le placement global vise les institutionnels.
 
 ?? [11.2] Dans une offre à prix ferme (OPF), si la demande excède l'offre :
-a) les ordres sont servis par réduction proportionnelle
-b) le prix est relevé
-c) l'offre est annulée
-=a Le prix est fixé à l'avance.
+a) l'offre est annulée
+b) les ordres sont servis par réduction proportionnelle
+c) le prix est relevé
+=b Le prix est fixé à l'avance.
 
 ?? [11.2] L'option de surallocation (greenshoe) permet d'augmenter la taille d'une offre d'au plus :
 a) 5 %
@@ -326,16 +326,16 @@ c) 30 %
 =b Elle est exercée en cas de forte demande.
 
 ?? [11.2] Un engagement de lock-up est :
-a) un engagement des actionnaires historiques de ne pas céder leurs titres pendant une durée déterminée
+a) une garantie de cours
 b) une suspension de cotation
-c) une garantie de cours
-=a Il rassure le marché après l'introduction.
+c) un engagement des actionnaires historiques de ne pas céder leurs titres pendant une durée déterminée
+=c Il rassure le marché après l'introduction.
 
 ?? [11.1] L'AMF approuve en principe un prospectus dans un délai de :
-a) 10 jours ouvrables, ou 20 pour un premier appel au marché
-b) 2 mois
+a) 2 mois
+b) 10 jours ouvrables, ou 20 pour un premier appel au marché
 c) 48 heures
-=a Le document d'enregistrement universel accélère les approbations suivantes.
+=b Le document d'enregistrement universel accélère les approbations suivantes.
 
 ?? [11.1] Un prospectus approuvé est valable pour d'autres offres pendant :
 a) 6 mois
@@ -344,10 +344,10 @@ c) 24 mois
 =b À condition d'être complété par des suppléments.
 
 ?? [11.1] La publication d'un supplément au prospectus ouvre aux investisseurs un droit de retrait de :
-a) 24 heures
-b) trois jours ouvrables
-c) quatorze jours calendaires
-=b Pour révoquer les ordres passés avant sa publication.
+a) quatorze jours calendaires
+b) 24 heures
+c) trois jours ouvrables
+=c Pour révoquer les ordres passés avant sa publication.
 
 ?? [11.1] Est dispensée de prospectus une offre de titres dont la valeur nominale unitaire est d'au moins :
 a) 1 000 €
@@ -362,16 +362,16 @@ c) 50 % des titres déjà admis sur 12 mois
 =b Le seuil était auparavant de 20 %.
 
 ?? [11.1] Les plateformes de financement participatif proposant des titres ou des prêts aux entreprises sont :
-a) agréées par l'AMF comme prestataires de services de financement participatif
+a) agréées par l'ESMA
 b) libres de toute autorisation
-c) agréées par l'ESMA
-=a Règlement européen 2020/1503.
+c) agréées par l'AMF comme prestataires de services de financement participatif
+=c Règlement européen 2020/1503.
 
 ?? [11.1] Un investisseur non averti sur une plateforme de financement participatif bénéficie d'un délai de réflexion de :
-a) 48 heures
-b) 4 jours calendaires
-c) 14 jours calendaires
-=b Il peut révoquer son offre sans frais ni motif.
+a) 4 jours calendaires
+b) 14 jours calendaires
+c) 48 heures
+=a Il peut révoquer son offre sans frais ni motif.
 
 ?? [11.1] Le montant maximal qu'un porteur de projet peut lever via les plateformes de financement participatif européennes est de :
 a) 1 M€ sur 12 mois
@@ -386,10 +386,10 @@ c) 12 €
 =a (42 − 30) × 1 / 6 = 2 €.
 
 ?? [11.2] Dans le même exemple, le cours théorique ex-droit est de :
-a) 40 €
-b) 42 €
-c) 36 €
-=a (5 × 42 + 30) / 6 = 40 €, soit 42 − 2.
+a) 36 €
+b) 40 €
+c) 42 €
+=b (5 × 42 + 30) / 6 = 40 €, soit 42 − 2.
 
 ?? [11.2] Le droit préférentiel de souscription :
 a) est détachable et négociable pendant la période de souscription
@@ -404,22 +404,22 @@ c) 30 jours de bourse
 =b Les droits sont négociables pendant cette période.
 
 ?? [11.2] Après une division du nominal par 10, un actionnaire qui détenait 50 actions à 300 € détient en théorie :
-a) 50 actions à 30 €
-b) 500 actions à 30 €
-c) 500 actions à 300 €
-=b La valeur du portefeuille (15 000 €) est inchangée.
+a) 500 actions à 30 €
+b) 500 actions à 300 €
+c) 50 actions à 30 €
+=a La valeur du portefeuille (15 000 €) est inchangée.
 
 ?? [11.2] Pour percevoir un dividende, un investisseur doit avoir acheté l'action au plus tard :
-a) le jour du détachement
-b) la veille du jour du détachement
+a) la veille du jour du détachement
+b) le jour du détachement
 c) le jour de la mise en paiement
-=b Le jour du détachement, l'action cote sans le dividende.
+=a Le jour du détachement, l'action cote sans le dividende.
 
 ?? [11.2] Avec un cycle de règlement à J+2, la date d'arrêté des positions (record date) d'un dividende intervient :
-a) la veille du détachement
-b) un jour ouvré après la date de détachement
+a) un jour ouvré après la date de détachement
+b) la veille du détachement
 c) le jour de l'assemblée générale
-=b Avec J+1, elle coïncidera avec la date de détachement.
+=a Avec J+1, elle coïncidera avec la date de détachement.
 
 ?? [11.2] Le dépôt d'une offre publique est obligatoire lorsqu'une personne vient à détenir plus de :
 a) 25 % du capital ou des droits de vote
@@ -434,10 +434,10 @@ c) perd ses droits de vote
 =b C'est l'« excès de vitesse » : au moins 1 % en moins de douze mois entre 30 et 50 %.
 
 ?? [11.2] Une offre publique en procédure normale dure au moins :
-a) 10 jours de bourse
-b) 25 jours de bourse
-c) 3 mois
-=b La procédure simplifiée est plus courte.
+a) 3 mois
+b) 10 jours de bourse
+c) 25 jours de bourse
+=c La procédure simplifiée est plus courte.
 
 ?? [11.2] Une offre publique est caduque si, à sa clôture, l'initiateur ne détient pas plus de :
 a) 30 % du capital ou des droits de vote
@@ -453,8 +453,8 @@ c) 25 % du capital et des droits de vote
 
 ?? [11.2] Dans une fusion-absorption, les actionnaires de la société absorbée :
 a) reçoivent des actions de la société absorbante selon une parité d'échange
-b) perdent leurs titres sans contrepartie
-c) reçoivent obligatoirement du numéraire
+b) reçoivent obligatoirement du numéraire
+c) perdent leurs titres sans contrepartie
 =a Un commissaire à la fusion se prononce sur la parité.
 
 ?? [11.2] Un programme de rachat d'actions est limité à :
@@ -464,16 +464,16 @@ c) 20 % du capital, pour 24 mois
 =b Les actions autodétenues sont privées de droit de vote et de dividende.
 
 ?? [11.2] En assemblée générale extraordinaire, les décisions sont prises à la majorité :
-a) simple des voix exprimées
-b) des deux tiers des voix exprimées
+a) des deux tiers des voix exprimées
+b) simple des voix exprimées
 c) des trois quarts des actionnaires présents
-=b Le quorum est d'un quart sur première convocation.
+=a Le quorum est d'un quart sur première convocation.
 
 ?? [11.2] En assemblée générale ordinaire sur deuxième convocation, le quorum requis est de :
 a) un cinquième des actions
-b) un quart des actions
-c) aucun quorum
-=c Sur première convocation, il est d'un cinquième.
+b) aucun quorum
+c) un quart des actions
+=b Sur première convocation, il est d'un cinquième.
 
 ?? [12.2] Le rapport financier annuel d'une société cotée doit être publié dans un délai de :
 a) 3 mois suivant la clôture
@@ -482,22 +482,22 @@ c) 6 mois suivant la clôture
 =b Le rapport semestriel doit l'être dans les 3 mois suivant la fin du semestre.
 
 ?? [11.2] La construction d'un livre d'ordres (book building) consiste à :
-a) recueillir les intentions de souscription des investisseurs à différents niveaux de prix avant de fixer le prix
-b) tenir le registre des actionnaires nominatifs
-c) publier le carnet d'ordres d'Euronext
-=a Elle permet de fixer le prix au niveau de la demande réelle.
+a) publier le carnet d'ordres d'Euronext
+b) recueillir les intentions de souscription des investisseurs à différents niveaux de prix avant de fixer le prix
+c) tenir le registre des actionnaires nominatifs
+=b Elle permet de fixer le prix au niveau de la demande réelle.
 
 ?? [11.2] Dans une offre à prix minimal (OPM) :
-a) seul un prix minimal est fixé ; les ordres à un prix trop élevé sont éliminés
+a) il n'y a aucun prix
 b) le prix est fixé à l'avance
-c) il n'y a aucun prix
-=a Les autres ordres sont servis selon un taux de réduction.
+c) seul un prix minimal est fixé ; les ordres à un prix trop élevé sont éliminés
+=c Les autres ordres sont servis selon un taux de réduction.
 
 ?? [11.2] Lors d'une stabilisation, la banque stabilisatrice ne peut acheter les titres à un prix supérieur :
-a) au prix de l'offre
-b) au plus haut historique
-c) au cours de clôture de la veille
-=a La stabilisation dure au plus 30 jours.
+a) au plus haut historique
+b) au cours de clôture de la veille
+c) au prix de l'offre
+=c La stabilisation dure au plus 30 jours.
 
 ?? [11.2] Depuis le 5 juin 2026, une offre au public de titres de moins de 12 M€ sur 12 mois :
 a) est en principe dispensée de prospectus, les États pouvant retenir un seuil de 5 M€
@@ -507,27 +507,27 @@ c) est interdite
 
 ?? [11.2] Après un regroupement de 10 actions anciennes en 1 action nouvelle, une action qui cotait 2 € cote en théorie :
 a) 0,20 €
-b) 20 €
-c) 2 €
-=b La valeur du portefeuille est inchangée.
+b) 2 €
+c) 20 €
+=c La valeur du portefeuille est inchangée.
 
 ?? [11.2] Un acompte sur dividende peut être versé :
 a) en cours d'exercice, sur la base d'un bilan certifié faisant apparaître un bénéfice distribuable
-b) librement par le directeur financier
-c) uniquement en actions
+b) uniquement en actions
+c) librement par le directeur financier
 =a Il est imputé sur le dividende de l'exercice.
 
 ?? [11.2] Une offre publique de rachat d'actions (OPRA) est une offre :
-a) par laquelle une société propose de racheter ses propres actions
+a) de retrait obligatoire
 b) obligatoire au-delà de 30 % du capital
-c) de retrait obligatoire
-=a Les actions rachetées sont en général annulées.
+c) par laquelle une société propose de racheter ses propres actions
+=c Les actions rachetées sont en général annulées.
 
 ?? [11.1] Dans une prise ferme, le risque que les titres ne trouvent pas preneur est supporté par :
-a) la banque
-b) l'émetteur
-c) l'AMF
-=a La banque a acheté les titres.
+a) l'émetteur
+b) l'AMF
+c) la banque
+=c La banque a acheté les titres.
 
 ?? [11.2] L'offre à prix ouvert (OPO) est destinée principalement :
 a) aux particuliers
@@ -536,46 +536,46 @@ c) aux salariés de l'émetteur
 =a Les institutionnels passent par le placement global.
 
 ?? [11.2] L'option de surallocation est liée à :
-a) la stabilisation du cours après l'introduction
+a) l'offre publique de retrait
 b) la suppression du droit préférentiel de souscription
-c) l'offre publique de retrait
-=a Elle permet de servir une demande supérieure et de stabiliser le cours.
+c) la stabilisation du cours après l'introduction
+=c Elle permet de servir une demande supérieure et de stabiliser le cours.
 
 ?? [11.2] L'engagement de lock-up pris par les actionnaires historiques lors d'une introduction en bourse vise à :
-a) rassurer le marché en évitant des ventes massives après l'opération
-b) interdire aux nouveaux actionnaires de vendre
-c) garantir le cours
-=a Sa durée est souvent de 6 à 12 mois.
+a) interdire aux nouveaux actionnaires de vendre
+b) garantir le cours
+c) rassurer le marché en évitant des ventes massives après l'opération
+=c Sa durée est souvent de 6 à 12 mois.
 
 ?? [11.2] Le prospectus comporte :
-a) un résumé standardisé, destiné à faciliter la lecture par les investisseurs
-b) une garantie de performance
+a) une garantie de performance
+b) un résumé standardisé, destiné à faciliter la lecture par les investisseurs
 c) l'avis de l'AMF sur l'opportunité d'investir
-=a L'approbation de l'AMF ne porte pas sur l'opportunité de l'investissement.
+=b L'approbation de l'AMF ne porte pas sur l'opportunité de l'investissement.
 
 ?? [11.2] Une offre de titres adressée à 120 particuliers dans un seul État membre :
-a) est dispensée de prospectus
-b) exige un prospectus
-c) est interdite
-=a Moins de 150 personnes par État membre, hors investisseurs qualifiés.
+a) exige un prospectus
+b) est interdite
+c) est dispensée de prospectus
+=c Moins de 150 personnes par État membre, hors investisseurs qualifiés.
 
 ?? [11.2] La suppression du droit préférentiel de souscription relève de :
-a) l'assemblée générale extraordinaire
-b) l'AMF
-c) chaque actionnaire individuellement
-=a Elle peut s'accompagner d'un délai de priorité.
+a) l'AMF
+b) chaque actionnaire individuellement
+c) l'assemblée générale extraordinaire
+=c Elle peut s'accompagner d'un délai de priorité.
 
 ?? [11.2] Dans une offre publique, le conseil d'administration de la société visée doit :
-a) émettre un avis motivé sur l'intérêt de l'offre
+a) se dissoudre
 b) accepter l'offre
-c) se dissoudre
-=a Pour la société, ses actionnaires et ses salariés.
+c) émettre un avis motivé sur l'intérêt de l'offre
+=c Pour la société, ses actionnaires et ses salariés.
 
 ?? [11.1] Une OAT est dite « assimilable » parce que :
-a) une nouvelle tranche a les mêmes caractéristiques que les précédentes, ce qui accroît la liquidité de la ligne
-b) elle est convertible en actions
-c) elle est garantie par la BCE
-=a L'AFT émet régulièrement de nouvelles tranches d'OAT existantes.
+a) elle est convertible en actions
+b) elle est garantie par la BCE
+c) une nouvelle tranche a les mêmes caractéristiques que les précédentes, ce qui accroît la liquidité de la ligne
+=c L'AFT émet régulièrement de nouvelles tranches d'OAT existantes.
 
 ?? [11.2] Lors d'un placement institutionnel, la tournée de présentation de l'opération aux investisseurs s'appelle :
 a) un roadshow
@@ -585,15 +585,15 @@ c) un fixing
 
 ?? [11.1] Les obligataires d'une même émission sont groupés en une masse, défendue par :
 a) un représentant de la masse
-b) le président de l'AMF
-c) le commissaire aux comptes de l'émetteur
+b) le commissaire aux comptes de l'émetteur
+c) le président de l'AMF
 =a L'assemblée des obligataires décide des modifications importantes.
 
 ?? [11.2] Lors d'une introduction en bourse, un fonds d'investissement actionnaire peut céder une partie de ses titres. Il s'agit :
-a) d'une cession de titres existants, qui ne lève pas de fonds pour la société
-b) d'une augmentation de capital
-c) d'une offre publique de retrait
-=a Seule l'émission d'actions nouvelles apporte des fonds à la société.
+a) d'une augmentation de capital
+b) d'une offre publique de retrait
+c) d'une cession de titres existants, qui ne lève pas de fonds pour la société
+=c Seule l'émission d'actions nouvelles apporte des fonds à la société.
 
 ?? [11.2] La publication d'un supplément au prospectus est obligatoire en cas :
 a) de fait nouveau significatif, d'erreur ou d'inexactitude substantielle avant la clôture de l'offre
@@ -602,25 +602,25 @@ c) de changement de conseiller de l'investisseur
 =a Les investisseurs disposent alors d'un droit de retrait de trois jours ouvrables.
 
 ?? [11.2] Un prospectus approuvé par l'AMF peut être utilisé dans un autre État de l'Union :
-a) après notification à l'autorité de cet État (passeport)
-b) jamais
-c) après une nouvelle approbation complète
-=a Le passeport facilite les offres transfrontières.
+a) jamais
+b) après une nouvelle approbation complète
+c) après notification à l'autorité de cet État (passeport)
+=c Le passeport facilite les offres transfrontières.
 
 ?? [11.1] Sur une plateforme de financement participatif, la simulation de la capacité à supporter des pertes d'un investisseur non averti est calculée sur :
-a) 10 % de son patrimoine net
-b) 100 % de son patrimoine net
-c) son revenu mensuel uniquement
-=a Elle complète le test de connaissances.
+a) 100 % de son patrimoine net
+b) son revenu mensuel uniquement
+c) 10 % de son patrimoine net
+=c Elle complète le test de connaissances.
 
 ?? [11.2] Un actionnaire qui ne souhaite pas participer à une augmentation de capital avec DPS :
 a) peut vendre ses droits préférentiels de souscription sur le marché
-b) perd toute compensation
-c) est obligé de souscrire
+b) est obligé de souscrire
+c) perd toute compensation
 =a La vente des droits compense la baisse théorique du cours.
 
 ?? [11.2] Depuis 2019, les abstentions en assemblée générale :
-a) ne sont plus comptées comme des voix exprimées
-b) sont assimilées à des votes contre
+a) sont assimilées à des votes contre
+b) ne sont plus comptées comme des voix exprimées
 c) sont assimilées à des votes pour
-=a Elles ne pèsent plus contre les résolutions.
+=b Elles ne pèsent plus contre les résolutions.

@@ -207,22 +207,22 @@ Le régime de **discipline de règlement** du règlement CSDR (*settlement disci
 ## QCM d'entraînement
 
 ?? [10.2] La séparation entre front office et back office a pour objectif principal :
-a) d'empêcher celui qui négocie d'enregistrer ou de modifier lui-même ses opérations
+a) d'accélérer le règlement-livraison
 b) de réduire les frais de courtage
-c) d'accélérer le règlement-livraison
-=a C'est un principe fondamental de contrôle interne.
+c) d'empêcher celui qui négocie d'enregistrer ou de modifier lui-même ses opérations
+=c C'est un principe fondamental de contrôle interne.
 
 ?? [10.2] Le mécanisme par lequel la chambre de compensation devient l'acheteur de tout vendeur et le vendeur de tout acheteur est :
-a) la novation
-b) la dématérialisation
-c) la ségrégation
-=a Chaque membre n'est plus exposé qu'au risque de la chambre.
+a) la dématérialisation
+b) la ségrégation
+c) la novation
+=c Chaque membre n'est plus exposé qu'au risque de la chambre.
 
 ?? [10.2] La compensation multilatérale (netting) permet :
-a) de ne régler que les positions nettes de chaque participant
-b) de multiplier les flux de règlement
-c) de supprimer l'obligation de livrer
-=a Les flux de titres et d'espèces sont fortement réduits.
+a) de supprimer l'obligation de livrer
+b) de ne régler que les positions nettes de chaque participant
+c) de multiplier les flux de règlement
+=b Les flux de titres et d'espèces sont fortement réduits.
 
 ?? [10.2] Les appels de marge quotidiens servent à :
 a) couvrir les gains et pertes latents sur les positions
@@ -231,46 +231,46 @@ c) payer les droits de garde
 =a Ils s'ajoutent au dépôt de garantie initial.
 
 ?? [10.2] En cas de défaillance d'un membre compensateur, la chambre utilise en premier lieu :
-a) le fonds de défaillance des autres membres
-b) les garanties déposées par le membre défaillant
-c) des fonds publics
-=b Viennent ensuite ses fonds propres puis le fonds de défaillance mutualisé.
+a) les garanties déposées par le membre défaillant
+b) des fonds publics
+c) le fonds de défaillance des autres membres
+=a Viennent ensuite ses fonds propres puis le fonds de défaillance mutualisé.
 
 ?? [10.2] Les opérations sur actions et dérivés financiers d'Euronext Paris sont aujourd'hui compensées par :
 a) LCH SA
-b) Euronext Clearing
-c) Euroclear France
-=b Depuis novembre 2023 pour les actions et septembre 2024 pour les dérivés financiers.
+b) Euroclear France
+c) Euronext Clearing
+=c Depuis novembre 2023 pour les actions et septembre 2024 pour les dérivés financiers.
 
 ?? [10.2] Le règlement EMIR impose notamment :
-a) la compensation obligatoire des dérivés de gré à gré standardisés
+a) le document d'informations clés
 b) le cycle de règlement à J+2
-c) le document d'informations clés
-=a Il impose aussi la déclaration des dérivés à des référentiels centraux.
+c) la compensation obligatoire des dérivés de gré à gré standardisés
+=c Il impose aussi la déclaration des dérivés à des référentiels centraux.
 
 ?? [10.2] Les contrats dérivés doivent être déclarés, selon EMIR, à :
-a) des référentiels centraux
-b) Tracfin
-c) l'ORIAS
-=a Les référentiels centraux sont supervisés par l'ESMA.
+a) Tracfin
+b) l'ORIAS
+c) des référentiels centraux
+=c Les référentiels centraux sont supervisés par l'ESMA.
 
 ?? [10.2] Le dépositaire central de titres français est :
-a) Euronext
-b) Euroclear France
+a) Euroclear France
+b) Euronext
 c) la Banque de France
-=b Il s'appelait autrefois Sicovam.
+=a Il s'appelait autrefois Sicovam.
 
 ?? [10.2] La fonction « notariale » d'un dépositaire central consiste à :
-a) garantir que le nombre de titres en circulation correspond au nombre de titres émis
-b) authentifier les contrats de mariage
-c) certifier les comptes des émetteurs
-=a Il enregistre les émissions et tient les comptes des intermédiaires.
+a) authentifier les contrats de mariage
+b) certifier les comptes des émetteurs
+c) garantir que le nombre de titres en circulation correspond au nombre de titres émis
+=c Il enregistre les émissions et tient les comptes des intermédiaires.
 
 ?? [10.2] T2S est :
-a) une plateforme européenne de règlement-livraison exploitée par l'Eurosystème
-b) une chambre de compensation
+a) une chambre de compensation
+b) une plateforme européenne de règlement-livraison exploitée par l'Eurosystème
 c) un indice boursier
-=a TARGET2-Securities règle en monnaie de banque centrale.
+=b TARGET2-Securities règle en monnaie de banque centrale.
 
 ?? [10.2] Le principe de livraison contre paiement (DvP) signifie que :
 a) les titres sont livrés avant le paiement
@@ -279,10 +279,10 @@ c) aucun paiement n'est nécessaire
 =b Il supprime le risque en principal.
 
 ?? [10.2] Le cycle de règlement des actions négociées sur Euronext Paris est aujourd'hui de :
-a) J+1
-b) J+2
-c) J+3
-=b Il passera à J+1 le 11 octobre 2027.
+a) J+2
+b) J+3
+c) J+1
+=a Il passera à J+1 le 11 octobre 2027.
 
 ?? [10.2] Un client vend des actions le jeudi. Avec le cycle actuel, le dénouement intervient :
 a) le vendredi
@@ -291,9 +291,9 @@ c) le mardi suivant
 =b Vendredi est J+1, lundi est J+2.
 
 ?? [10.2] Le passage de l'Union européenne au règlement à J+1 est prévu le :
-a) 28 mai 2024
+a) 1er janvier 2030
 b) 11 octobre 2027
-c) 1er janvier 2030
+c) 28 mai 2024
 =b Les États-Unis y sont passés en mai 2024.
 
 ?? [10.2] Le règlement CSDR prévoit, en cas de suspens de règlement :
@@ -303,16 +303,16 @@ c) une sanction pénale systématique
 =a En vigueur depuis le 1er février 2022.
 
 ?? [10.2] Depuis la révision de CSDR, le rachat d'office (buy-in) obligatoire :
-a) s'applique systématiquement à tout suspens
+a) a été remplacé par une interdiction de négocier
 b) est devenu un mécanisme de dernier recours
-c) a été remplacé par une interdiction de négocier
+c) s'applique systématiquement à tout suspens
 =b Les pénalités en espèces restent la mesure principale.
 
 ?? [10.2] Pour des actions cotées, le transfert de propriété intervient :
-a) à la date de négociation
-b) lors de l'inscription au compte de l'acheteur, à la date de dénouement
+a) lors de l'inscription au compte de l'acheteur, à la date de dénouement
+b) à la date de négociation
 c) à la signature de l'ordre
-=b Entre-temps, l'acheteur n'a qu'un droit à livraison.
+=a Entre-temps, l'acheteur n'a qu'un droit à livraison.
 
 ?? [10.2] Les valeurs mobilières françaises sont dématérialisées depuis :
 a) 1984
@@ -321,10 +321,10 @@ c) 2007
 =a En application de la loi de finances pour 1982.
 
 ?? [10.1] Au nominatif pur, le compte-titres de l'actionnaire est tenu par :
-a) son intermédiaire financier
-b) l'émetteur ou son mandataire
-c) la chambre de compensation
-=b Au nominatif administré, l'intermédiaire gère le compte.
+a) l'émetteur ou son mandataire
+b) la chambre de compensation
+c) son intermédiaire financier
+=a Au nominatif administré, l'intermédiaire gère le compte.
 
 ?? [10.1] Le mode de détention qui permet à l'émetteur de connaître ses actionnaires tout en laissant à l'intermédiaire la gestion du compte est :
 a) le nominatif administré
@@ -333,130 +333,130 @@ c) le nominatif pur
 =a L'actionnaire conserve un seul interlocuteur.
 
 ?? [10.1] Pour bénéficier du droit de vote double dans une société cotée, les actions doivent notamment être détenues :
-a) au porteur depuis un an
+a) sur un PEA
 b) au nominatif depuis au moins deux ans
-c) sur un PEA
+c) au porteur depuis un an
 =b Sauf clause contraire des statuts.
 
 ?? [10.1] La tenue de compte-conservation d'instruments financiers est :
-a) un service connexe aux services d'investissement
-b) un service d'investissement
-c) une activité réservée à l'AMF
-=a Elle est exercée par des établissements habilités.
+a) un service d'investissement
+b) une activité réservée à l'AMF
+c) un service connexe aux services d'investissement
+=c Elle est exercée par des établissements habilités.
 
 ?? [10.1] Le teneur de compte-conservateur adresse chaque année à ses clients :
 a) l'imprimé fiscal unique récapitulant revenus et cessions
-b) le rapport annuel de l'AMF
-c) la liste de ses autres clients
+b) la liste de ses autres clients
+c) le rapport annuel de l'AMF
 =a Il traite aussi les opérations sur titres.
 
 ?? [10.1] La ségrégation des avoirs des clients a pour effet que :
-a) les titres des clients ne peuvent pas être saisis par les créanciers du teneur de compte défaillant
-b) le teneur de compte peut utiliser librement les titres des clients
-c) les clients perdent leurs droits de vote
-=a C'est la protection fondamentale des avoirs des clients.
+a) les clients perdent leurs droits de vote
+b) les titres des clients ne peuvent pas être saisis par les créanciers du teneur de compte défaillant
+c) le teneur de compte peut utiliser librement les titres des clients
+=b C'est la protection fondamentale des avoirs des clients.
 
 ?? [10.2] Une pension livrée est économiquement :
-a) un prêt d'espèces garanti par des titres
-b) une vente définitive de titres
+a) une vente définitive de titres
+b) un prêt d'espèces garanti par des titres
 c) une option d'achat
-=a Le cédant s'engage à racheter les titres à une date et un prix fixés.
+=b Le cédant s'engage à racheter les titres à une date et un prix fixés.
 
 ?? [10.2] Le prêt-emprunt de titres sert notamment à :
-a) couvrir des ventes à découvert ou éviter des suspens de livraison
-b) augmenter le capital de l'émetteur
-c) déclarer les franchissements de seuils
-=a L'emprunteur remet des garanties au prêteur.
+a) déclarer les franchissements de seuils
+b) couvrir des ventes à découvert ou éviter des suspens de livraison
+c) augmenter le capital de l'émetteur
+=b L'emprunteur remet des garanties au prêteur.
 
 ?? [10.2] Les opérations de financement sur titres sont déclarées à des référentiels centraux en application du règlement :
 a) SFTR
-b) SFDR
-c) PRIIPs
+b) PRIIPs
+c) SFDR
 =a SFDR concerne la finance durable.
 
 ?? [10.1] Euroclear Bank et Clearstream Banking sont :
 a) des dépositaires centraux internationaux, notamment pour les euro-obligations
-b) des chambres de compensation d'Euronext
-c) des agences de notation
+b) des agences de notation
+c) des chambres de compensation d'Euronext
 =a Euroclear France est, lui, le dépositaire central national.
 
 ?? [10.1] Le réseau SWIFT est :
-a) un transporteur de messages sécurisés entre établissements financiers
+a) un marché réglementé
 b) une chambre de compensation
-c) un marché réglementé
-=a Il achemine notamment les instructions de règlement.
+c) un transporteur de messages sécurisés entre établissements financiers
+=c Il achemine notamment les instructions de règlement.
 
 ?? [10.1] L'organisation des assemblées générales et la tenue du registre des actionnaires nominatifs pour le compte d'un émetteur relèvent :
-a) des services émetteurs d'un teneur de registre
+a) de la chambre de compensation
 b) de l'AMF
-c) de la chambre de compensation
-=a Ils assurent aussi le paiement des dividendes.
+c) des services émetteurs d'un teneur de registre
+=c Ils assurent aussi le paiement des dividendes.
 
 ?? [10.1] En épargne salariale, le compte individuel de chaque salarié est tenu par :
-a) un teneur de compte-conservateur spécialisé
-b) l'URSSAF
+a) l'URSSAF
+b) un teneur de compte-conservateur spécialisé
 c) l'AMF
-=a Il enregistre les versements, arbitrages et déblocages.
+=b Il enregistre les versements, arbitrages et déblocages.
 
 ?? [10.2] Seuls ont un accès direct à une chambre de compensation :
 a) les membres compensateurs
-b) tous les investisseurs particuliers
-c) les émetteurs
+b) les émetteurs
+c) tous les investisseurs particuliers
 =a Les autres intermédiaires compensent par leur intermédiaire.
 
 ?? [10.2] Le fonds de défaillance d'une chambre de compensation est alimenté :
-a) par les membres compensateurs
-b) par l'État
-c) par les émetteurs
-=a Il est mobilisé après les garanties du membre défaillant et une part des fonds propres de la CCP.
+a) par l'État
+b) par les émetteurs
+c) par les membres compensateurs
+=c Il est mobilisé après les garanties du membre défaillant et une part des fonds propres de la CCP.
 
 ?? [10.2] T2, le système de règlement brut en temps réel de l'Eurosystème, sert à :
 a) régler les paiements de gros montant en monnaie de banque centrale
-b) négocier les actions
-c) conserver les titres des particuliers
+b) conserver les titres des particuliers
+c) négocier les actions
 =a Il a remplacé TARGET2 en mars 2023.
 
 ?? [10.2] Le règlement SFTR impose la déclaration à des référentiels centraux :
-a) des opérations de financement sur titres (pensions, prêts-emprunts de titres)
-b) des transactions sur actions au comptant
-c) des souscriptions de parts d'OPCVM
-=a Les dérivés sont déclarés au titre d'EMIR.
+a) des transactions sur actions au comptant
+b) des souscriptions de parts d'OPCVM
+c) des opérations de financement sur titres (pensions, prêts-emprunts de titres)
+=c Les dérivés sont déclarés au titre d'EMIR.
 
 ?? [10.2] L'intervention d'une contrepartie centrale réduit principalement :
-a) le risque de contrepartie entre les participants
+a) le risque d'inflation
 b) le risque de change
-c) le risque d'inflation
-=a Chaque participant n'est plus exposé qu'à la chambre.
+c) le risque de contrepartie entre les participants
+=c Chaque participant n'est plus exposé qu'à la chambre.
 
 ?? [10.2] Les appels de marge d'une chambre de compensation peuvent être :
-a) quotidiens, voire intrajournaliers
-b) seulement annuels
+a) seulement annuels
+b) quotidiens, voire intrajournaliers
 c) seulement à l'échéance du contrat
-=a Ils couvrent les pertes latentes.
+=b Ils couvrent les pertes latentes.
 
 ?? [10.2] LCH SA, à Paris, reste une chambre de compensation importante notamment pour :
 a) les pensions livrées sur titres d'État
-b) les actions d'Euronext Paris
-c) les livrets d'épargne
+b) les livrets d'épargne
+c) les actions d'Euronext Paris
 =a Les actions d'Euronext Paris sont compensées par Euronext Clearing.
 
 ?? [10.2] Le règlement CSDR impose notamment :
-a) l'inscription en compte des valeurs mobilières négociées sur une plateforme de négociation
+a) la publication d'un DIC
 b) la cotation des fonds monétaires
-c) la publication d'un DIC
-=a Il encadre aussi les dépositaires centraux et la discipline de règlement.
+c) l'inscription en compte des valeurs mobilières négociées sur une plateforme de négociation
+=c Il encadre aussi les dépositaires centraux et la discipline de règlement.
 
 ?? [10.2] Dans une pension livrée, le cédant des titres :
-a) s'engage à les racheter à une date et à un prix fixés
+a) n'a aucune obligation
 b) les vend définitivement
-c) n'a aucune obligation
-=a Économiquement, il emprunte des espèces en donnant des titres en garantie.
+c) s'engage à les racheter à une date et à un prix fixés
+=c Économiquement, il emprunte des espèces en donnant des titres en garantie.
 
 ?? [10.2] Dans la cascade de défaillance d'une chambre de compensation, le fonds de défaillance des membres non défaillants est mobilisé :
-a) après les garanties du membre défaillant et une part des fonds propres de la chambre
-b) en tout premier lieu
+a) en tout premier lieu
+b) après les garanties du membre défaillant et une part des fonds propres de la chambre
 c) jamais
-=a Le défaillant paie d'abord.
+=b Le défaillant paie d'abord.
 
 ?? [10.2] La plateforme T2S, lancée en 2015 et exploitée par l'Eurosystème :
 a) règle les opérations sur titres en monnaie de banque centrale
@@ -465,19 +465,19 @@ c) émet les OAT
 =a Euroclear France y a migré en 2016.
 
 ?? [10.2] Un suspens de règlement est :
-a) un défaut de livraison des titres ou de paiement à la date de règlement prévue
+a) un report de position SRD
 b) une suspension de cotation
-c) un report de position SRD
-=a CSDR le sanctionne par des pénalités en espèces.
+c) un défaut de livraison des titres ou de paiement à la date de règlement prévue
+=c CSDR le sanctionne par des pénalités en espèces.
 
 ?? [10.2] Entre la date de négociation et la date de dénouement, l'acheteur d'actions cotées :
-a) n'a qu'un droit à livraison, le vendeur restant propriétaire
-b) est déjà propriétaire des titres
+a) est déjà propriétaire des titres
+b) n'a qu'un droit à livraison, le vendeur restant propriétaire
 c) n'a aucun droit
-=a Le transfert de propriété résulte de l'inscription au compte de l'acheteur.
+=b Le transfert de propriété résulte de l'inscription au compte de l'acheteur.
 
 ?? [10.2] Dans un prêt de titres, l'emprunteur :
-a) remet des garanties au prêteur et lui rend des titres équivalents à l'échéance
-b) devient propriétaire définitif sans contrepartie
+a) devient propriétaire définitif sans contrepartie
+b) remet des garanties au prêteur et lui rend des titres équivalents à l'échéance
 c) n'a aucune obligation
-=a Le prêteur est rémunéré.
+=b Le prêteur est rémunéré.

@@ -255,10 +255,10 @@ La loi a aussi créé la **convention judiciaire d'intérêt public** (CJIP) : u
 ## QCM d'entraînement
 
 ?? [3] Le blanchiment peut porter sur le produit :
-a) des seuls trafics de stupéfiants et du terrorisme
-b) de tout crime ou délit ayant procuré un profit, y compris la fraude fiscale
-c) des seules infractions commises à l'étranger
-=b L'infraction d'origine peut être n'importe quel crime ou délit lucratif.
+a) de tout crime ou délit ayant procuré un profit, y compris la fraude fiscale
+b) des seules infractions commises à l'étranger
+c) des seuls trafics de stupéfiants et du terrorisme
+=a L'infraction d'origine peut être n'importe quel crime ou délit lucratif.
 
 ?? [3] Le blanchiment simple est puni au maximum de :
 a) 3 ans d'emprisonnement et 45 000 € d'amende
@@ -267,52 +267,52 @@ c) 10 ans d'emprisonnement et 1 million d'euros d'amende
 =b Le blanchiment aggravé est puni de 10 ans et 750 000 €.
 
 ?? [3] Dans le processus de blanchiment, l'étape qui consiste à multiplier les opérations pour masquer l'origine des fonds est :
-a) le placement
-b) l'empilement
-c) l'intégration
-=b On parle aussi de dispersion ou de *layering*.
+a) l'empilement
+b) l'intégration
+c) le placement
+=a On parle aussi de dispersion ou de *layering*.
 
 ?? [3] Le financement du terrorisme se distingue du blanchiment notamment parce que :
-a) il porte toujours sur des montants très élevés
+a) il n'est pas sanctionné pénalement en France
 b) il peut être réalisé avec des fonds d'origine licite
-c) il n'est pas sanctionné pénalement en France
+c) il porte toujours sur des montants très élevés
 =b Les fonds sont souvent licites et de faible montant.
 
 ?? [3] L'approche par les risques signifie que :
-a) tous les clients font l'objet de la même vigilance
-b) l'intensité de la vigilance est adaptée au niveau de risque du client, du produit, du canal et du pays
-c) les clients à risque faible ne sont pas identifiés
-=b La vigilance simplifiée n'est jamais une absence de vigilance.
+a) les clients à risque faible ne sont pas identifiés
+b) tous les clients font l'objet de la même vigilance
+c) l'intensité de la vigilance est adaptée au niveau de risque du client, du produit, du canal et du pays
+=c La vigilance simplifiée n'est jamais une absence de vigilance.
 
 ?? [3] Avant d'entrer en relation d'affaires avec un client, le professionnel doit notamment :
 a) identifier le client et le bénéficiaire effectif, et recueillir les informations sur l'objet et la nature de la relation
-b) obtenir l'avis de Tracfin
-c) vérifier le casier judiciaire du client
+b) vérifier le casier judiciaire du client
+c) obtenir l'avis de Tracfin
 =a Il vérifie l'identité sur un document officiel avec photographie.
 
 ?? [3] Le bénéficiaire effectif d'une société est notamment la personne physique qui détient directement ou indirectement :
-a) plus de 10 % du capital ou des droits de vote
+a) au moins 50 % du capital ou des droits de vote
 b) plus de 25 % du capital ou des droits de vote
-c) au moins 50 % du capital ou des droits de vote
+c) plus de 10 % du capital ou des droits de vote
 =b Ou qui exerce un pouvoir de contrôle par tout autre moyen.
 
 ?? [3] Lorsqu'aucune personne physique ne peut être identifiée comme bénéficiaire effectif d'une société selon les critères de détention et de contrôle, on retient :
-a) le commissaire aux comptes
-b) le représentant légal
-c) le premier client de la société
-=b Par exemple le gérant ou le président.
+a) le premier client de la société
+b) le commissaire aux comptes
+c) le représentant légal
+=c Par exemple le gérant ou le président.
 
 ?? [3] La société X est détenue à 80 % par la société Y, elle-même détenue à 40 % par Mme A et à 60 % par M. B. Sont bénéficiaires effectifs de X :
-a) Mme A seulement
+a) Mme A et M. B
 b) M. B seulement
-c) Mme A et M. B
-=c Mme A détient indirectement 80 % × 40 % = 32 % et M. B 80 % × 60 % = 48 % : tous deux dépassent 25 %.
+c) Mme A seulement
+=a Mme A détient indirectement 80 % × 40 % = 32 % et M. B 80 % × 60 % = 48 % : tous deux dépassent 25 %.
 
 ?? [3] Un professionnel qui ne parvient pas à identifier le bénéficiaire effectif d'un nouveau client :
-a) ouvre le compte et régularise plus tard
-b) n'entre pas en relation et examine s'il doit faire une déclaration de soupçon
-c) ouvre le compte en vigilance simplifiée
-=b L'impossibilité d'identifier interdit l'entrée en relation.
+a) ouvre le compte en vigilance simplifiée
+b) ouvre le compte et régularise plus tard
+c) n'entre pas en relation et examine s'il doit faire une déclaration de soupçon
+=c L'impossibilité d'identifier interdit l'entrée en relation.
 
 ?? [3] Pour un client occasionnel, l'identification est obligatoire, en dehors de tout soupçon, lorsque le montant de l'opération dépasse :
 a) 1 000 €
@@ -327,70 +327,70 @@ c) d'une information préalable du client sur une possible déclaration
 =a Le professionnel se renseigne sur l'origine et la destination des fonds et l'objet de l'opération.
 
 ?? [3] Une personne cesse d'être considérée comme politiquement exposée lorsqu'elle a quitté ses fonctions depuis plus de :
-a) un an
-b) trois ans
-c) dix ans
-=a La PPE est celle qui exerce ou a exercé depuis moins d'un an une fonction importante.
+a) trois ans
+b) dix ans
+c) un an
+=c La PPE est celle qui exerce ou a exercé depuis moins d'un an une fonction importante.
 
 ?? [3] L'entrée en relation avec une personne politiquement exposée suppose notamment :
-a) une décision d'un membre de l'organe exécutif ou d'une personne habilitée, et la recherche de l'origine du patrimoine et des fonds
-b) une déclaration de soupçon systématique à Tracfin
+a) une déclaration de soupçon systématique à Tracfin
+b) une décision d'un membre de l'organe exécutif ou d'une personne habilitée, et la recherche de l'origine du patrimoine et des fonds
 c) un refus de principe
-=a Être une PPE est un facteur de risque, pas un soupçon.
+=b Être une PPE est un facteur de risque, pas un soupçon.
 
 ?? [3] Le frère d'un ministre en exercice qui ouvre un compte :
 a) n'est soumis à aucune mesure particulière
-b) est une personne politiquement exposée en tant que membre direct de la famille
-c) n'est concerné que s'il est lui-même élu
-=b Les membres directs de la famille et les proches associés sont visés.
+b) n'est concerné que s'il est lui-même élu
+c) est une personne politiquement exposée en tant que membre direct de la famille
+=c Les membres directs de la famille et les proches associés sont visés.
 
 ?? [3] Le professionnel doit déclarer à Tracfin les opérations dont il sait, soupçonne ou a de bonnes raisons de soupçonner qu'elles proviennent d'une infraction punie d'une peine d'emprisonnement :
 a) supérieure à un an
-b) supérieure à cinq ans
-c) supérieure à dix ans
+b) supérieure à dix ans
+c) supérieure à cinq ans
 =a Ainsi que celles qui participent au financement du terrorisme.
 
 ?? [3] En matière de fraude fiscale, la déclaration de soupçon est obligatoire :
 a) jamais, la fraude fiscale relevant de l'administration fiscale
-b) lorsqu'au moins un des critères fixés par décret est présent
-c) seulement si le montant fraudé dépasse 1 million d'euros
-=b Par exemple l'utilisation de sociétés écrans ou le refus de produire des justificatifs.
+b) seulement si le montant fraudé dépasse 1 million d'euros
+c) lorsqu'au moins un des critères fixés par décret est présent
+=c Par exemple l'utilisation de sociétés écrans ou le refus de produire des justificatifs.
 
 ?? [3] Après avoir effectué une déclaration de soupçon, l'établissement :
-a) doit en informer le client par lettre recommandée
-b) ne doit en aucun cas révéler son existence au client
-c) doit obtenir l'accord du client pour la transmettre
-=b Révéler l'existence de la déclaration est une infraction.
+a) doit obtenir l'accord du client pour la transmettre
+b) doit en informer le client par lettre recommandée
+c) ne doit en aucun cas révéler son existence au client
+=c Révéler l'existence de la déclaration est une infraction.
 
 ?? [3] Un conseiller qui soupçonne une opération de blanchiment doit :
-a) mener lui-même une enquête approfondie sur le client
-b) alerter le service LCB-FT de son établissement selon la procédure interne, le déclarant transmettant à Tracfin
-c) conseiller au client de fractionner son opération
-=b La déclaration est effectuée par le déclarant désigné, et le client n'est pas averti.
+a) alerter le service LCB-FT de son établissement selon la procédure interne, le déclarant transmettant à Tracfin
+b) conseiller au client de fractionner son opération
+c) mener lui-même une enquête approfondie sur le client
+=a La déclaration est effectuée par le déclarant désigné, et le client n'est pas averti.
 
 ?? [3] Une déclaration de soupçon faite de bonne foi qui se révèle infondée :
-a) engage la responsabilité civile du déclarant
-b) n'engage pas la responsabilité civile, pénale ou professionnelle du déclarant
+a) n'engage pas la responsabilité civile, pénale ou professionnelle du déclarant
+b) engage la responsabilité civile du déclarant
 c) expose à des poursuites pour dénonciation calomnieuse
-=b La loi protège le déclarant de bonne foi.
+=a La loi protège le déclarant de bonne foi.
 
 ?? [3] Tracfin peut s'opposer à l'exécution d'une opération déclarée pendant :
-a) 48 heures
+a) 3 mois
 b) 10 jours ouvrables
-c) 3 mois
+c) 48 heures
 =b Ce délai peut être prolongé par le juge.
 
 ?? [3] Les documents relatifs à l'identité d'un client doivent être conservés pendant :
-a) 5 ans à compter de l'ouverture du compte
+a) 10 ans à compter de la fin de la relation d'affaires
 b) 5 ans à compter de la fin de la relation d'affaires
-c) 10 ans à compter de la fin de la relation d'affaires
+c) 5 ans à compter de l'ouverture du compte
 =b Les documents relatifs aux opérations : 5 ans à compter de leur exécution.
 
 ?? [3] Les communications systématiques d'informations (COSI) à Tracfin portent notamment sur :
-a) les dépôts et retraits d'espèces dépassant 10 000 € cumulés sur un mois
-b) tous les virements SEPA
-c) toutes les ouvertures de comptes-titres
-=a Elles sont transmises indépendamment de tout soupçon.
+a) toutes les ouvertures de comptes-titres
+b) les dépôts et retraits d'espèces dépassant 10 000 € cumulés sur un mois
+c) tous les virements SEPA
+=b Elles sont transmises indépendamment de tout soupçon.
 
 ?? [3] Un particulier résidant en France ne peut pas payer en espèces un professionnel au-delà de :
 a) 1 000 €
@@ -405,25 +405,25 @@ c) attendre une décision de justice
 =a Le gel relève de la DG Trésor, pas de Tracfin.
 
 ?? [3] Les sanctions américaines (OFAC) peuvent concerner une banque française notamment lorsque :
-a) l'opération est libellée en dollars américains
-b) le client est de nationalité française
-c) l'opération est réalisée en euros entre deux résidents français
-=a Elles ont une portée extraterritoriale dès qu'un lien avec les États-Unis existe.
+a) l'opération est réalisée en euros entre deux résidents français
+b) l'opération est libellée en dollars américains
+c) le client est de nationalité française
+=b Elles ont une portée extraterritoriale dès qu'un lien avec les États-Unis existe.
 
 ?? [3] La loi Sapin 2 impose un programme anticorruption aux sociétés qui emploient au moins 500 salariés et réalisent un chiffre d'affaires supérieur à :
-a) 50 millions d'euros
-b) 100 millions d'euros
-c) 1 milliard d'euros
-=b Le programme comprend huit mesures, contrôlées par l'AFA.
+a) 1 milliard d'euros
+b) 50 millions d'euros
+c) 100 millions d'euros
+=c Le programme comprend huit mesures, contrôlées par l'AFA.
 
 ?? [3] La convention judiciaire d'intérêt public (CJIP) permet à une personne morale :
-a) d'éviter un procès moyennant une amende pouvant atteindre 30 % de son chiffre d'affaires moyen, sans reconnaissance de culpabilité
+a) de déduire l'amende de son impôt
 b) d'obtenir l'amnistie des dirigeants
-c) de déduire l'amende de son impôt
-=a Elle s'accompagne d'un programme de conformité sous le contrôle de l'AFA.
+c) d'éviter un procès moyennant une amende pouvant atteindre 30 % de son chiffre d'affaires moyen, sans reconnaissance de culpabilité
+=c Elle s'accompagne d'un programme de conformité sous le contrôle de l'AFA.
 
 ?? [3] La norme commune de déclaration (CRS) de l'OCDE organise :
-a) l'échange automatique d'informations sur les comptes financiers des non-résidents
-b) la déclaration des opérations suspectes à Tracfin
+a) la déclaration des opérations suspectes à Tracfin
+b) l'échange automatique d'informations sur les comptes financiers des non-résidents
 c) le gel des avoirs terroristes
-=a Le client fournit une autocertification de sa résidence fiscale.
+=b Le client fournit une autocertification de sa résidence fiscale.

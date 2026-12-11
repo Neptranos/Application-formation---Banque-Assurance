@@ -321,16 +321,16 @@ c> L'assurance-vie se transmet **hors succession** au(x) bénéficiaire(s) dési
 ## QCM d'entraînement
 
 ?? [12.1] 20 000 € placés à 2,5 % en intérêts simples pendant 180 jours (base 360) rapportent :
-a) 250 €
-b) 500 €
-c) 125 €
-=a 20 000 × 2,5 % × 180 / 360 = 250 €.
+a) 125 €
+b) 250 €
+c) 500 €
+=b 20 000 × 2,5 % × 180 / 360 = 250 €.
 
 ?? [12.1] 5 000 € placés à 3 % en intérêts composés pendant 2 ans deviennent :
-a) 5 300,00 €
-b) 5 304,50 €
-c) 5 150,00 €
-=b 5 000 × 1,03² = 5 304,50 €.
+a) 5 150,00 €
+b) 5 300,00 €
+c) 5 304,50 €
+=c 5 000 × 1,03² = 5 304,50 €.
 
 ?? [12.1] Selon la règle de 72, un capital placé à 8 % par an double en environ :
 a) 6 ans
@@ -345,22 +345,22 @@ c) 1 210 €
 =b 1 100 / 1,10 = 1 000 €.
 
 ?? [12.1] Le taux mensuel équivalent à un taux annuel de 6 % est :
-a) égal à 0,5 %
-b) légèrement inférieur à 0,5 %
-c) légèrement supérieur à 0,5 %
-=b Environ 0,487 % ; 0,5 % est le taux proportionnel.
+a) légèrement supérieur à 0,5 %
+b) égal à 0,5 %
+c) légèrement inférieur à 0,5 %
+=c Environ 0,487 % ; 0,5 % est le taux proportionnel.
 
 ?? [12.1] Un placement rapporte 4 % alors que l'inflation est de 3 %. Son taux réel est d'environ :
-a) 7 %
-b) 1 %
-c) 3 %
-=b Taux réel ≈ taux nominal − inflation.
+a) 1 %
+b) 3 %
+c) 7 %
+=a Taux réel ≈ taux nominal − inflation.
 
 ?? [12.1] Le taux de rendement interne (TRI) d'un projet est le taux qui :
 a) maximise la VAN
-b) annule la VAN
-c) est égal au taux sans risque
-=b Un projet est acceptable si son TRI dépasse le taux exigé.
+b) est égal au taux sans risque
+c) annule la VAN
+=c Un projet est acceptable si son TRI dépasse le taux exigé.
 
 ?? [12.1] Un projet dont la VAN est négative au taux exigé :
 a) a un TRI supérieur au taux exigé
@@ -370,45 +370,45 @@ c) est toujours rentable
 
 ?? [7.3] Une obligation à taux fixe cote en dessous du pair. Son taux de rendement actuariel est :
 a) égal au taux du coupon
-b) supérieur au taux du coupon
-c) inférieur au taux du coupon
-=b L'acheteur gagne aussi l'écart jusqu'au remboursement au pair.
+b) inférieur au taux du coupon
+c) supérieur au taux du coupon
+=c L'acheteur gagne aussi l'écart jusqu'au remboursement au pair.
 
 ?? [12.1] Les dotations aux amortissements :
-a) sont des charges qui ne donnent pas lieu à un décaissement
-b) sont des produits exceptionnels
-c) augmentent le résultat net
-=a Elles constatent la dépréciation des immobilisations.
+a) sont des produits exceptionnels
+b) augmentent le résultat net
+c) sont des charges qui ne donnent pas lieu à un décaissement
+=c Elles constatent la dépréciation des immobilisations.
 
 ?? [12.1] L'excédent brut d'exploitation se calcule avant :
-a) les charges de personnel
-b) les dotations aux amortissements et le résultat financier
-c) les consommations en provenance des tiers
-=b Il est proche de l'EBITDA.
+a) les dotations aux amortissements et le résultat financier
+b) les consommations en provenance des tiers
+c) les charges de personnel
+=a Il est proche de l'EBITDA.
 
 ?? [12.1] Une entreprise a une valeur ajoutée de 400, des charges de personnel de 250, des impôts et taxes de 10 et des dotations aux amortissements de 40. Son EBE est de :
-a) 140
-b) 100
+a) 100
+b) 140
 c) 150
-=a 400 − 250 − 10 = 140 ; le résultat d'exploitation serait de 100.
+=b 400 − 250 − 10 = 140 ; le résultat d'exploitation serait de 100.
 
 ?? [12.1] Une entreprise réalise un résultat net de 50 avec 30 de dotations aux amortissements et 5 de reprises de provisions. Sa CAF est d'environ :
-a) 75
-b) 85
-c) 50
-=a 50 + 30 − 5 = 75.
+a) 50
+b) 75
+c) 85
+=b 50 + 30 − 5 = 75.
 
 ?? [12.1] Le fonds de roulement se calcule comme :
 a) capitaux permanents − actif immobilisé
-b) stocks + créances clients − dettes fournisseurs
-c) chiffre d'affaires − charges
+b) chiffre d'affaires − charges
+c) stocks + créances clients − dettes fournisseurs
 =a Le second calcul est celui du BFR.
 
 ?? [12.1] Une entreprise a un fonds de roulement de 200 et un BFR de 260. Sa trésorerie nette est de :
-a) + 60
-b) − 60
+a) − 60
+b) + 60
 c) + 460
-=b Trésorerie nette = FR − BFR : elle doit recourir à des financements à court terme.
+=a Trésorerie nette = FR − BFR : elle doit recourir à des financements à court terme.
 
 ?? [12.1] Le BFR augmente notamment lorsque :
 a) les délais de paiement accordés aux clients s'allongent
@@ -423,10 +423,10 @@ c) 15 %
 =b 15 / 120 = 12,5 %.
 
 ?? [12.1] L'effet de levier financier est favorable à l'actionnaire lorsque :
-a) la rentabilité économique est supérieure au coût de la dette
-b) la rentabilité économique est inférieure au coût de la dette
-c) l'entreprise n'a aucune dette
-=a Dans le cas contraire, l'endettement dégrade la rentabilité des capitaux propres.
+a) la rentabilité économique est inférieure au coût de la dette
+b) l'entreprise n'a aucune dette
+c) la rentabilité économique est supérieure au coût de la dette
+=c Dans le cas contraire, l'endettement dégrade la rentabilité des capitaux propres.
 
 ?? [12.1] Une société a une dette nette de 300 M€ et un EBITDA de 100 M€. Son levier d'endettement est de :
 a) 0,33
@@ -436,27 +436,27 @@ c) 30
 
 ?? [12.1] Les comptes consolidés des sociétés cotées de l'Union européenne sont établis selon :
 a) le plan comptable général
-b) les normes IFRS
-c) les normes américaines
-=b Obligation en vigueur depuis 2005.
+b) les normes américaines
+c) les normes IFRS
+=c Obligation en vigueur depuis 2005.
 
 ?? [12.1] Une filiale contrôlée de manière exclusive est consolidée par :
-a) intégration globale
+a) simple inscription des dividendes reçus
 b) mise en équivalence
-c) simple inscription des dividendes reçus
-=a La mise en équivalence s'applique en cas d'influence notable.
+c) intégration globale
+=c La mise en équivalence s'applique en cas d'influence notable.
 
 ?? [12.1] La norme IFRS 16 concerne :
-a) les contrats d'assurance
-b) les contrats de location
+a) les contrats de location
+b) les contrats d'assurance
 c) les instruments financiers
-=b IFRS 17 traite des contrats d'assurance, IFRS 9 des instruments financiers.
+=a IFRS 17 traite des contrats d'assurance, IFRS 9 des instruments financiers.
 
 ?? [12.1] La valeur d'entreprise est égale à :
-a) la capitalisation boursière diminuée de la dette nette
-b) la valeur des capitaux propres augmentée de la dette nette
-c) le total de l'actif comptable
-=b C'est la valeur de l'outil économique.
+a) la valeur des capitaux propres augmentée de la dette nette
+b) le total de l'actif comptable
+c) la capitalisation boursière diminuée de la dette nette
+=a C'est la valeur de l'outil économique.
 
 ?? [12.1] Selon le modèle de Gordon-Shapiro, une action dont le prochain dividende est de 2 €, avec une rentabilité exigée de 9 % et une croissance perpétuelle de 4 %, vaut :
 a) 22,22 €
@@ -465,28 +465,28 @@ c) 50 €
 =b 2 / (0,09 − 0,04) = 40 €.
 
 ?? [12.1] Selon le MEDAF, avec un taux sans risque de 3 %, une prime de risque de marché de 5 % et un bêta de 0,8, la rentabilité exigée est de :
-a) 7 %
-b) 8 %
-c) 6,4 %
-=a 3 % + 0,8 × 5 % = 7 %.
+a) 6,4 %
+b) 7 %
+c) 8 %
+=b 3 % + 0,8 × 5 % = 7 %.
 
 ?? [12.1] La diversification d'un portefeuille permet de réduire :
-a) le risque systématique
-b) le risque spécifique
-c) tous les risques
-=b Le risque de marché n'est pas diversifiable.
+a) le risque spécifique
+b) tous les risques
+c) le risque systématique
+=a Le risque de marché n'est pas diversifiable.
 
 ?? [12.1] Deux actifs dont la corrélation est de + 1 :
 a) offrent le bénéfice maximal de diversification
-b) n'offrent aucun bénéfice de diversification
-c) ont nécessairement le même rendement
-=b La diversification est d'autant plus efficace que la corrélation est faible.
+b) ont nécessairement le même rendement
+c) n'offrent aucun bénéfice de diversification
+=c La diversification est d'autant plus efficace que la corrélation est faible.
 
 ?? [12.4] Le taux normal de l'impôt sur les sociétés est de :
-a) 25 %
-b) 33,33 %
-c) 15 %
-=a Un taux réduit de 15 % s'applique jusqu'à 42 500 € pour certaines PME.
+a) 15 %
+b) 25 %
+c) 33,33 %
+=b Un taux réduit de 15 % s'applique jusqu'à 42 500 € pour certaines PME.
 
 ?? [12.4] Le régime mère-fille permet d'exonérer les dividendes reçus d'une filiale, sauf une quote-part de frais et charges de 5 %, à condition notamment de détenir au moins :
 a) 5 % du capital pendant au moins 2 ans
@@ -501,22 +501,22 @@ c) 41 %
 =b La tranche à 30 % s'applique de 29 580 € à 84 577 € par part.
 
 ?? [12.3] En 2026, le prélèvement forfaitaire unique applicable à la plupart des dividendes et plus-values mobilières représente au total :
-a) 30 %
-b) 31,4 %
-c) 12,8 %
-=b 12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux.
+a) 12,8 %
+b) 30 %
+c) 31,4 %
+=c 12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux.
 
 ?? [12.3] L'option pour le barème progressif de l'impôt sur le revenu, à la place du PFU :
 a) est globale et porte sur l'ensemble des revenus et plus-values de l'année concernés
-b) peut être choisie titre par titre
-c) est réservée aux non-résidents
+b) est réservée aux non-résidents
+c) peut être choisie titre par titre
 =a Elle permet notamment de bénéficier de l'abattement de 40 % sur les dividendes.
 
 ?? [12.3] Un retrait sur un PEA ouvert depuis plus de 5 ans :
-a) entraîne la clôture du plan et l'imposition au PFU
-b) est exonéré d'impôt sur le revenu, seuls les prélèvements sociaux étant dus, sans clôture du plan
-c) est interdit
-=b Depuis la loi PACTE, les retraits partiels après 5 ans n'entraînent plus la clôture.
+a) est interdit
+b) entraîne la clôture du plan et l'imposition au PFU
+c) est exonéré d'impôt sur le revenu, seuls les prélèvements sociaux étant dus, sans clôture du plan
+=c Depuis la loi PACTE, les retraits partiels après 5 ans n'entraînent plus la clôture.
 
 ?? [12.3] Pour un contrat d'assurance-vie de plus de 8 ans, les gains rachetés bénéficient d'un abattement annuel de :
 a) 4 600 € pour une personne seule et 9 200 € pour un couple
@@ -531,46 +531,46 @@ c) 152 500 €
 =c Pour les primes versées après 70 ans, l'abattement est de 30 500 €, global.
 
 ?? [12.3] L'impôt sur la fortune immobilière porte sur :
-a) l'ensemble du patrimoine, y compris les actions
-b) le seul patrimoine immobilier net, au-delà de 1,3 million d'euros
-c) les seuls comptes bancaires
-=b Les placements financiers non immobiliers n'y sont pas soumis.
+a) le seul patrimoine immobilier net, au-delà de 1,3 million d'euros
+b) les seuls comptes bancaires
+c) l'ensemble du patrimoine, y compris les actions
+=a Les placements financiers non immobiliers n'y sont pas soumis.
 
 ?? [12.4] Une entreprise soumise à l'IS qui détient des parts d'un OPC monétaire de capitalisation est en principe imposée :
-a) chaque année sur l'écart de valeur liquidative constaté, même sans cession
-b) uniquement lors de la cession des parts
+a) uniquement lors de la cession des parts
+b) chaque année sur l'écart de valeur liquidative constaté, même sans cession
 c) jamais
-=a C'est le régime de l'article 209-0 A du CGI, qui comporte des exceptions pour les OPC investis majoritairement en actions.
+=b C'est le régime de l'article 209-0 A du CGI, qui comporte des exceptions pour les OPC investis majoritairement en actions.
 
 ?? [12.2] Le document d'enregistrement universel (ancien « document de référence ») d'une société cotée :
 a) présente de façon complète son activité, ses comptes, ses risques et sa gouvernance, et peut tenir lieu de rapport financier annuel
-b) est un document obligatoire pour toutes les PME
-c) remplace le prospectus pour toutes les opérations sans autre document
+b) remplace le prospectus pour toutes les opérations sans autre document
+c) est un document obligatoire pour toutes les PME
 =a Il facilite et accélère les approbations de prospectus.
 
 ?? [12.3] Au décès de son titulaire, un PEA :
-a) est transmis aux héritiers avec son antériorité fiscale
-b) est clôturé
-c) est transformé en assurance-vie
-=b Thème 6 et 12. Un PEA ne peut avoir qu'un titulaire vivant.
+a) est transformé en assurance-vie
+b) est transmis aux héritiers avec son antériorité fiscale
+c) est clôturé
+=c Thème 6 et 12. Un PEA ne peut avoir qu'un titulaire vivant.
 
 ?? [12.3] Le transfert d'un PEA vers un autre établissement :
 a) entraîne sa clôture
-b) se fait sans clôture et conserve l'antériorité fiscale du plan
-c) est interdit
-=b Des frais de transfert peuvent être facturés dans les limites prévues.
+b) est interdit
+c) se fait sans clôture et conserve l'antériorité fiscale du plan
+=c Des frais de transfert peuvent être facturés dans les limites prévues.
 
 ?? [12.1] 10 000 € placés à 2 % en intérêts composés pendant 2 ans deviennent :
-a) 10 400 €
-b) 10 404 €
-c) 10 200 €
-=b 10 000 × 1,02² = 10 404 €.
+a) 10 200 €
+b) 10 400 €
+c) 10 404 €
+=c 10 000 × 1,02² = 10 404 €.
 
 ?? [12.1] Une méthode de valorisation adaptée à une société holding ou à une foncière est :
-a) l'actif net réévalué
-b) le PER
-c) le taux de distribution
-=a Elle réévalue les actifs détenus et déduit les dettes.
+a) le taux de distribution
+b) l'actif net réévalué
+c) le PER
+=b Elle réévalue les actifs détenus et déduit les dettes.
 
 ?? [12.3] Sont exclus de l'assiette de l'impôt sur la fortune immobilière :
 a) les actions de sociétés industrielles cotées
@@ -585,10 +585,10 @@ c) 150 000 €
 =a Il est réservé aux 18-25 ans rattachés au foyer fiscal de leurs parents.
 
 ?? [12.1] Le résultat courant avant impôt est égal :
-a) au résultat d'exploitation augmenté du résultat financier
+a) au chiffre d'affaires diminué des achats
 b) à l'EBE diminué des impôts
-c) au chiffre d'affaires diminué des achats
-=a Viennent ensuite le résultat exceptionnel, la participation et l'impôt.
+c) au résultat d'exploitation augmenté du résultat financier
+=c Viennent ensuite le résultat exceptionnel, la participation et l'impôt.
 
 ?? [12.3] Un contribuable peut détenir :
 a) un seul PEA
@@ -598,18 +598,18 @@ c) autant de PEA qu'il le souhaite
 
 ?? [12.3] Le compte-titres ordinaire :
 a) n'est soumis à aucun plafond de versements
-b) est plafonné à 150 000 €
-c) est réservé aux actions européennes
+b) est réservé aux actions européennes
+c) est plafonné à 150 000 €
 =a Thème 6 et 12. Il accepte tous les instruments financiers.
 
 ?? [12.1] 50 000 € placés à 3 % en intérêts simples pendant 120 jours (base 360) rapportent :
-a) 500 €
-b) 1 500 €
-c) 450 €
-=a 50 000 × 3 % × 120 / 360 = 500 €.
+a) 450 €
+b) 500 €
+c) 1 500 €
+=b 50 000 × 3 % × 120 / 360 = 500 €.
 
 ?? [12.1] Selon la règle de 72, un capital placé à 4 % par an double en environ :
-a) 18 ans
-b) 12 ans
+a) 12 ans
+b) 18 ans
 c) 25 ans
-=a 72 / 4 = 18.
+=b 72 / 4 = 18.

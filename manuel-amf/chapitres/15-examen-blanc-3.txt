@@ -8,39 +8,39 @@ Dernier examen avant le jour J, un peu plus exigeant que les précédents : de n
 
 ?! [1.1] Parmi ces missions, laquelle ne relève pas de l'AMF ?
 a) la protection de l'épargne investie en instruments financiers
-b) la fixation des taux directeurs
-c) le bon fonctionnement des marchés
-=b Thème 1. Les taux directeurs relèvent de la BCE.
+b) le bon fonctionnement des marchés
+c) la fixation des taux directeurs
+=c Thème 1. Les taux directeurs relèvent de la BCE.
 
 ?! [1.1] Lors d'une introduction en bourse sur Euronext Paris, l'AMF :
-a) approuve le prospectus
+a) fixe le prix des actions
 b) garantit le succès de l'opération
-c) fixe le prix des actions
-=a Thème 1 et 11. L'approbation ne porte pas sur l'opportunité d'investir.
+c) approuve le prospectus
+=c Thème 1 et 11. L'approbation ne porte pas sur l'opportunité d'investir.
 
 ?! [1.2.1] Le niveau 4 du processus Lamfalussy correspond :
-a) au contrôle, par la Commission, de l'application homogène du droit de l'Union
-b) à l'adoption des règlements par le Parlement et le Conseil
-c) aux orientations de l'ESMA
-=a Thème 1. Le niveau 3 correspond à la convergence de la supervision.
+a) aux orientations de l'ESMA
+b) au contrôle, par la Commission, de l'application homogène du droit de l'Union
+c) à l'adoption des règlements par le Parlement et le Conseil
+=b Thème 1. Le niveau 3 correspond à la convergence de la supervision.
 
 ?! [1.2.1] L'AMLA, nouvelle autorité européenne de lutte contre le blanchiment, supervisera directement certains établissements à partir de :
-a) 2028
-b) 2016
+a) 2016
+b) 2028
 c) 2035
-=a Thème 1. Elle coordonne en attendant les autorités nationales.
+=b Thème 1. Elle coordonne en attendant les autorités nationales.
 
 ?! [1.2.2] Le Conseil de stabilité financière (FSB) a été créé à l'initiative :
-a) du G20
-b) de la BCE
-c) de l'AMF
-=a Thème 1. Il coordonne les réformes financières au niveau mondial.
+a) de la BCE
+b) de l'AMF
+c) du G20
+=c Thème 1. Il coordonne les réformes financières au niveau mondial.
 
 ?! [1.3] Pour exercer comme conseiller en investissements financiers, l'adhésion à une association professionnelle agréée par l'AMF est :
-a) obligatoire
+a) interdite
 b) facultative
-c) interdite
-=a Thème 1 et 5. L'association vérifie la compétence de ses membres et les contrôle.
+c) obligatoire
+=c Thème 1 et 5. L'association vérifie la compétence de ses membres et les contrôle.
 
 ?! [1.3] Un agent immobilier qui souhaite conseiller ses clients sur des placements financiers doit :
 a) obtenir le statut correspondant (par exemple celui de conseiller en investissements financiers) et s'immatriculer à l'ORIAS
@@ -49,10 +49,10 @@ c) obtenir un agrément de banque
 =a Thème 1. Sa carte professionnelle d'agent immobilier ne lui permet pas de fournir un conseil en investissement.
 
 ?! [1.3] Le conseiller en investissements financiers peut notamment :
-a) recevoir des fonds de ses clients pour les placer
-b) fournir des conseils en investissement et des conseils sur la fourniture de services d'investissement
-c) exécuter lui-même les ordres sur un marché réglementé
-=b Thème 1. Il ne peut recevoir d'autres fonds que ceux destinés à rémunérer son activité ; il peut transmettre des ordres sur des parts d'OPC pour les clients qu'il conseille.
+a) fournir des conseils en investissement et des conseils sur la fourniture de services d'investissement
+b) exécuter lui-même les ordres sur un marché réglementé
+c) recevoir des fonds de ses clients pour les placer
+=a Thème 1. Il ne peut recevoir d'autres fonds que ceux destinés à rémunérer son activité ; il peut transmettre des ordres sur des parts d'OPC pour les clients qu'il conseille.
 
 ?! [1.5.1] L'indépendance de la BCE implique notamment que :
 a) ni elle ni ses dirigeants ne peuvent solliciter ou recevoir d'instructions des gouvernements
@@ -61,28 +61,28 @@ c) elle est dirigée par le ministre des Finances de chaque État
 =a Thème 1. C'est un principe inscrit dans les traités.
 
 ?! [1.5.1] La baisse des taux directeurs de la BCE vise en principe à :
-a) freiner le crédit pour lutter contre l'inflation
-b) soutenir l'activité et le crédit lorsque l'inflation est faible
-c) faire monter l'euro
-=b Thème 1. Une hausse des taux vise, à l'inverse, à freiner l'inflation.
+a) soutenir l'activité et le crédit lorsque l'inflation est faible
+b) faire monter l'euro
+c) freiner le crédit pour lutter contre l'inflation
+=a Thème 1. Une hausse des taux vise, à l'inverse, à freiner l'inflation.
 
 ?! [1.5.2] Si le taux d'intérêt du dollar est supérieur à celui de l'euro, le cours à terme EUR/USD est :
 a) supérieur au cours comptant (l'euro cote en report)
-b) inférieur au cours comptant
-c) égal au cours comptant
+b) égal au cours comptant
+c) inférieur au cours comptant
 =a Thème 1. La devise au taux le plus faible cote en report.
 
 ?! [1.5.2] Les marchés émergents se caractérisent généralement par :
-a) une croissance potentielle élevée, mais une volatilité et des risques politiques et de change plus importants
-b) une absence totale de risque de change
-c) des marchés plus liquides que ceux des pays développés
-=a Thème 1. Ils peuvent subir des sorties brutales de capitaux en période de tensions.
+a) une absence totale de risque de change
+b) des marchés plus liquides que ceux des pays développés
+c) une croissance potentielle élevée, mais une volatilité et des risques politiques et de change plus importants
+=c Thème 1. Ils peuvent subir des sorties brutales de capitaux en période de tensions.
 
 ?! [1.8] Un établissement de crédit qui souhaite fournir le service de gestion de portefeuille pour le compte de tiers doit :
-a) être agréé pour ce service, son programme d'activité étant approuvé par l'AMF
-b) seulement en informer ses clients
+a) seulement en informer ses clients
+b) être agréé pour ce service, son programme d'activité étant approuvé par l'AMF
 c) s'immatriculer à l'ORIAS comme CIF
-=a Thème 1. Les services d'investissement fournis sont précisés dans l'agrément.
+=b Thème 1. Les services d'investissement fournis sont précisés dans l'agrément.
 
 ?! [1.8] Un conseiller en investissements financiers doit justifier :
 a) d'une assurance de responsabilité civile professionnelle
@@ -91,22 +91,22 @@ c) d'un agrément de la BCE
 =a Thème 1. Il doit aussi remplir des conditions d'honorabilité et de compétence.
 
 ?! [2.1] L'audit interne (contrôle périodique) contrôle :
-a) l'ensemble de l'organisation, y compris les fonctions de contrôle permanent comme la conformité
+a) uniquement les comptes publiés
 b) uniquement le service commercial
-c) uniquement les comptes publiés
-=a Thème 2. C'est le troisième niveau du contrôle interne.
+c) l'ensemble de l'organisation, y compris les fonctions de contrôle permanent comme la conformité
+=c Thème 2. C'est le troisième niveau du contrôle interne.
 
 ?! [2.1] Le responsable de la conformité pour les services d'investissement (RCSI) :
-a) est désigné par le prestataire et doit être titulaire d'une carte professionnelle délivrée par l'AMF après examen
+a) peut être un commercial rémunéré sur le volume des ventes
 b) est nommé par l'AMF dans chaque établissement
-c) peut être un commercial rémunéré sur le volume des ventes
-=a Thème 2. Le RCCI joue le même rôle dans les sociétés de gestion ; son indépendance doit être garantie.
+c) est désigné par le prestataire et doit être titulaire d'une carte professionnelle délivrée par l'AMF après examen
+=c Thème 2. Le RCCI joue le même rôle dans les sociétés de gestion ; son indépendance doit être garantie.
 
 ?! [2.2] Un spécialiste de marché dont la conformité a autorisé le « franchissement » d'une barrière à l'information pour donner son avis sur une opération confidentielle :
-a) est inscrit sur la liste d'initiés et soumis aux mêmes interdictions que les initiés
-b) peut continuer à négocier librement le titre concerné
-c) doit en informer ses clients
-=a Thème 2. Le franchissement est autorisé et tracé par la conformité.
+a) peut continuer à négocier librement le titre concerné
+b) doit en informer ses clients
+c) est inscrit sur la liste d'initiés et soumis aux mêmes interdictions que les initiés
+=c Thème 2. Le franchissement est autorisé et tracé par la conformité.
 
 ?! [2.2] Avant d'enregistrer les conversations téléphoniques relatives aux ordres, le prestataire doit :
 a) informer le client de l'enregistrement
@@ -115,16 +115,16 @@ c) rien, l'enregistrement étant secret
 =a Thème 2. Les enregistrements sont conservés 5 ans (jusqu'à 7 ans).
 
 ?! [2.3] Le dispositif de traitement des réclamations comprend notamment :
-a) un registre et une analyse des causes des réclamations pour corriger les dysfonctionnements
+a) la transmission systématique de chaque réclamation à l'AMF
 b) la facturation de chaque réclamation
-c) la transmission systématique de chaque réclamation à l'AMF
-=a Thème 2. La direction en est informée.
+c) un registre et une analyse des causes des réclamations pour corriger les dysfonctionnements
+=c Thème 2. La direction en est informée.
 
 ?! [2.3] Un litige portant sur les conditions d'un crédit immobilier relève :
-a) du médiateur bancaire
-b) du médiateur de l'AMF
-c) de la Commission des sanctions de l'AMF
-=a Thème 2. Le médiateur de l'AMF traite les placements financiers.
+a) du médiateur de l'AMF
+b) de la Commission des sanctions de l'AMF
+c) du médiateur bancaire
+=c Thème 2. Le médiateur de l'AMF traite les placements financiers.
 
 ?! [3] Un client faisant l'objet d'une vigilance simplifiée réalise une opération qui fait naître un soupçon de blanchiment. L'établissement :
 a) cesse d'appliquer la vigilance simplifiée et examine s'il doit déclarer son soupçon
@@ -134,171 +134,171 @@ c) informe le client du soupçon
 
 ?! [3] Un client refuse de justifier l'origine d'un virement important et inhabituel au regard de son profil. Le conseiller :
 a) exécute l'opération demandée sans autre formalité
-b) alerte le service LCB-FT, qui examine si une déclaration de soupçon s'impose
-c) annonce au client qu'il sera signalé à Tracfin
-=b Thème 3. Le refus de produire des justificatifs est un indice de soupçon ; le client n'est jamais averti.
+b) annonce au client qu'il sera signalé à Tracfin
+c) alerte le service LCB-FT, qui examine si une déclaration de soupçon s'impose
+=c Thème 3. Le refus de produire des justificatifs est un indice de soupçon ; le client n'est jamais averti.
 
 ?! [3] La convention judiciaire d'intérêt public (CJIP) conclue par une entreprise poursuivie pour corruption :
 a) emporte reconnaissance de culpabilité et inscription au casier judiciaire
-b) n'emporte pas reconnaissance de culpabilité
-c) est prononcée par l'AMF
-=b Thème 3. L'entreprise paie une amende d'intérêt public et met en place un programme de conformité.
+b) est prononcée par l'AMF
+c) n'emporte pas reconnaissance de culpabilité
+=c Thème 3. L'entreprise paie une amende d'intérêt public et met en place un programme de conformité.
 
 ?! [4] La liste des personnes ayant accès à une information privilégiée est transmise à l'AMF :
-a) sur demande de l'AMF
-b) chaque jour, automatiquement
-c) jamais
-=a Thème 4. Elle est conservée au moins 5 ans.
+a) jamais
+b) sur demande de l'AMF
+c) chaque jour, automatiquement
+=b Thème 4. Elle est conservée au moins 5 ans.
 
 ?! [4] Une banque qui teste l'intérêt d'investisseurs pour une augmentation de capital confidentielle sans respecter la procédure de sondage de marché prévue par MAR s'expose notamment :
-a) à une qualification de divulgation illicite d'information privilégiée
-b) à aucune sanction, car le sondage de marché est toujours libre
-c) seulement à une amende fiscale
-=a Thème 4. La procédure (consentement, enregistrement, information) protège la banque.
+a) seulement à une amende fiscale
+b) à une qualification de divulgation illicite d'information privilégiée
+c) à aucune sanction, car le sondage de marché est toujours libre
+=b Thème 4. La procédure (consentement, enregistrement, information) protège la banque.
 
 ?! [5.1] Pendant le délai de rétractation de 14 jours qui suit un démarchage, l'exécution du contrat :
 a) ne peut pas commencer sans l'accord du client
-b) commence obligatoirement
-c) est interdite même avec l'accord du client
+b) est interdite même avec l'accord du client
+c) commence obligatoirement
 =a Thème 5. Le client peut demander que l'exécution commence avant la fin du délai.
 
 ?! [5.1] En vente à distance, l'information précontractuelle doit être transmise au consommateur :
-a) sur un support durable, avant qu'il ne soit engagé
+a) uniquement s'il la demande
 b) oralement, après la signature
-c) uniquement s'il la demande
-=a Thème 5. Le consommateur dispose ensuite, en principe, d'un droit de rétractation.
+c) sur un support durable, avant qu'il ne soit engagé
+=c Thème 5. Le consommateur dispose ensuite, en principe, d'un droit de rétractation.
 
 ?! [5.1] Dans la gouvernance des produits, le producteur doit notamment :
-a) définir un marché cible et tester son produit avant sa mise sur le marché
-b) laisser au distributeur seul le soin d'apprécier à qui le produit convient
-c) faire approuver chaque produit par l'ESMA
-=a Thème 5. Le distributeur définit ensuite son propre marché cible et remonte au producteur les informations sur les ventes.
+a) laisser au distributeur seul le soin d'apprécier à qui le produit convient
+b) faire approuver chaque produit par l'ESMA
+c) définir un marché cible et tester son produit avant sa mise sur le marché
+=c Thème 5. Le distributeur définit ensuite son propre marché cible et remonte au producteur les informations sur les ventes.
 
 ?! [5.1] Un client démarché à son domicile signe une convention de compte-titres. Il dispose d'un délai de rétractation de :
-a) 48 heures
-b) 14 jours calendaires
-c) 30 jours
-=b Thème 5. Le contrat ne peut pas être exécuté avant la fin du délai sans l'accord du client.
+a) 14 jours calendaires
+b) 30 jours
+c) 48 heures
+=a Thème 5. Le contrat ne peut pas être exécuté avant la fin du délai sans l'accord du client.
 
 ?! [5.2] Un OPCVM doit mettre à la disposition des investisseurs, avant la souscription :
-a) un document d'informations clés et un prospectus
+a) un rapport de gestion annuel certifié par l'AMF
 b) uniquement un relevé de compte
-c) un rapport de gestion annuel certifié par l'AMF
-=a Thème 5. Les rapports annuel et semestriel complètent l'information périodique.
+c) un document d'informations clés et un prospectus
+=c Thème 5. Les rapports annuel et semestriel complètent l'information périodique.
 
 ?! [5.2] Le scénario de performance « de tensions » du document d'informations clés montre :
-a) le rendement garanti
-b) ce que l'investisseur pourrait obtenir dans des conditions de marché extrêmes
-c) la performance passée du produit
-=b Thème 5. Le DIC présente aussi des scénarios défavorable, intermédiaire et favorable.
+a) ce que l'investisseur pourrait obtenir dans des conditions de marché extrêmes
+b) la performance passée du produit
+c) le rendement garanti
+=a Thème 5. Le DIC présente aussi des scénarios défavorable, intermédiaire et favorable.
 
 ?! [6.1.1] Pour un client professionnel, le prestataire peut présumer :
-a) qu'il possède l'expérience et les connaissances nécessaires pour comprendre les risques des services et produits pour lesquels il est classé professionnel
-b) qu'il n'a besoin d'aucune information
-c) qu'il accepte tous les conflits d'intérêts
-=a Thème 6. Le test du caractère approprié n'a pas à porter sur ses connaissances.
+a) qu'il accepte tous les conflits d'intérêts
+b) qu'il possède l'expérience et les connaissances nécessaires pour comprendre les risques des services et produits pour lesquels il est classé professionnel
+c) qu'il n'a besoin d'aucune information
+=b Thème 6. Le test du caractère approprié n'a pas à porter sur ses connaissances.
 
 ?! [6.1.1] Sauf option, une collectivité locale cliente d'un prestataire est classée :
-a) cliente non professionnelle
-b) contrepartie éligible
-c) cliente professionnelle par nature
-=a Thème 6. Elle peut demander, sous conditions, à être traitée comme professionnelle.
+a) contrepartie éligible
+b) cliente professionnelle par nature
+c) cliente non professionnelle
+=c Thème 6. Elle peut demander, sous conditions, à être traitée comme professionnelle.
 
 ?! [6.1.1] Dans la procédure d'opt-up, le client déclare être conscient des conséquences de sa renonciation à la protection :
-a) par écrit, dans un document distinct du contrat
-b) oralement
+a) oralement
+b) par écrit, dans un document distinct du contrat
 c) par simple case à cocher au bas du contrat
-=a Thème 6. Le prestataire l'avertit lui aussi par écrit.
+=b Thème 6. Le prestataire l'avertit lui aussi par écrit.
 
 ?! [6.1.1] Avec une contrepartie éligible, pour les services de RTO, d'exécution et de négociation pour compte propre :
-a) la plupart des règles de bonne conduite ne s'appliquent pas
-b) toutes les règles de protection des particuliers s'appliquent
-c) le prestataire ne peut pas travailler
-=a Thème 6. L'obligation d'honnêteté et d'information claire demeure.
+a) toutes les règles de protection des particuliers s'appliquent
+b) le prestataire ne peut pas travailler
+c) la plupart des règles de bonne conduite ne s'appliquent pas
+=c Thème 6. L'obligation d'honnêteté et d'information claire demeure.
 
 ?! [6.1.1] Avant de fournir un service, le prestataire doit informer le client :
-a) de sa catégorie (non professionnel, professionnel ou contrepartie éligible) et de son droit de demander une autre catégorie
+a) du nom des autres clients de sa catégorie
 b) uniquement du prix du service
-c) du nom des autres clients de sa catégorie
-=a Thème 6. Le changement de catégorie entraîne une modification du niveau de protection.
+c) de sa catégorie (non professionnel, professionnel ou contrepartie éligible) et de son droit de demander une autre catégorie
+=c Thème 6. Le changement de catégorie entraîne une modification du niveau de protection.
 
 ?! [6.1.2] Une commission d'enquête parlementaire demande à une banque des informations couvertes par le secret professionnel. La banque :
-a) ne peut pas lui opposer le secret
+a) doit d'abord obtenir l'accord de chaque client
 b) peut toujours lui opposer le secret
-c) doit d'abord obtenir l'accord de chaque client
-=a Thème 6. C'est l'une des exceptions prévues par la loi.
+c) ne peut pas lui opposer le secret
+=c Thème 6. C'est l'une des exceptions prévues par la loi.
 
 ?! [6.1.2] Les établissements qui traitent des données personnelles à grande échelle doivent désigner :
 a) un délégué à la protection des données (DPO)
-b) un médiateur
-c) un commissaire aux comptes spécifique
+b) un commissaire aux comptes spécifique
+c) un médiateur
 =a Thème 6. Il veille au respect du RGPD.
 
 ?! [6.2] L'information sur les risques des instruments financiers fournie au client doit être :
-a) adaptée à la catégorie du client et à la nature de l'instrument
-b) identique pour tous les clients et tous les produits
-c) fournie uniquement après la souscription
-=a Thème 6. Elle mentionne notamment le risque de perte en capital et l'effet de levier.
+a) fournie uniquement après la souscription
+b) adaptée à la catégorie du client et à la nature de l'instrument
+c) identique pour tous les clients et tous les produits
+=b Thème 6. Elle mentionne notamment le risque de perte en capital et l'effet de levier.
 
 ?! [6.2] Avant de lui fournir un service, le prestataire remet au client :
-a) une description, éventuellement sous forme résumée, de sa politique de gestion des conflits d'intérêts
-b) la liste de ses autres clients
-c) le registre complet des conflits d'intérêts
-=a Thème 6. Le client peut demander des précisions.
+a) le registre complet des conflits d'intérêts
+b) une description, éventuellement sous forme résumée, de sa politique de gestion des conflits d'intérêts
+c) la liste de ses autres clients
+=b Thème 6. Le client peut demander des précisions.
 
 ?! [6.2] Le relevé périodique de gestion sous mandat comprend notamment :
-a) la composition et la valorisation du portefeuille, les opérations, la performance et les frais
-b) uniquement la liste des titres vendus
-c) la rémunération du gérant
-=a Thème 6. Il est adressé au moins chaque trimestre.
+a) la rémunération du gérant
+b) la composition et la valorisation du portefeuille, les opérations, la performance et les frais
+c) uniquement la liste des titres vendus
+=b Thème 6. Il est adressé au moins chaque trimestre.
 
 ?! [6.2] La politique de gestion des conflits d'intérêts doit être portée à la connaissance des clients :
-a) jamais
+a) uniquement lors d'une réclamation
 b) sous une forme au moins résumée, le détail étant fourni sur demande
-c) uniquement lors d'une réclamation
+c) jamais
 =b Thème 6. Lorsqu'un conflit ne peut pas être évité, sa nature et sa source sont communiquées au client avant d'agir pour son compte.
 
 ?! [6.2] Un client non professionnel détient un portefeuille géré sous mandat. Il doit recevoir un relevé périodique de gestion au moins :
-a) une fois par an
-b) chaque trimestre
+a) chaque trimestre
+b) une fois par an
 c) chaque semaine
-=b Thème 6. Il est aussi informé si la valeur du portefeuille baisse de 10 %, puis de chaque multiple de 10 %.
+=a Thème 6. Il est aussi informé si la valeur du portefeuille baisse de 10 %, puis de chaque multiple de 10 %.
 
 ?! [6.3] Depuis le Listing Act, un prestataire peut de nouveau payer ensemble la recherche et l'exécution des ordres, à condition notamment :
-a) d'avoir une politique en ce sens et d'en informer ses clients
+a) d'obtenir l'accord de chaque émetteur
 b) de ne plus produire de recherche
-c) d'obtenir l'accord de chaque émetteur
-=a Thème 6. Cette souplesse vise à relancer la recherche sur les petites et moyennes valeurs.
+c) d'avoir une politique en ce sens et d'en informer ses clients
+=c Thème 6. Cette souplesse vise à relancer la recherche sur les petites et moyennes valeurs.
 
 ?! [6.3] Lorsqu'un conseil est fourni à distance et que le client y consent, la déclaration d'adéquation peut être remise :
-a) juste après la transaction, si le client a eu la possibilité de la différer
-b) un an plus tard
-c) jamais
-=a Thème 6. Par principe, elle est remise avant la transaction.
+a) jamais
+b) juste après la transaction, si le client a eu la possibilité de la différer
+c) un an plus tard
+=b Thème 6. Par principe, elle est remise avant la transaction.
 
 ?! [6.3] Aucun produit de la gamme ne correspond aux préférences de durabilité exprimées par le client. Le conseiller :
-a) peut, à la demande du client, adapter ses préférences, en le documentant
-b) modifie lui-même les préférences sans en parler au client
-c) recommande quand même un produit non conforme sans le signaler
-=a Thème 6. L'adaptation doit venir du client et être documentée.
+a) modifie lui-même les préférences sans en parler au client
+b) recommande quand même un produit non conforme sans le signaler
+c) peut, à la demande du client, adapter ses préférences, en le documentant
+=c Thème 6. L'adaptation doit venir du client et être documentée.
 
 ?! [6.4] À la demande d'un client, le prestataire qui exécute ses ordres doit pouvoir :
-a) démontrer que ses ordres ont été exécutés conformément à sa politique d'exécution
-b) lui garantir le meilleur prix du marché mondial
-c) lui communiquer les ordres des autres clients
-=a Thème 6. La meilleure exécution est une obligation de moyens.
+a) lui garantir le meilleur prix du marché mondial
+b) lui communiquer les ordres des autres clients
+c) démontrer que ses ordres ont été exécutés conformément à sa politique d'exécution
+=c Thème 6. La meilleure exécution est une obligation de moyens.
 
 ?! [6.4] Un ordre à cours limité sur une action, qui n'est pas immédiatement exécuté, est en principe :
 a) rendu public pour faciliter son exécution, sauf instruction contraire du client
-b) annulé automatiquement
-c) transmis à l'AMF
+b) transmis à l'AMF
+c) annulé automatiquement
 =a Thème 6. Le client peut demander qu'il ne soit pas rendu public.
 
 ?! [6.4] Avant d'exécuter un ordre d'achat d'un client, le prestataire exige en principe :
-a) une couverture suffisante (provision en espèces)
-b) l'accord de l'émetteur
+a) l'accord de l'émetteur
+b) une couverture suffisante (provision en espèces)
 c) un test d'adéquation dans tous les cas
-=a Thème 6. Pour une vente, il exige la présence des titres.
+=b Thème 6. Pour une vente, il exige la présence des titres.
 
 ?! [6.5] Un client passe un ordre d'achat d'actions de 2 000 € chez un courtier qui facture 0,5 % de frais avec un minimum de 15 €. Les frais de courtage s'élèvent à :
 a) 10 €
@@ -307,21 +307,21 @@ c) 25 €
 =b Thème 6. 0,5 % de 2 000 € = 10 €, inférieur au minimum de 15 €.
 
 ?! [6.5] Les droits d'entrée d'un OPC :
-a) sont prélevés à la souscription et peuvent être en partie acquis au distributeur
-b) sont prélevés chaque année sur l'actif du fonds
-c) rémunèrent le dépositaire
-=a Thème 6. Ils sont souvent négociables ; les frais de gestion sont, eux, prélevés en continu.
+a) rémunèrent le dépositaire
+b) sont prélevés à la souscription et peuvent être en partie acquis au distributeur
+c) sont prélevés chaque année sur l'actif du fonds
+=b Thème 6. Ils sont souvent négociables ; les frais de gestion sont, eux, prélevés en continu.
 
 ?! [6.6] Une personne en curatelle simple peut accomplir seule :
-a) les actes d'administration
-b) la vente de son portefeuille de titres
-c) le placement d'un capital important
-=a Thème 6. L'emploi des capitaux exige l'assistance du curateur.
+a) le placement d'un capital important
+b) les actes d'administration
+c) la vente de son portefeuille de titres
+=b Thème 6. L'emploi des capitaux exige l'assistance du curateur.
 
 ?! [6.7] Une société en difficulté, qui n'est pas en cessation des paiements, peut demander au tribunal l'ouverture :
-a) d'une liquidation judiciaire
+a) d'un surendettement
 b) d'une procédure de sauvegarde
-c) d'un surendettement
+c) d'une liquidation judiciaire
 =b Thème 6. Le surendettement concerne les particuliers ; le redressement et la liquidation supposent la cessation des paiements.
 
 ?! [6.8] En cas de défaillance d'un assureur, le Fonds de garantie des assurances de personnes protège les contrats d'assurance-vie jusqu'à :
@@ -331,15 +331,15 @@ c) 500 000 € par famille
 =a Thème 6. Tous contrats confondus chez le même assureur.
 
 ?! [6.8] Pour protéger les avoirs de ses clients, le prestataire procède notamment :
-a) à des rapprochements réguliers entre ses registres et ceux de ses sous-conservateurs
-b) à la vente annuelle des titres
-c) au transfert des titres sur son propre compte
-=a Thème 6. Il peut ainsi à tout moment distinguer les avoirs de chaque client.
+a) à la vente annuelle des titres
+b) au transfert des titres sur son propre compte
+c) à des rapprochements réguliers entre ses registres et ceux de ses sous-conservateurs
+=c Thème 6. Il peut ainsi à tout moment distinguer les avoirs de chaque client.
 
 ?! [6.9] Les prestataires qui proposent des CFD aux particuliers doivent notamment publier :
 a) le pourcentage de comptes de clients non professionnels perdants
-b) la liste nominative de leurs clients
-c) une garantie de gain
+b) une garantie de gain
+c) la liste nominative de leurs clients
 =a Thème 6. Ce pourcentage est souvent très élevé.
 
 [[SAUT]]
@@ -347,100 +347,100 @@ c) une garantie de gain
 ## Partie 2 — Connaissances techniques (questions 57 à 120)
 
 ?! [7.1] Les contrats financiers sont aussi appelés :
-a) instruments financiers à terme
+a) effets de commerce
 b) titres de capital
-c) effets de commerce
-=a Thème 7. Ce sont notamment les options, les futures et les swaps.
+c) instruments financiers à terme
+=c Thème 7. Ce sont notamment les options, les futures et les swaps.
 
 ?! [7.1] Un investisseur répartit son capital entre quarante actions de secteurs différents au lieu d'une seule. Il réduit ainsi :
 a) le risque spécifique propre à chaque titre
-b) le risque de marché dans son ensemble
-c) les frais de gestion
+b) les frais de gestion
+c) le risque de marché dans son ensemble
 =a Thème 7. Le risque de marché (systématique) ne disparaît pas par la diversification.
 
 ?! [7.1] Le risque de marché d'un portefeuille d'actions correspond :
-a) au risque de pertes dues aux variations des cours
+a) au risque de fraude du conseiller
 b) au risque de défaut de l'émetteur uniquement
-c) au risque de fraude du conseiller
-=a Thème 7. Il est souvent mesuré par la volatilité ou la VaR.
+c) au risque de pertes dues aux variations des cours
+=c Thème 7. Il est souvent mesuré par la volatilité ou la VaR.
 
 ?! [7.2] Les actions de préférence à droits de vote multiples émises lors d'une introduction en bourse ont une durée maximale de :
-a) 10 ans, renouvelable
-b) 2 ans
+a) 2 ans
+b) 10 ans, renouvelable
 c) 99 ans
-=a Thème 7. Loi « Attractivité » du 13 juin 2024.
+=b Thème 7. Loi « Attractivité » du 13 juin 2024.
 
 ?! [7.2] Le multiple VE/EBITDA présente l'avantage :
 a) d'être indépendant de la structure de financement de l'entreprise
-b) de tenir compte des dividendes versés
-c) de ne dépendre que du cours de bourse
+b) de ne dépendre que du cours de bourse
+c) de tenir compte des dividendes versés
 =a Thème 7 et 12. La valeur d'entreprise inclut la dette nette.
 
 ?! [7.2] Une société a un résultat net de 30 M€ et 12 millions d'actions. Son BPA est de :
-a) 2,50 €
-b) 0,40 €
+a) 0,40 €
+b) 2,50 €
 c) 25 €
-=a Thème 7. 30 / 12 = 2,50 €.
+=b Thème 7. 30 / 12 = 2,50 €.
 
 ?! [7.3] Une OCEANE est une obligation :
-a) convertible en actions nouvelles et/ou échangeable en actions existantes
-b) indexée sur l'inflation
+a) indexée sur l'inflation
+b) convertible en actions nouvelles et/ou échangeable en actions existantes
 c) sans échéance ni coupon
-=a Thème 7. Elle offre à l'émetteur le choix de remettre des actions nouvelles ou existantes.
+=b Thème 7. Elle offre à l'émetteur le choix de remettre des actions nouvelles ou existantes.
 
 ?! [7.3] Une obligation foncière est une obligation :
-a) sécurisée, garantie par un panier de prêts immobiliers de qualité
-b) émise par l'État pour financer le logement social uniquement
-c) sans aucune garantie
-=a Thème 7. C'est une forme de covered bond.
+a) émise par l'État pour financer le logement social uniquement
+b) sans aucune garantie
+c) sécurisée, garantie par un panier de prêts immobiliers de qualité
+=c Thème 7. C'est une forme de covered bond.
 
 ?! [7.3] Une obligation de sensibilité 3 subit une hausse des taux de 2 points. Son prix varie d'environ :
 a) − 6 %
-b) + 6 %
-c) − 1,5 %
+b) − 1,5 %
+c) + 6 %
 =a Thème 7. − 3 × 2 = − 6 %.
 
 ?! [7.4] L'Euribor est publié :
-a) pour plusieurs échéances, de une semaine à douze mois
-b) pour une seule échéance de dix ans
-c) uniquement au jour le jour
-=a Thème 7. Il sert de référence à de nombreux crédits et produits à taux variable.
+a) uniquement au jour le jour
+b) pour plusieurs échéances, de une semaine à douze mois
+c) pour une seule échéance de dix ans
+=b Thème 7. Il sert de référence à de nombreux crédits et produits à taux variable.
 
 ?! [7.4] Un instrument du marché monétaire se caractérise par :
-a) une échéance courte et un risque de taux faible
-b) une absence totale de risque de crédit
-c) une durée minimale de cinq ans
-=a Thème 7. Les NEU CP et les titres d'État à court terme (BTF) en font partie.
+a) une absence totale de risque de crédit
+b) une durée minimale de cinq ans
+c) une échéance courte et un risque de taux faible
+=c Thème 7. Les NEU CP et les titres d'État à court terme (BTF) en font partie.
 
 ?! [7.5] Un « reverse convertible » offre :
-a) un coupon élevé, avec le risque d'être remboursé en actions dépréciées si le cours baisse
+a) un coupon nul et un capital garanti
 b) une garantie du capital à tout moment
-c) un coupon nul et un capital garanti
-=a Thème 7. C'est un produit structuré complexe.
+c) un coupon élevé, avec le risque d'être remboursé en actions dépréciées si le cours baisse
+=c Thème 7. C'est un produit structuré complexe.
 
 ?! [7.5] Un produit structuré à indice « à décrément » utilise comme sous-jacent un indice :
-a) dont les dividendes réinvestis sont remplacés par la déduction d'un montant fixe chaque année
+a) composé uniquement d'obligations
 b) garanti par l'État
-c) composé uniquement d'obligations
-=a Thème 7. Si les dividendes réels sont inférieurs au décrément, l'indice est pénalisé par rapport à l'indice classique ; ce mécanisme doit être expliqué au client.
+c) dont les dividendes réinvestis sont remplacés par la déduction d'un montant fixe chaque année
+=c Thème 7. Si les dividendes réels sont inférieurs au décrément, l'indice est pénalisé par rapport à l'indice classique ; ce mécanisme doit être expliqué au client.
 
 ?! [7.6] Un contrat d'assurance-vie multisupport comprend :
-a) uniquement des unités de compte garanties
-b) un fonds en euros, garanti par l'assureur, et des unités de compte, dont la valeur fluctue
+a) un fonds en euros, garanti par l'assureur, et des unités de compte, dont la valeur fluctue
+b) uniquement des unités de compte garanties
 c) uniquement des actions en direct
-=b Thème 7. Le risque de perte en capital sur les unités de compte est supporté par l'assuré.
+=a Thème 7. Le risque de perte en capital sur les unités de compte est supporté par l'assuré.
 
 ?! [7.6] Un compte à terme :
-a) est un dépôt bancaire rémunéré à un taux connu, bloqué pour une durée déterminée
-b) est un instrument financier coté
+a) est un instrument financier coté
+b) est un dépôt bancaire rémunéré à un taux connu, bloqué pour une durée déterminée
 c) est un contrat financier à terme
-=a Thème 7. C'est un produit de bilan de la banque, couvert par la garantie des dépôts.
+=b Thème 7. C'est un produit de bilan de la banque, couvert par la garantie des dépôts.
 
 ?! [7.7] Une baisse de la volatilité attendue du sous-jacent fait, toutes choses égales par ailleurs :
-a) baisser la prime des calls comme celle des puts
-b) monter la prime des calls et baisser celle des puts
+a) monter la prime des calls et baisser celle des puts
+b) baisser la prime des calls comme celle des puts
 c) monter la prime des puts uniquement
-=a Thème 7. Moins de volatilité réduit la probabilité de gains pour l'acheteur.
+=b Thème 7. Moins de volatilité réduit la probabilité de gains pour l'acheteur.
 
 ?! [7.8] Le règlement-livraison des souscriptions et rachats de parts d'OPC est assuré :
 a) par le dépositaire ou le centralisateur, selon les délais prévus par le prospectus
@@ -455,22 +455,22 @@ c) 2 500 €
 =b Thème 7. 50 000 000 € ÷ 200 000 parts = 250 €.
 
 ?! [7.9] Une société propose au public, avec une promesse de rendement, d'acquérir des emplacements de parking gérés par elle. Cette offre relève :
-a) du régime des biens divers, sous le contrôle de l'AMF
-b) du régime des OPCVM
-c) d'aucune réglementation
-=a Thème 7. Un document d'information doit être enregistré par l'AMF avant toute publicité ou démarchage.
+a) d'aucune réglementation
+b) du régime des biens divers, sous le contrôle de l'AMF
+c) du régime des OPCVM
+=b Thème 7. Un document d'information doit être enregistré par l'AMF avant toute publicité ou démarchage.
 
 ?! [7.10] Un PSCA agréé en France au titre de MiCA :
 a) peut fournir ses services dans toute l'Union grâce au passeport européen
-b) ne peut exercer qu'en France
-c) doit obtenir un agrément dans chaque État
+b) doit obtenir un agrément dans chaque État
+c) ne peut exercer qu'en France
 =a Thème 7. Après notification.
 
 ?! [7.10] Une offre au public de crypto-actifs autres que des ART ou des EMT doit, selon MiCA :
-a) faire l'objet d'un livre blanc notifié à l'autorité compétente
-b) obtenir un visa de l'AMF comme sous le régime de la loi PACTE
+a) obtenir un visa de l'AMF comme sous le régime de la loi PACTE
+b) faire l'objet d'un livre blanc notifié à l'autorité compétente
 c) n'être accompagnée d'aucune information
-=a Thème 7. Le visa optionnel de la loi PACTE pour les offres de jetons (ICO) a été remplacé par le régime européen.
+=b Thème 7. Le visa optionnel de la loi PACTE pour les offres de jetons (ICO) a été remplacé par le régime européen.
 
 ?! [8.1] Le centralisateur d'un OPC :
 a) reçoit et centralise les ordres de souscription et de rachat
@@ -480,8 +480,8 @@ c) certifie les comptes
 
 ?! [8.2.1] Les droits ajustables (anti-dilution levy) consistent à :
 a) imputer des frais variables aux investisseurs qui entrent ou sortent pour couvrir les coûts de réaménagement du portefeuille
-b) supprimer les droits de vote
-c) suspendre la valeur liquidative
+b) suspendre la valeur liquidative
+c) supprimer les droits de vote
 =a Thème 8. Ils poursuivent le même objectif que le swing pricing.
 
 ?! [8.2.2] Une VaR à 10 jours à 95 % de 20 000 € signifie que :
@@ -491,16 +491,16 @@ c) le gain probable est de 20 000 €
 =a Thème 8. Dans 5 % des cas, la perte peut être supérieure.
 
 ?! [8.2.2] Un fonds indiciel dont la tracking error est nulle :
-a) réplique parfaitement la performance de son indice
+a) n'a aucun risque
 b) bat systématiquement son indice
-c) n'a aucun risque
-=a Thème 8. Il supporte néanmoins le risque du marché.
+c) réplique parfaitement la performance de son indice
+=c Thème 8. Il supporte néanmoins le risque du marché.
 
 ?! [8.4] Un OPCVM agréé dans un autre État de l'Union peut être commercialisé en France :
-a) après une procédure de notification (passeport)
-b) seulement après un nouvel agrément complet de l'AMF
-c) jamais
-=a Thème 8. C'est l'intérêt d'un fonds « coordonné ».
+a) jamais
+b) après une procédure de notification (passeport)
+c) seulement après un nouvel agrément complet de l'AMF
+=b Thème 8. C'est l'intérêt d'un fonds « coordonné ».
 
 ?! [8.4] Le gérant sous mandat doit, à l'égard de son client :
 a) respecter les orientations de gestion prévues par le mandat et l'informer périodiquement
@@ -509,75 +509,75 @@ c) garantir une performance minimale
 =a Thème 8. Il agit au nom et pour le compte du client, dans le cadre du mandat.
 
 ?! [8.5] Un FIP investit au moins 70 % de son actif dans :
-a) des PME régionales
-b) des obligations d'État
-c) des fonds monétaires
-=a Thème 8. Le FCPI investit dans des PME innovantes.
+a) des fonds monétaires
+b) des PME régionales
+c) des obligations d'État
+=b Thème 8. Le FCPI investit dans des PME innovantes.
 
 ?! [8.5] Une SCPI détient principalement :
-a) de l'immobilier locatif
+a) des crypto-actifs
 b) des actions cotées
-c) des crypto-actifs
-=a Thème 8. Ses parts sont peu liquides.
+c) de l'immobilier locatif
+=c Thème 8. Ses parts sont peu liquides.
 
 ?! [8.5] Un fonds professionnel spécialisé est :
-a) un FIA réservé aux investisseurs professionnels et à certains investisseurs avertis
-b) un OPCVM destiné à tous les particuliers
-c) un livret d'épargne
-=a Thème 8. Ses règles d'investissement sont très souples.
+a) un OPCVM destiné à tous les particuliers
+b) un livret d'épargne
+c) un FIA réservé aux investisseurs professionnels et à certains investisseurs avertis
+=c Thème 8. Ses règles d'investissement sont très souples.
 
 ?! [8.6] Une gestion flexible se caractérise par :
-a) une allocation entre actions, obligations et monétaire qui peut varier fortement selon les anticipations
-b) une réplication stricte d'un indice
-c) une garantie du capital
-=a Thème 8. Le risque varie selon les choix du gérant.
+a) une garantie du capital
+b) une allocation entre actions, obligations et monétaire qui peut varier fortement selon les anticipations
+c) une réplication stricte d'un indice
+=b Thème 8. Le risque varie selon les choix du gérant.
 
 ?! [8.7] Une obligation verte (green bond) se caractérise par :
-a) l'affectation des fonds levés à des projets environnementaux
-b) un coupon nécessairement supérieur au marché
+a) un coupon nécessairement supérieur au marché
+b) l'affectation des fonds levés à des projets environnementaux
 c) une garantie de l'État
-=a Thème 8. Un standard européen volontaire existe depuis fin 2024.
+=b Thème 8. Un standard européen volontaire existe depuis fin 2024.
 
 ?! [8.7] Un fonds classé « article 9 » SFDR doit :
-a) avoir un objectif d'investissement durable
+a) être investi en obligations vertes uniquement
 b) seulement intégrer les risques de durabilité
-c) être investi en obligations vertes uniquement
-=a Thème 8. L'article 8 vise la promotion de caractéristiques E/S.
+c) avoir un objectif d'investissement durable
+=c Thème 8. L'article 8 vise la promotion de caractéristiques E/S.
 
 ?! [8.7] Un fonds dont le nom comporte le mot « environnement » doit, selon les orientations de l'ESMA, notamment :
 a) investir au moins 80 % conformément à cet objectif et appliquer les exclusions des indices « accord de Paris »
-b) être labellisé ISR
-c) investir uniquement en France
+b) investir uniquement en France
+c) être labellisé ISR
 =a Thème 8. Applicables aux nouveaux fonds depuis le 21 novembre 2024.
 
 ?! [8.7] La taxonomie européenne vise principalement à :
-a) établir un système de classification des activités économiques durables sur le plan environnemental
-b) noter la solvabilité des États
-c) fixer les taux de rémunération des livrets verts
-=a Thème 8. Elle sert de référence commune aux entreprises, aux investisseurs et aux produits financiers.
+a) fixer les taux de rémunération des livrets verts
+b) établir un système de classification des activités économiques durables sur le plan environnemental
+c) noter la solvabilité des États
+=b Thème 8. Elle sert de référence commune aux entreprises, aux investisseurs et aux produits financiers.
 
 ?! [8.7] Un fonds qui intègre les risques de durabilité dans ses décisions, sans promouvoir de caractéristiques ESG ni avoir d'objectif durable, relève au sens de SFDR :
-a) de l'article 6
-b) de l'article 8
-c) de l'article 9
-=a Thème 8. Il doit expliquer comment ces risques sont pris en compte ou pourquoi ils ne sont pas pertinents.
+a) de l'article 8
+b) de l'article 9
+c) de l'article 6
+=c Thème 8. Il doit expliquer comment ces risques sont pris en compte ou pourquoi ils ne sont pas pertinents.
 
 ?! [8.7] Un gérant ne retient, tous secteurs confondus, que les entreprises les mieux notées sur les critères ESG, ce qui peut le conduire à surpondérer certains secteurs. Il pratique l'approche :
-a) best-in-class
-b) best-in-universe
-c) best effort
-=b Thème 8. Le best-in-class sélectionne, lui, les meilleures entreprises au sein de chaque secteur.
+a) best-in-universe
+b) best effort
+c) best-in-class
+=a Thème 8. Le best-in-class sélectionne, lui, les meilleures entreprises au sein de chaque secteur.
 
 ?! [8.7] Une société de gestion vote aux assemblées générales et dialogue avec les dirigeants pour obtenir un plan de réduction des émissions. Elle pratique :
 a) l'exclusion
-b) l'engagement actionnarial
-c) la gestion indicielle
-=b Thème 8. L'engagement peut aller jusqu'au dépôt de résolutions ou au désinvestissement.
+b) la gestion indicielle
+c) l'engagement actionnarial
+=c Thème 8. L'engagement peut aller jusqu'au dépôt de résolutions ou au désinvestissement.
 
 ?! [8.7] Une banque centrale soumet les banques à un test de résistance simulant une hausse rapide du prix du carbone. Elle évalue principalement le risque climatique :
-a) physique
+a) opérationnel
 b) de transition
-c) opérationnel
+c) physique
 =b Thème 8. Le risque de transition peut dévaloriser brutalement les actifs liés aux énergies fossiles.
 
 ?! [8.7] La double matérialité impose à une entreprise soumise à la CSRD de publier :
@@ -587,28 +587,28 @@ c) uniquement ses dons à des associations
 =b Thème 8. La matérialité financière seule ne suffit pas.
 
 ?! [8.7] Depuis le 2 juillet 2026, un fournisseur de notations ESG opérant dans l'Union :
-a) doit être agréé et supervisé par l'ESMA
-b) doit être agréé par l'AMF uniquement
-c) n'est soumis à aucune règle
-=a Thème 8. Le règlement impose aussi la transparence des méthodologies et la prévention des conflits d'intérêts.
+a) n'est soumis à aucune règle
+b) doit être agréé et supervisé par l'ESMA
+c) doit être agréé par l'AMF uniquement
+=b Thème 8. Le règlement impose aussi la transparence des méthodologies et la prévention des conflits d'intérêts.
 
 ?! [8.7] Le label ISR, depuis son nouveau référentiel du 1er mars 2024, exclut notamment :
-a) les entreprises qui lancent de nouveaux projets d'exploration ou de production d'énergies fossiles
-b) toutes les entreprises cotées
-c) les obligations d'État
-=a Thème 8. Il exige aussi une sélectivité d'au moins 30 % de l'univers d'investissement.
+a) toutes les entreprises cotées
+b) les obligations d'État
+c) les entreprises qui lancent de nouveaux projets d'exploration ou de production d'énergies fossiles
+=c Thème 8. Il exige aussi une sélectivité d'au moins 30 % de l'univers d'investissement.
 
 ?! [8.7] Une entreprise d'insertion par l'activité économique, membre de l'économie sociale et solidaire, souhaite être financée par des fonds solidaires. Elle doit obtenir :
-a) l'agrément ESUS
+a) un agrément de l'AMF
 b) le label Greenfin
-c) un agrément de l'AMF
-=a Thème 8. L'agrément entreprise solidaire d'utilité sociale est délivré par le préfet de département.
+c) l'agrément ESUS
+=c Thème 8. L'agrément entreprise solidaire d'utilité sociale est délivré par le préfet de département.
 
 ?! [8.7] Une association qui veut se financer sur le long terme sans ouvrir son capital peut émettre :
-a) des actions de préférence
-b) des titres associatifs
+a) des titres associatifs
+b) des actions de préférence
 c) des parts de SCPI
-=b Thème 8. Ces obligations ne sont remboursables qu'à l'initiative de l'association et leur rémunération est plafonnée.
+=a Thème 8. Ces obligations ne sont remboursables qu'à l'initiative de l'association et leur rémunération est plafonnée.
 
 ?! [8.7] Un indice de référence « accord de Paris » de l'Union (PAB) doit notamment :
 a) réduire son intensité carbone d'au moins 7 % par an et exclure certaines activités liées aux énergies fossiles
@@ -617,16 +617,16 @@ c) exclure toutes les entreprises industrielles
 =a Thème 8. Il présente au départ une intensité carbone inférieure d'au moins 50 % à celle de son univers.
 
 ?! [8.7] Le gouvernement d'entreprise (critère G) comprend notamment :
-a) les émissions de gaz à effet de serre
-b) la composition et l'indépendance du conseil, les droits des actionnaires et la rémunération des dirigeants
+a) la composition et l'indépendance du conseil, les droits des actionnaires et la rémunération des dirigeants
+b) les émissions de gaz à effet de serre
 c) la politique de formation des salariés
-=b Thème 8. La formation des salariés relève du critère S.
+=a Thème 8. La formation des salariés relève du critère S.
 
 ?! [9.1] Le marché obligataire de gré à gré fonctionne principalement :
-a) selon des prix affichés par des teneurs de marché (marché dirigé par les prix)
-b) selon un carnet d'ordres central unique
-c) au fixing quotidien
-=a Thème 9. Le marché actions d'Euronext est dirigé par les ordres.
+a) au fixing quotidien
+b) selon des prix affichés par des teneurs de marché (marché dirigé par les prix)
+c) selon un carnet d'ordres central unique
+=b Thème 9. Le marché actions d'Euronext est dirigé par les ordres.
 
 ?! [9.1] Un client couvre sa position SRD avec un portefeuille d'actions valant 10 000 €. La position maximale réglementaire est de :
 a) 25 000 €
@@ -636,15 +636,15 @@ c) 50 000 €
 
 ?! [9.2] Le cours de clôture d'une valeur cotée en continu sur Euronext Paris est déterminé :
 a) par le fixing de clôture de 17 h 35
-b) par la dernière transaction de 17 h 30
-c) par Euronext librement
+b) par Euronext librement
+c) par la dernière transaction de 17 h 30
 =a Thème 9. La négociation au dernier cours suit jusqu'à 17 h 40.
 
 ?! [9.2] La « réservation » d'une valeur sur Euronext :
-a) est une suspension temporaire de sa cotation lorsque son cours varie trop brutalement
-b) est l'achat d'un bloc de titres
-c) est le report d'une position SRD
-=a Thème 9. La cotation reprend par un fixing.
+a) est l'achat d'un bloc de titres
+b) est le report d'une position SRD
+c) est une suspension temporaire de sa cotation lorsque son cours varie trop brutalement
+=c Thème 9. La cotation reprend par un fixing.
 
 ?! [9.3] Le LEI d'une société cliente :
 a) doit être connu du prestataire avant l'exécution de ses ordres soumis à la déclaration des transactions
@@ -653,21 +653,21 @@ c) est délivré par l'AMF à chaque ordre
 =a Thème 9. C'est la règle « pas de LEI, pas de transaction ».
 
 ?! [9.4] La déclaration des transactions (transaction reporting) aux autorités sert principalement à :
-a) surveiller les abus de marché
-b) calculer l'impôt des investisseurs
+a) calculer l'impôt des investisseurs
+b) surveiller les abus de marché
 c) fixer les cours de clôture
-=a Thème 9. Elle est faite au plus tard à la fin du jour ouvrable suivant.
+=b Thème 9. Elle est faite au plus tard à la fin du jour ouvrable suivant.
 
 ?! [9.5] Le système consolidé de publication (consolidated tape) prévu par la révision de MiFIR vise à :
 a) fournir un flux unique de données de prix et de volumes pour toute l'Union
-b) supprimer les marchés réglementés
-c) remplacer les chambres de compensation
+b) remplacer les chambres de compensation
+c) supprimer les marchés réglementés
 =a Thème 9. Il commence par les obligations.
 
 ?! [10.1] La procédure d'identification des actionnaires au porteur permet :
 a) à l'émetteur de connaître l'identité de ses actionnaires au porteur
-b) à l'AMF de geler les titres
-c) aux actionnaires de connaître les autres actionnaires
+b) aux actionnaires de connaître les autres actionnaires
+c) à l'AMF de geler les titres
 =a Thème 10. Elle a été renforcée par la directive « droits des actionnaires » de 2017.
 
 ?! [10.1] Un conservateur français qui détient pour ses clients des actions cotées à Tokyo passe en général par :
@@ -677,46 +677,46 @@ c) Euronext
 =a Thème 10. Le sous-dépositaire est le conservateur local sur le marché étranger.
 
 ?! [10.2] La révision EMIR 3 impose à certaines contreparties :
-a) de détenir un compte actif auprès d'une chambre de compensation de l'Union pour certains dérivés
-b) de compenser toutes leurs actions à Londres
-c) de renoncer aux dérivés
-=a Thème 10. Objectif : réduire la dépendance aux chambres de pays tiers.
+a) de compenser toutes leurs actions à Londres
+b) de renoncer aux dérivés
+c) de détenir un compte actif auprès d'une chambre de compensation de l'Union pour certains dérivés
+=c Thème 10. Objectif : réduire la dépendance aux chambres de pays tiers.
 
 ?! [11.1] Dans un programme EMTN, chaque émission fait l'objet :
 a) de conditions définitives, le prospectus de base ayant été approuvé une fois
-b) d'un nouveau prospectus complet
-c) d'aucun document
+b) d'aucun document
+c) d'un nouveau prospectus complet
 =a Thème 11. C'est un outil des émetteurs réguliers.
 
 ?! [11.2] Le prix d'une offre publique obligatoire doit être au moins égal :
-a) au prix le plus élevé payé par l'initiateur sur les titres au cours des 12 mois précédents
-b) au cours le plus bas des 12 derniers mois
-c) à la valeur nominale
-=a Thème 11. C'est une règle d'égalité entre actionnaires.
+a) au cours le plus bas des 12 derniers mois
+b) à la valeur nominale
+c) au prix le plus élevé payé par l'initiateur sur les titres au cours des 12 mois précédents
+=c Thème 11. C'est une règle d'égalité entre actionnaires.
 
 ?! [12.1] Une entreprise présente un résultat net de 40, des dotations aux amortissements de 25 et des reprises de provisions de 5. Sa CAF est d'environ :
-a) 60
-b) 70
-c) 40
-=a Thème 12. 40 + 25 − 5 = 60.
+a) 40
+b) 60
+c) 70
+=b Thème 12. 40 + 25 − 5 = 60.
 
 ?! [12.1] Une entreprise a une dette nette de 40 et des capitaux propres de 100. Son taux d'endettement (gearing) est de :
-a) 40 %
-b) 2,5
+a) 2,5
+b) 40 %
 c) 140 %
-=a Thème 12. Dette nette / capitaux propres.
+=b Thème 12. Dette nette / capitaux propres.
 
 ?! [12.2] Un actionnaire qui franchit à la hausse le seuil de 5 % du capital d'une société cotée sur Euronext Paris doit le déclarer à la société et à l'AMF :
-a) au plus tard le quatrième jour de négociation suivant le franchissement
-b) dans le mois suivant
+a) dans le mois suivant
+b) au plus tard le quatrième jour de négociation suivant le franchissement
 c) seulement lors de l'assemblée générale
-=a Thème 12. Au-delà de 10 %, 15 %, 20 % et 25 %, il doit aussi déclarer ses intentions pour les six mois à venir.
+=b Thème 12. Au-delà de 10 %, 15 %, 20 % et 25 %, il doit aussi déclarer ses intentions pour les six mois à venir.
 
 ?! [12.3] Un retrait sur un PEA ouvert depuis trois ans, sans motif exceptionnel :
-a) entraîne la clôture du plan et l'imposition du gain au PFU
-b) est exonéré d'impôt sur le revenu
-c) est interdit
-=a Thème 12. Après 5 ans, le gain est exonéré d'impôt sur le revenu.
+a) est interdit
+b) entraîne la clôture du plan et l'imposition du gain au PFU
+c) est exonéré d'impôt sur le revenu
+=b Thème 12. Après 5 ans, le gain est exonéré d'impôt sur le revenu.
 
 ?! [12.3] Pour un contrat d'assurance-vie de plus de 8 ans, après l'abattement annuel, les gains correspondant à des primes n'excédant pas 150 000 € sont imposés au taux de :
 a) 7,5 %
@@ -725,10 +725,10 @@ c) 30 %
 =a Thème 12. Prélèvements sociaux de 17,2 % en plus.
 
 ?! [12.4] Une société soumise à l'IS place sa trésorerie dans un OPC obligataire de capitalisation. En principe :
-a) elle n'est imposée qu'au moment du rachat des parts
-b) l'écart de valeur liquidative constaté chaque année est intégré à son résultat imposable, même sans rachat
-c) les gains sont exonérés
-=b Thème 12. C'est le régime de l'article 209-0 A du CGI.
+a) l'écart de valeur liquidative constaté chaque année est intégré à son résultat imposable, même sans rachat
+b) les gains sont exonérés
+c) elle n'est imposée qu'au moment du rachat des parts
+=a Thème 12. C'est le régime de l'article 209-0 A du CGI.
 
 [[SAUT]]
 

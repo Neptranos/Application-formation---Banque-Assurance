@@ -447,10 +447,10 @@ c) uniquement aux banques suisses
 =b Les organismes internationaux n'ont pas de pouvoir contraignant direct.
 
 ?? [1.2.2] L'organisme international qui élabore les normes de lutte contre le blanchiment et dresse des listes de pays à haut risque est :
-a) le GAFI
+a) le FMI
 b) l'OICV
-c) le FMI
-=a Le GAFI siège à Paris, dans les locaux de l'OCDE.
+c) le GAFI
+=c Le GAFI siège à Paris, dans les locaux de l'OCDE.
 
 ?? [1.2.2] L'OICV (IOSCO) regroupe :
 a) les banques centrales
@@ -459,76 +459,76 @@ c) les agences de notation
 =b Elle élabore des principes de régulation des marchés de titres.
 
 ?? [1.2.1] Un règlement européen :
-a) doit être transposé par chaque État membre
-b) est directement applicable dans tous les États membres
-c) ne s'applique qu'aux institutions européennes
-=b Contrairement à la directive, qui fixe des objectifs à transposer.
+a) est directement applicable dans tous les États membres
+b) ne s'applique qu'aux institutions européennes
+c) doit être transposé par chaque État membre
+=a Contrairement à la directive, qui fixe des objectifs à transposer.
 
 ?? [1.2.1] Parmi ces textes, lequel est une directive ?
 a) MAR
-b) MIF 2
-c) PRIIPs
-=b MIF 2 (2014/65/UE) est une directive ; elle est complétée par le règlement MiFIR.
+b) PRIIPs
+c) MIF 2
+=c MIF 2 (2014/65/UE) est une directive ; elle est complétée par le règlement MiFIR.
 
 ?? [1.2.1] Dans le processus Lamfalussy, les orientations et questions-réponses de l'ESMA relèvent du :
 a) niveau 1
-b) niveau 2
-c) niveau 3
-=c Le niveau 3 vise la convergence des pratiques de supervision.
+b) niveau 3
+c) niveau 2
+=b Le niveau 3 vise la convergence des pratiques de supervision.
 
 ?? [1.2.1] Le siège de l'ESMA est situé à :
-a) Francfort
-b) Paris
+a) Paris
+b) Francfort
 c) Bruxelles
-=b L'EBA est aussi à Paris ; l'EIOPA et le CERS sont à Francfort.
+=a L'EBA est aussi à Paris ; l'EIOPA et le CERS sont à Francfort.
 
 ?? [1.2.1] Le Comité européen du risque systémique (CERS) est chargé :
-a) de la supervision directe des banques
+a) de l'agrément des sociétés de gestion
 b) de la surveillance macroprudentielle du système financier européen
-c) de l'agrément des sociétés de gestion
+c) de la supervision directe des banques
 =b Il émet des alertes et des recommandations ; il n'agrée ni ne sanctionne.
 
 ?? [1.2.1] L'ESMA a utilisé en 2018 son pouvoir d'intervention sur les produits pour :
-a) interdire la vente d'options binaires et restreindre celle des CFD aux clients non professionnels
-b) interdire les OPCVM monétaires
-c) fermer Euronext
-=a Ces mesures ont ensuite été reprises par les autorités nationales, dont l'AMF.
+a) interdire les OPCVM monétaires
+b) fermer Euronext
+c) interdire la vente d'options binaires et restreindre celle des CFD aux clients non professionnels
+=c Ces mesures ont ensuite été reprises par les autorités nationales, dont l'AMF.
 
 ?? [1.2.1] Depuis 2014, la supervision directe des banques les plus importantes de la zone euro est assurée par :
-a) l'EBA
-b) la BCE, dans le cadre du mécanisme de surveillance unique
+a) la BCE, dans le cadre du mécanisme de surveillance unique
+b) l'EBA
 c) la Commission européenne
-=b C'est le premier pilier de l'union bancaire.
+=a C'est le premier pilier de l'union bancaire.
 
 ?? [1.5.1] L'objectif principal de la politique monétaire de la BCE est :
-a) le plein emploi
-b) la stabilité des prix, avec une inflation de 2 % à moyen terme
-c) la stabilité du taux de change de l'euro
-=b L'objectif de 2 % est symétrique.
+a) la stabilité du taux de change de l'euro
+b) le plein emploi
+c) la stabilité des prix, avec une inflation de 2 % à moyen terme
+=c L'objectif de 2 % est symétrique.
 
 ?? [1.5.1] Une hausse des taux directeurs de la BCE a en principe pour effet :
-a) de faire monter le prix des obligations à taux fixe existantes
-b) de renchérir le crédit et de faire baisser le prix des obligations à taux fixe existantes
-c) d'augmenter l'inflation
-=b Les taux de marché montent, et les obligations anciennes, moins rémunératrices, perdent de la valeur.
+a) de renchérir le crédit et de faire baisser le prix des obligations à taux fixe existantes
+b) d'augmenter l'inflation
+c) de faire monter le prix des obligations à taux fixe existantes
+=a Les taux de marché montent, et les obligations anciennes, moins rémunératrices, perdent de la valeur.
 
 ?? [1.1] L'AMF a été créée par :
-a) la loi de sécurité financière du 1er août 2003
-b) la loi de modernisation des activités financières de 1996
+a) la loi de modernisation des activités financières de 1996
+b) la loi de sécurité financière du 1er août 2003
 c) la loi PACTE de 2019
-=a Par fusion de la COB, du CMF et du CDGF.
+=b Par fusion de la COB, du CMF et du CDGF.
 
 ?? [1.1] L'AMF est :
-a) un service du ministère de l'Économie
-b) une autorité publique indépendante dotée de la personnalité morale
-c) une association professionnelle
-=b Elle dispose aussi de l'autonomie financière.
+a) une autorité publique indépendante dotée de la personnalité morale
+b) une association professionnelle
+c) un service du ministère de l'Économie
+=a Elle dispose aussi de l'autonomie financière.
 
 ?? [1.1] L'AMF est financée principalement par :
-a) le produit des sanctions qu'elle prononce
-b) les contributions des acteurs qu'elle régule
-c) une dotation du budget de l'État
-=b Le produit des sanctions est versé au Trésor public ou à un fonds de garantie.
+a) une dotation du budget de l'État
+b) le produit des sanctions qu'elle prononce
+c) les contributions des acteurs qu'elle régule
+=c Le produit des sanctions est versé au Trésor public ou à un fonds de garantie.
 
 ?? [1.1] Le règlement général de l'AMF entre en vigueur après :
 a) son vote par le Parlement
@@ -537,9 +537,9 @@ c) son approbation par l'ESMA
 =b Il est publié au Journal officiel avec l'arrêté d'homologation.
 
 ?? [1.1] Au sein de l'AMF, l'organe qui décide d'ouvrir une procédure de sanction et notifie les griefs est :
-a) la Commission des sanctions
+a) le médiateur
 b) le Collège
-c) le médiateur
+c) la Commission des sanctions
 =b La Commission des sanctions, distincte du Collège, juge.
 
 ?? [1.1] La Commission des sanctions de l'AMF compte :
@@ -549,82 +549,82 @@ c) 16 membres
 =b Le Collège compte 16 membres.
 
 ?? [1.1] Le président de l'AMF est nommé :
-a) par le Collège pour 3 ans renouvelables
+a) par l'ESMA
 b) par décret pour 5 ans non renouvelables
-c) par l'ESMA
+c) par le Collège pour 3 ans renouvelables
 =b Il préside le Collège.
 
 ?? [1.8] Un conseiller en investissements financiers sanctionné par la Commission des sanctions de l'AMF pour manquement à ses obligations professionnelles peut former un recours devant :
-a) la cour d'appel de Paris
+a) le tribunal de commerce
 b) le Conseil d'État
-c) le tribunal de commerce
+c) la cour d'appel de Paris
 =b Les recours des professionnels régulés relèvent du juge administratif.
 
 ?? [1.8] Un particulier sanctionné par l'AMF pour une opération d'initié peut former un recours devant :
-a) le Conseil d'État
+a) la Cour de justice de l'Union européenne
 b) la cour d'appel de Paris
-c) la Cour de justice de l'Union européenne
+c) le Conseil d'État
 =b Les personnes non régulées relèvent du juge judiciaire.
 
 ?? [1.8] Le montant maximal de la sanction pécuniaire que peut prononcer la Commission des sanctions de l'AMF est en principe de :
-a) 1,5 million d'euros
-b) 100 millions d'euros ou dix fois l'avantage retiré
-c) 1 milliard d'euros
-=b Des plafonds en pourcentage du chiffre d'affaires existent aussi pour certains manquements des personnes morales.
+a) 1 milliard d'euros
+b) 1,5 million d'euros
+c) 100 millions d'euros ou dix fois l'avantage retiré
+=c Des plafonds en pourcentage du chiffre d'affaires existent aussi pour certains manquements des personnes morales.
 
 ?? [1.8] La composition administrative est :
-a) une sanction pénale
-b) une transaction proposée par le Collège, qui doit être homologuée par la Commission des sanctions
-c) un recours devant le Conseil d'État
-=b Elle permet de clore une procédure moyennant le versement d'une somme et des engagements.
+a) un recours devant le Conseil d'État
+b) une sanction pénale
+c) une transaction proposée par le Collège, qui doit être homologuée par la Commission des sanctions
+=c Elle permet de clore une procédure moyennant le versement d'une somme et des engagements.
 
 ?? [1.8] Le Collège de l'AMF ne peut être saisi de faits remontant à plus de :
 a) trois ans, sans acte de recherche ou de sanction dans ce délai
-b) six ans, sans acte de recherche ou de sanction dans ce délai
-c) dix ans, sans acte de recherche ou de sanction dans ce délai
-=b C'est le délai de prescription des manquements.
+b) dix ans, sans acte de recherche ou de sanction dans ce délai
+c) six ans, sans acte de recherche ou de sanction dans ce délai
+=c C'est le délai de prescription des manquements.
 
 ?? [1.1] L'ACPR est :
-a) adossée à la Banque de France et présidée par son gouverneur
-b) une direction de l'AMF
-c) une autorité européenne
-=a Elle est chargée du contrôle prudentiel et de la protection de la clientèle en banque et en assurance.
+a) une direction de l'AMF
+b) une autorité européenne
+c) adossée à la Banque de France et présidée par son gouverneur
+=c Elle est chargée du contrôle prudentiel et de la protection de la clientèle en banque et en assurance.
 
 ?? [1.8] Une société de gestion de portefeuille doit être agréée par :
-a) l'ACPR
-b) l'AMF
-c) la BCE
-=b C'est un piège fréquent : les entreprises d'investissement, elles, sont agréées par l'ACPR.
+a) la BCE
+b) l'ACPR
+c) l'AMF
+=c C'est un piège fréquent : les entreprises d'investissement, elles, sont agréées par l'ACPR.
 
 ?? [1.8] Une entreprise d'investissement est agréée par :
-a) l'AMF seule
-b) l'ACPR, après approbation de son programme d'activité par l'AMF
-c) l'ORIAS
-=b L'AMF approuve le programme d'activité pour les services d'investissement.
+a) l'ACPR, après approbation de son programme d'activité par l'AMF
+b) l'ORIAS
+c) l'AMF seule
+=a L'AMF approuve le programme d'activité pour les services d'investissement.
 
 ?? [1.5.1] Les mesures macroprudentielles comme la norme d'octroi des crédits immobiliers (taux d'effort de 35 %) relèvent :
 a) du Haut Conseil de stabilité financière
-b) de l'AMF
-c) du CCSF
+b) du CCSF
+c) de l'AMF
 =a Le HCSF est présidé par le ministre de l'Économie.
 
 ?? [1.3] Le registre unique des intermédiaires, sur lequel doivent être immatriculés les CIF et les agents liés, est tenu par :
-a) l'AMF
-b) l'ORIAS
-c) la Banque de France
-=b L'immatriculation à l'ORIAS est une condition d'exercice.
+a) l'ORIAS
+b) la Banque de France
+c) l'AMF
+=a L'immatriculation à l'ORIAS est une condition d'exercice.
 
 ?? [1.1] Les instructions de l'AMF :
 a) précisent les modalités d'application du règlement général
-b) sont des lois
-c) sont adoptées par le Parlement européen
+b) sont adoptées par le Parlement européen
+c) sont des lois
 =a Les positions expriment l'interprétation des textes par l'AMF, les recommandations des pratiques souhaitables.
 
 ?? [1.1] Le livre III du règlement général de l'AMF porte sur :
-a) les émetteurs
-b) les prestataires
+a) les prestataires
+b) les émetteurs
 c) les abus de marché
-=b Livre II : émetteurs ; livre IV : placements collectifs ; livre VI : abus de marché.
+=a Livre II : émetteurs ; livre IV : placements collectifs ; livre VI : abus de marché.
 
 ?? [1.8] Lequel de ces services est un service d'investissement ?
 a) la tenue de compte-conservation
@@ -633,34 +633,34 @@ c) le conseil aux entreprises en matière de structure du capital
 =b Les deux autres sont des services connexes.
 
 ?? [1.8] Lequel de ces services est un service connexe ?
-a) la réception et la transmission d'ordres
+a) la tenue de compte-conservation d'instruments financiers
 b) la gestion de portefeuille pour le compte de tiers
-c) la tenue de compte-conservation d'instruments financiers
-=c La tenue de compte-conservation est le principal service connexe.
+c) la réception et la transmission d'ordres
+=a La tenue de compte-conservation est le principal service connexe.
 
 ?? [1.8] Pour constituer un conseil en investissement au sens de MIF 2, une recommandation doit notamment :
-a) être diffusée au public par voie de presse
+a) porter exclusivement sur des actions cotées
 b) être personnalisée, c'est-à-dire présentée comme adaptée à la personne ou fondée sur sa situation
-c) porter exclusivement sur des actions cotées
+c) être diffusée au public par voie de presse
 =b Une recommandation générale diffusée au public n'est pas un conseil en investissement.
 
 ?? [1.3] Un agent lié :
-a) peut agir pour le compte de plusieurs prestataires de services d'investissement
-b) agit pour le compte d'un seul PSI, qui est entièrement responsable de ses actes
-c) peut recevoir les fonds de ses clients
-=b Il ne peut recevoir ni fonds ni instruments financiers des clients.
+a) agit pour le compte d'un seul PSI, qui est entièrement responsable de ses actes
+b) peut recevoir les fonds de ses clients
+c) peut agir pour le compte de plusieurs prestataires de services d'investissement
+=a Il ne peut recevoir ni fonds ni instruments financiers des clients.
 
 ?? [1.2.1] Un prestataire agréé en France qui souhaite ouvrir une succursale en Italie doit :
-a) obtenir un nouvel agrément en Italie
-b) notifier son projet à son autorité d'origine, qui le transmet à l'autorité italienne
-c) demander l'autorisation de l'ESMA
-=b C'est le passeport européen.
+a) demander l'autorisation de l'ESMA
+b) obtenir un nouvel agrément en Italie
+c) notifier son projet à son autorité d'origine, qui le transmet à l'autorité italienne
+=c C'est le passeport européen.
 
 ?? [1.2.1] Les règles de bonne conduite applicables par la succursale italienne d'un prestataire français aux clients italiens relèvent :
-a) de l'autorité française
-b) de l'autorité italienne (État d'accueil)
-c) de l'ESMA
-=b La surveillance prudentielle reste celle de l'État d'origine.
+a) de l'autorité italienne (État d'accueil)
+b) de l'ESMA
+c) de l'autorité française
+=a La surveillance prudentielle reste celle de l'État d'origine.
 
 ?? [1.5.1] Selon Bâle III, le ratio de fonds propres de base de catégorie 1 (CET1) minimal, hors coussins, est de :
 a) 3 %
@@ -669,100 +669,100 @@ c) 8 %
 =b 6 % pour les fonds propres de catégorie 1, 8 % pour les fonds propres totaux.
 
 ?? [1.5.1] Le ratio de liquidité à court terme (LCR) impose aux banques de détenir des actifs liquides couvrant leurs sorties de trésorerie en période de tension pendant :
-a) 7 jours
-b) 30 jours
-c) 1 an
-=b Le NSFR porte, lui, sur un horizon d'un an.
+a) 1 an
+b) 7 jours
+c) 30 jours
+=c Le NSFR porte, lui, sur un horizon d'un an.
 
 ?? [1.2.1] En cas de renflouement interne (bail-in) d'une banque, les pertes sont supportées en premier lieu par :
-a) les déposants garantis
+a) l'État
 b) les actionnaires
-c) l'État
+c) les déposants garantis
 =b Puis par les créanciers selon leur rang ; les dépôts garantis sont exclus.
 
 ?? [6.8] Un client a 80 000 € sur un compte courant et 60 000 € sur un compte à terme dans une banque qui fait faillite. Le FGDR l'indemnise à hauteur de :
-a) 100 000 €
-b) 140 000 €
-c) 70 000 €
-=a Les dépôts sont cumulés et plafonnés à 100 000 € par client et par établissement.
+a) 70 000 €
+b) 100 000 €
+c) 140 000 €
+=b Les dépôts sont cumulés et plafonnés à 100 000 € par client et par établissement.
 
 ?? [6.8] La garantie des titres du FGDR intervient :
 a) en cas de baisse des cours des titres
-b) lorsque l'établissement défaillant ne peut pas restituer les titres qu'il conservait
-c) uniquement pour les actions françaises
-=b Elle est plafonnée à 70 000 € par client et par établissement.
+b) uniquement pour les actions françaises
+c) lorsque l'établissement défaillant ne peut pas restituer les titres qu'il conservait
+=c Elle est plafonnée à 70 000 € par client et par établissement.
 
 ?? [6.8] Les sommes placées sur un Livret A et un LDDS dans une banque défaillante :
-a) sont incluses dans le plafond de 100 000 € de la garantie des dépôts
-b) bénéficient d'une garantie distincte de 100 000 €
+a) bénéficient d'une garantie distincte de 100 000 €
+b) sont incluses dans le plafond de 100 000 € de la garantie des dépôts
 c) ne sont pas garanties
-=b Elles s'ajoutent aux 100 000 € de la garantie des dépôts ordinaires.
+=a Elles s'ajoutent aux 100 000 € de la garantie des dépôts ordinaires.
 
 ?? [4] Depuis la loi du 21 juin 2016, en matière d'abus de marché, une même personne :
 a) peut être poursuivie à la fois par l'AMF et au pénal pour les mêmes faits
-b) ne peut plus être poursuivie à la fois par l'AMF et par le parquet pour les mêmes faits
-c) ne peut être poursuivie que par l'AMF
-=b L'AMF et le PNF se concertent pour choisir une seule voie.
+b) ne peut être poursuivie que par l'AMF
+c) ne peut plus être poursuivie à la fois par l'AMF et par le parquet pour les mêmes faits
+=c L'AMF et le PNF se concertent pour choisir une seule voie.
 
 ?? [1.2.1] Dans la procédure législative européenne, le trilogue est :
-a) une négociation informelle entre le Parlement européen, le Conseil et la Commission pour trouver un compromis sur un texte
-b) le vote final des citoyens européens
-c) la procédure d'agrément des banques par la BCE
-=a Le compromis est ensuite formellement adopté par le Parlement et le Conseil.
+a) la procédure d'agrément des banques par la BCE
+b) une négociation informelle entre le Parlement européen, le Conseil et la Commission pour trouver un compromis sur un texte
+c) le vote final des citoyens européens
+=b Le compromis est ensuite formellement adopté par le Parlement et le Conseil.
 
 ?? [1.2.1] Une décision d'équivalence de la Commission européenne permet :
 a) à certains acteurs d'un pays tiers dont la réglementation est jugée équivalente d'accéder au marché européen dans des conditions simplifiées
-b) à une banque européenne d'échapper à toute supervision
-c) d'harmoniser les impôts des États membres
+b) d'harmoniser les impôts des États membres
+c) à une banque européenne d'échapper à toute supervision
 =a Les acteurs des pays tiers n'ont pas de passeport européen.
 
 ?? [1.2.1] L'union bancaire repose sur :
-a) le mécanisme de surveillance unique, le mécanisme de résolution unique et un système de garantie des dépôts
+a) le Pacte de stabilité et de croissance
 b) la seule ESMA
-c) le Pacte de stabilité et de croissance
-=a La garantie des dépôts européenne commune n'a pas encore abouti.
+c) le mécanisme de surveillance unique, le mécanisme de résolution unique et un système de garantie des dépôts
+=c La garantie des dépôts européenne commune n'a pas encore abouti.
 
 ?? [1.1] Le Comité consultatif de la législation et de la réglementation financières (CCLRF) :
-a) donne un avis sur les projets de textes concernant le secteur bancaire, financier et de l'assurance
-b) sanctionne les banques
+a) sanctionne les banques
+b) donne un avis sur les projets de textes concernant le secteur bancaire, financier et de l'assurance
 c) agrée les sociétés de gestion
-=a Le CCSF est, lui, un lieu de concertation avec les représentants des clientèles.
+=b Le CCSF est, lui, un lieu de concertation avec les représentants des clientèles.
 
 ?? [1.5.1] Une forte hausse de l'inflation conduit en général la banque centrale à :
-a) relever ses taux directeurs
-b) baisser ses taux directeurs
-c) supprimer les réserves obligatoires
-=a Ce qui pèse sur le prix des obligations.
+a) baisser ses taux directeurs
+b) supprimer les réserves obligatoires
+c) relever ses taux directeurs
+=c Ce qui pèse sur le prix des obligations.
 
 ?? [1.5.1] La régulation macroprudentielle vise :
-a) la stabilité du système financier dans son ensemble et la prévention du risque systémique
+a) la protection individuelle de chaque client
 b) la solidité de chaque établissement pris isolément
-c) la protection individuelle de chaque client
-=a La régulation microprudentielle porte sur chaque établissement.
+c) la stabilité du système financier dans son ensemble et la prévention du risque systémique
+=c La régulation microprudentielle porte sur chaque établissement.
 
 ?? [1.5.2] Parmi ces risques, lequel est particulièrement marqué sur les marchés émergents ?
-a) une volatilité et un risque politique plus élevés
-b) l'absence de tout risque de change
-c) une liquidité toujours supérieure à celle des marchés développés
-=a Ils offrent un potentiel de croissance en contrepartie de risques accrus.
+a) l'absence de tout risque de change
+b) une liquidité toujours supérieure à celle des marchés développés
+c) une volatilité et un risque politique plus élevés
+=c Ils offrent un potentiel de croissance en contrepartie de risques accrus.
 
 ?? [1.5.2] Une hausse des taux d'intérêt américains a souvent pour effet, sur les marchés émergents :
 a) des sorties de capitaux et une baisse de leurs devises
-b) un afflux massif de capitaux
-c) aucun effet
+b) aucun effet
+c) un afflux massif de capitaux
 =a Les capitaux se tournent vers les placements en dollars mieux rémunérés.
 
 ?? [1.8] Un prestataire qui a manqué à son devoir de conseil peut être condamné par le juge civil à indemniser son client, le préjudice étant souvent apprécié comme :
-a) une perte de chance
-b) une amende pénale
-c) un avertissement
-=a C'est la responsabilité civile, distincte des sanctions administratives et pénales.
+a) un avertissement
+b) une perte de chance
+c) une amende pénale
+=b C'est la responsabilité civile, distincte des sanctions administratives et pénales.
 
 ?? [1.8] Un blâme prononcé par la Commission des sanctions de l'AMF est une sanction :
-a) administrative
+a) civile
 b) pénale
-c) civile
-=a Les sanctions pénales sont prononcées par le juge pénal.
+c) administrative
+=c Les sanctions pénales sont prononcées par le juge pénal.
 
 ?? [1.3] Un conseiller en gestion de patrimoine qui exerce à la fois comme CIF et comme courtier en assurance :
 a) cumule deux statuts, chacun avec ses propres règles, et indique au client à quel titre il intervient
@@ -772,26 +772,26 @@ c) doit choisir un seul statut
 
 ?? [1.2.1] Les normes techniques de réglementation (RTS) relèvent, dans le processus Lamfalussy, du :
 a) niveau 1
-b) niveau 2
-c) niveau 4
-=b Elles sont adoptées par la Commission, le plus souvent sur projet des autorités européennes de surveillance.
+b) niveau 4
+c) niveau 2
+=c Elles sont adoptées par la Commission, le plus souvent sur projet des autorités européennes de surveillance.
 
 ?? [1.2.1] L'Autorité bancaire européenne (EBA) a pour champ de compétence :
-a) les marchés financiers
-b) les banques
-c) l'assurance
-=b Les marchés relèvent de l'ESMA, l'assurance de l'EIOPA.
+a) les banques
+b) l'assurance
+c) les marchés financiers
+=a Les marchés relèvent de l'ESMA, l'assurance de l'EIOPA.
 
 ?? [1.2.1] Le Conseil de résolution unique (CRU) est chargé :
-a) de la résolution des banques défaillantes de l'union bancaire
+a) de la politique monétaire
 b) de l'agrément des sociétés de gestion
-c) de la politique monétaire
-=a Il s'appuie sur le Fonds de résolution unique.
+c) de la résolution des banques défaillantes de l'union bancaire
+=c Il s'appuie sur le Fonds de résolution unique.
 
 ?? [1.1] Pour alerter le public sur les sites et entités proposant des placements sans autorisation, l'AMF publie notamment :
 a) des listes noires
-b) la cote officielle
-c) le registre des bénéficiaires effectifs
+b) le registre des bénéficiaires effectifs
+c) la cote officielle
 =a Elle peut aussi demander au juge le blocage de sites illicites.
 
 ?? [1.2.1] Le passeport européen d'un prestataire agréé en France lui permet d'exercer notamment en :
@@ -807,10 +807,10 @@ c) Bruxelles
 =b L'ESMA et l'EBA siègent à Paris.
 
 ?? [1.2.1] Le Comité européen du risque systémique (CERS) est adossé à :
-a) la Banque centrale européenne
-b) l'ESMA
-c) la Commission européenne
-=a Il est chargé de la surveillance macroprudentielle.
+a) la Commission européenne
+b) la Banque centrale européenne
+c) l'ESMA
+=b Il est chargé de la surveillance macroprudentielle.
 
 ?? [1.1] L'AMF est née en 2003 de la fusion de la COB, du Conseil des marchés financiers et du :
 a) Conseil de discipline de la gestion financière
@@ -819,10 +819,10 @@ c) Conseil national du crédit
 =a Loi de sécurité financière du 1er août 2003.
 
 ?? [1.1] Les services de l'AMF peuvent mener une enquête :
-a) à l'égard de toute personne, notamment en matière d'abus de marché
-b) uniquement à l'égard des professionnels agréés
-c) uniquement sur autorisation du Parlement
-=a Les contrôles visent, eux, les professionnels régulés.
+a) uniquement à l'égard des professionnels agréés
+b) uniquement sur autorisation du Parlement
+c) à l'égard de toute personne, notamment en matière d'abus de marché
+=c Les contrôles visent, eux, les professionnels régulés.
 
 ?? [1.1] Les associations professionnelles comme l'AFG et l'AMAFI :
 a) élaborent des codes de déontologie et représentent leurs membres
@@ -831,10 +831,10 @@ c) agréent les prestataires
 =a Elles sont consultées sur la réglementation.
 
 ?? [1.2.2] Le Comité de Bâle sur le contrôle bancaire est hébergé par :
-a) la Banque des règlements internationaux
+a) la Commission européenne
 b) le FMI
-c) la Commission européenne
-=a La BRI siège à Bâle.
+c) la Banque des règlements internationaux
+=c La BRI siège à Bâle.
 
 ?? [1.2.1] L'ESMA supervise directement, dans l'Union européenne :
 a) les agences de notation
@@ -843,13 +843,13 @@ c) les conseillers en investissements financiers
 =a Ainsi que les référentiels centraux.
 
 ?? [1.2.1] Le mécanisme de surveillance unique, qui confie à la BCE la supervision des grandes banques de la zone euro, fonctionne depuis :
-a) novembre 2014
-b) janvier 1999
+a) janvier 1999
+b) novembre 2014
 c) juillet 2027
-=a C'est le premier pilier de l'union bancaire.
+=b C'est le premier pilier de l'union bancaire.
 
 ?? [1.2.1] L'exigence « MREL » imposée aux banques vise à :
-a) disposer de fonds propres et de dettes capables d'absorber les pertes en cas de résolution
-b) limiter les frais bancaires
-c) garantir les dépôts jusqu'à 100 000 €
-=a Elle rend possible le renflouement interne sans argent public.
+a) garantir les dépôts jusqu'à 100 000 €
+b) disposer de fonds propres et de dettes capables d'absorber les pertes en cas de résolution
+c) limiter les frais bancaires
+=b Elle rend possible le renflouement interne sans argent public.

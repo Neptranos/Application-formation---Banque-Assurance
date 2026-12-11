@@ -223,88 +223,88 @@ d> La **finance solidaire** relie des épargnants à des activités à forte **u
 ## QCM d'entraînement
 
 ?? [8.7] Les trois lettres ESG désignent les critères :
-a) environnementaux, sociaux et de gouvernance
-b) économiques, sociaux et géographiques
+a) économiques, sociaux et géographiques
+b) environnementaux, sociaux et de gouvernance
 c) éthiques, solidaires et garantis
-=a Ce sont les critères extra-financiers de l'ISR.
+=b Ce sont les critères extra-financiers de l'ISR.
 
 ?? [8.7] L'investissement socialement responsable consiste à :
 a) intégrer des critères extra-financiers ESG dans la sélection et la gestion des investissements, en plus des critères financiers
-b) renoncer à toute recherche de rendement financier
-c) investir uniquement dans des associations
+b) investir uniquement dans des associations
+c) renoncer à toute recherche de rendement financier
 =a Il ne renonce pas à la performance financière.
 
 ?? [8.7] La rémunération des dirigeants et l'indépendance du conseil d'administration relèvent du critère :
-a) environnemental
-b) social
-c) de gouvernance
-=c Les conditions de travail relèvent du critère social.
+a) de gouvernance
+b) environnemental
+c) social
+=a Les conditions de travail relèvent du critère social.
 
 ?? [8.7] Au sens de SFDR, un risque de durabilité est :
-a) un événement environnemental, social ou de gouvernance susceptible d'avoir un impact négatif sur la valeur de l'investissement
-b) l'effet négatif d'un investissement sur l'environnement
-c) le risque de perte de label
-=a L'effet de l'investissement sur l'extérieur est une incidence négative.
+a) l'effet négatif d'un investissement sur l'environnement
+b) le risque de perte de label
+c) un événement environnemental, social ou de gouvernance susceptible d'avoir un impact négatif sur la valeur de l'investissement
+=c L'effet de l'investissement sur l'extérieur est une incidence négative.
 
 ?? [8.7] La pollution d'une rivière par une usine dans laquelle un fonds a investi constitue, pour ce fonds :
-a) une incidence négative sur les facteurs de durabilité
+a) un risque de liquidité
 b) un risque de durabilité
-c) un risque de liquidité
-=a Le dommage est subi par l'environnement, du fait de l'investissement.
+c) une incidence négative sur les facteurs de durabilité
+=c Le dommage est subi par l'environnement, du fait de l'investissement.
 
 ?? [8.7] Le principe de double matérialité consiste à analyser :
-a) à la fois l'impact des enjeux de durabilité sur l'entreprise et l'impact de l'entreprise sur la société et l'environnement
-b) deux fois les comptes de l'entreprise
+a) deux fois les comptes de l'entreprise
+b) à la fois l'impact des enjeux de durabilité sur l'entreprise et l'impact de l'entreprise sur la société et l'environnement
 c) uniquement les risques financiers
-=a C'est le fondement du rapport de durabilité de la CSRD.
+=b C'est le fondement du rapport de durabilité de la CSRD.
 
 ?? [8.7] La hausse du prix du carbone imposée par une nouvelle réglementation constitue un risque climatique :
 a) physique
-b) de transition
-c) de responsabilité
-=b Le risque physique résulte des événements climatiques eux-mêmes.
+b) de responsabilité
+c) de transition
+=c Le risque physique résulte des événements climatiques eux-mêmes.
 
 ?? [8.7] Une sécheresse qui réduit la production d'une entreprise agricole est un risque climatique :
-a) physique
-b) de transition
+a) de transition
+b) physique
 c) de crédit
-=a Il découle directement des effets du changement climatique.
+=b Il découle directement des effets du changement climatique.
 
 ?? [8.7] Un fonds qui sélectionne les entreprises les mieux notées sur les critères ESG au sein de chaque secteur, sans exclure de secteur, pratique une approche :
-a) best-in-class
-b) best-in-universe
-c) d'exclusion sectorielle
-=a Il peut donc détenir des entreprises de secteurs controversés, les mieux notées de leur secteur.
+a) best-in-universe
+b) d'exclusion sectorielle
+c) best-in-class
+=c Il peut donc détenir des entreprises de secteurs controversés, les mieux notées de leur secteur.
 
 ?? [8.7] L'approche best-in-universe consiste à sélectionner :
-a) les entreprises les mieux notées tous secteurs confondus
+a) uniquement des entreprises du secteur des énergies renouvelables
 b) les entreprises qui progressent le plus
-c) uniquement des entreprises du secteur des énergies renouvelables
-=a Les secteurs globalement mal notés y sont sous-représentés.
+c) les entreprises les mieux notées tous secteurs confondus
+=c Les secteurs globalement mal notés y sont sous-représentés.
 
 ?? [8.7] L'approche best effort privilégie :
-a) les entreprises qui améliorent le plus leurs pratiques ESG
-b) les entreprises les mieux notées de l'univers
+a) les entreprises les mieux notées de l'univers
+b) les entreprises qui améliorent le plus leurs pratiques ESG
 c) les entreprises non cotées
-=a Elle valorise la dynamique de progrès.
+=b Elle valorise la dynamique de progrès.
 
 ?? [8.7] L'exclusion des entreprises qui violent les principes du Pacte mondial des Nations unies est une exclusion :
-a) normative
-b) sectorielle
+a) sectorielle
+b) normative
 c) géographique
-=a Elle repose sur des normes internationales ; l'exclusion sectorielle écarte des secteurs entiers.
+=b Elle repose sur des normes internationales ; l'exclusion sectorielle écarte des secteurs entiers.
 
 ?? [8.7] L'investissement à impact se caractérise notamment par :
-a) l'intention de générer un impact positif mesurable, en plus d'un rendement financier
-b) la seule exclusion du secteur du tabac
-c) l'absence de tout objectif financier
-=a On y associe souvent l'additionnalité.
+a) la seule exclusion du secteur du tabac
+b) l'absence de tout objectif financier
+c) l'intention de générer un impact positif mesurable, en plus d'un rendement financier
+=c On y associe souvent l'additionnalité.
 
 ?? [8.7] Voter en assemblée générale et dialoguer avec les dirigeants pour faire évoluer les pratiques d'une entreprise relève :
-a) de l'engagement actionnarial
-b) de l'exclusion normative
+a) de l'exclusion normative
+b) de l'engagement actionnarial
 c) de la gestion indicielle
-=a Le désinvestissement peut intervenir en dernier recours.
+=b Le désinvestissement peut intervenir en dernier recours.
 
 ?? [8.7] Un indice « accord de Paris » de l'Union (PAB) doit notamment présenter une intensité carbone inférieure à celle de son univers d'au moins :
 a) 30 %
@@ -320,9 +320,9 @@ c) être labellisée ISR
 
 ?? [8.7] Le règlement Taxonomie compte :
 a) trois objectifs environnementaux
-b) six objectifs environnementaux
-c) dix-sept objectifs environnementaux
-=b Dont l'atténuation et l'adaptation au changement climatique.
+b) dix-sept objectifs environnementaux
+c) six objectifs environnementaux
+=c Dont l'atténuation et l'adaptation au changement climatique.
 
 ?? [8.7] Le principe « DNSH » de la taxonomie signifie :
 a) ne pas causer de préjudice important aux autres objectifs environnementaux
@@ -337,10 +337,10 @@ c) exclue
 =a Les activités transitoires sont celles qui n'ont pas encore d'alternative bas carbone.
 
 ?? [8.7] Les entreprises soumises à la taxonomie publient la part alignée de leur :
-a) chiffre d'affaires, de leurs investissements (CapEx) et de leurs dépenses d'exploitation (OpEx)
+a) effectif salarié
 b) capitalisation boursière uniquement
-c) effectif salarié
-=a Ce sont les trois indicateurs clés de la taxonomie.
+c) chiffre d'affaires, de leurs investissements (CapEx) et de leurs dépenses d'exploitation (OpEx)
+=c Ce sont les trois indicateurs clés de la taxonomie.
 
 ?? [8.7] La taxonomie européenne actuelle porte sur des objectifs :
 a) environnementaux uniquement
@@ -349,10 +349,10 @@ c) environnementaux, sociaux et de gouvernance
 =a Il n'existe pas de taxonomie sociale en vigueur.
 
 ?? [8.7] Le règlement SFDR s'applique depuis le :
-a) 10 mars 2021
-b) 3 janvier 2018
+a) 3 janvier 2018
+b) 10 mars 2021
 c) 21 décembre 2024
-=a Le 3 janvier 2018 est l'entrée en application de MIF 2.
+=b Le 3 janvier 2018 est l'entrée en application de MIF 2.
 
 ?? [8.7] Un fonds qui promeut des caractéristiques environnementales ou sociales, sans avoir d'objectif d'investissement durable, relève de l'article :
 a) 6 de SFDR
@@ -361,10 +361,10 @@ c) 9 de SFDR
 =b L'article 9 vise les produits ayant un objectif d'investissement durable.
 
 ?? [8.7] Un fonds classé « article 9 » SFDR :
-a) a un objectif d'investissement durable
+a) est obligatoirement labellisé ISR
 b) se contente d'intégrer les risques de durabilité
-c) est obligatoirement labellisé ISR
-=a Il doit justifier de cet objectif dans sa documentation.
+c) a un objectif d'investissement durable
+=c Il doit justifier de cet objectif dans sa documentation.
 
 ?? [8.7] Pour un fonds classé « article 8 », les entreprises dans lesquelles il investit doivent :
 a) appliquer de bonnes pratiques de gouvernance
@@ -373,28 +373,28 @@ c) être cotées en France
 =a C'est une condition posée par SFDR.
 
 ?? [8.7] La classification « article 8 » ou « article 9 » de SFDR :
-a) est un label garantissant un niveau minimal de durabilité
+a) est attribuée par l'AMF après audit
 b) relève d'une obligation de transparence et ne constitue pas un label
-c) est attribuée par l'AMF après audit
+c) est un label garantissant un niveau minimal de durabilité
 =b C'est l'une des critiques qui ont conduit à la révision du règlement.
 
 ?? [8.7] La révision de SFDR (« SFDR 2.0 ») ayant fait l'objet d'un accord provisoire en novembre 2026 prévoit :
-a) trois catégories de produits (durable, transition, ESG basics) avec au moins 70 % d'investissements alignés sur la stratégie revendiquée
-b) la suppression de toute obligation de transparence
+a) la suppression de toute obligation de transparence
+b) trois catégories de produits (durable, transition, ESG basics) avec au moins 70 % d'investissements alignés sur la stratégie revendiquée
 c) une application immédiate dès janvier 2027
-=a Le texte doit encore être adopté et ne s'appliquera qu'environ deux ans après sa publication.
+=b Le texte doit encore être adopté et ne s'appliquera qu'environ deux ans après sa publication.
 
 ?? [8.7] Les principales incidences négatives (PAI) publiées au titre de SFDR portent notamment sur :
-a) les émissions de gaz à effet de serre, la biodiversité, l'eau et des questions sociales
+a) la performance financière passée
 b) les frais de gestion
-c) la performance financière passée
-=a Elles sont mesurées par des indicateurs normalisés.
+c) les émissions de gaz à effet de serre, la biodiversité, l'eau et des questions sociales
+=c Elles sont mesurées par des indicateurs normalisés.
 
 ?? [8.7] Selon les orientations de l'ESMA, un fonds dont le nom comporte le terme « durable » doit notamment :
-a) investir au moins 80 % de ses actifs conformément à cette caractéristique et appliquer les exclusions des indices accord de Paris
-b) être investi à 100 % en obligations vertes
-c) être agréé par la Commission européenne
-=a Il doit en outre investir de manière significative dans des investissements durables.
+a) être agréé par la Commission européenne
+b) investir au moins 80 % de ses actifs conformément à cette caractéristique et appliquer les exclusions des indices accord de Paris
+c) être investi à 100 % en obligations vertes
+=b Il doit en outre investir de manière significative dans des investissements durables.
 
 ?? [8.7] L'écoblanchiment (greenwashing) consiste à :
 a) présenter un produit comme plus durable qu'il ne l'est réellement
@@ -410,81 +410,81 @@ c) 100 % des fonds levés
 
 ?? [8.7] Les examinateurs externes des obligations vertes européennes sont :
 a) enregistrés et supervisés par l'ESMA
-b) désignés par la BCE
-c) les commissaires aux comptes de l'émetteur obligatoirement
+b) les commissaires aux comptes de l'émetteur obligatoirement
+c) désignés par la BCE
 =a Ils vérifient la conformité avant l'émission et après l'allocation des fonds.
 
 ?? [8.7] Dans une obligation indexée sur la durabilité (sustainability-linked bond) :
-a) les fonds sont affectés à des projets verts précis
-b) le coupon dépend de l'atteinte par l'émetteur d'objectifs de durabilité fixés à l'avance
+a) le coupon dépend de l'atteinte par l'émetteur d'objectifs de durabilité fixés à l'avance
+b) les fonds sont affectés à des projets verts précis
 c) le capital est garanti par l'État
-=b Dans une obligation verte, c'est l'utilisation des fonds qui est encadrée.
+=a Dans une obligation verte, c'est l'utilisation des fonds qui est encadrée.
 
 ?? [8.7] Les principes des obligations vertes de l'ICMA reposent notamment sur :
 a) l'utilisation des fonds, le processus de sélection des projets, la gestion des fonds et le reporting
-b) la garantie de l'État
-c) une notation AAA obligatoire
+b) une notation AAA obligatoire
+c) la garantie de l'État
 =a Ce sont des lignes directrices volontaires de place.
 
 ?? [8.7] Depuis le 2 juillet 2026, les fournisseurs de notations ESG opérant dans l'Union doivent :
 a) être agréés par l'ESMA
-b) être agréés par l'AMF uniquement
-c) être cotés en bourse
+b) être cotés en bourse
+c) être agréés par l'AMF uniquement
 =a Règlement (UE) 2024/3005.
 
 ?? [8.7] La CSRD a remplacé :
-a) la déclaration de performance extra-financière par un rapport de durabilité fondé sur la double matérialité
-b) le prospectus
+a) le prospectus
+b) la déclaration de performance extra-financière par un rapport de durabilité fondé sur la double matérialité
 c) le document d'informations clés
-=a Le rapport est établi selon les normes ESRS et vérifié.
+=b Le rapport est établi selon les normes ESRS et vérifié.
 
 ?? [8.7] Depuis la directive Omnibus I de 2026, la CSRD vise les entreprises qui comptent :
 a) plus de 1 000 salariés et plus de 450 millions d'euros de chiffre d'affaires net
-b) plus de 50 salariés
-c) plus de 10 000 salariés uniquement
+b) plus de 10 000 salariés uniquement
+c) plus de 50 salariés
 =a Les deux conditions sont cumulatives.
 
 ?? [8.7] La loi française de 2017 sur le devoir de vigilance impose un plan de vigilance aux sociétés employant au moins :
-a) 5 000 salariés en France ou 10 000 dans le monde, avec leurs filiales
-b) 50 salariés
-c) 500 salariés
-=a La directive européenne CS3D vise, après Omnibus I, les entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires.
+a) 50 salariés
+b) 500 salariés
+c) 5 000 salariés en France ou 10 000 dans le monde, avec leurs filiales
+=c La directive européenne CS3D vise, après Omnibus I, les entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires.
 
 ?? [8.7] La possibilité pour une société d'inscrire une raison d'être dans ses statuts et d'adopter le statut de société à mission résulte :
-a) de la loi PACTE de 2019
+a) du règlement SFDR
 b) de la loi Sapin 2 de 2016
-c) du règlement SFDR
-=a La société à mission dispose d'un comité de mission et d'un contrôle par un organisme tiers indépendant.
+c) de la loi PACTE de 2019
+=c La société à mission dispose d'un comité de mission et d'un contrôle par un organisme tiers indépendant.
 
 ?? [8.7] Le label Greenfin :
-a) distingue les fonds qui financent la transition écologique et exclut notamment les énergies fossiles et le nucléaire
+a) est attribué par l'ESMA
 b) distingue l'épargne solidaire
-c) est attribué par l'ESMA
-=a Finansol distingue l'épargne solidaire.
+c) distingue les fonds qui financent la transition écologique et exclut notamment les énergies fossiles et le nucléaire
+=c Finansol distingue l'épargne solidaire.
 
 ?? [8.7] Depuis le 1er mars 2024, le label ISR exige notamment :
-a) l'exclusion d'au moins 30 % de l'univers d'investissement et l'exclusion des entreprises développant de nouveaux projets fossiles
-b) un investissement à 100 % en obligations vertes
-c) une garantie du capital
-=a La sélectivité était auparavant de 20 %.
+a) un investissement à 100 % en obligations vertes
+b) une garantie du capital
+c) l'exclusion d'au moins 30 % de l'univers d'investissement et l'exclusion des entreprises développant de nouveaux projets fossiles
+=c La sélectivité était auparavant de 20 %.
 
 ?? [8.7] L'agrément ESUS est délivré :
 a) aux entreprises de l'économie sociale et solidaire poursuivant une utilité sociale
-b) aux sociétés cotées du CAC 40
-c) aux fonds monétaires
+b) aux fonds monétaires
+c) aux sociétés cotées du CAC 40
 =a Il a été créé par la loi relative à l'économie sociale et solidaire de 2014.
 
 ?? [8.7] Un fonds solidaire dit « 90/10 » investit :
-a) entre 5 et 10 % de son actif dans des entreprises solidaires agréées ESUS, le reste étant géré de façon classique
-b) 90 % de son actif dans des associations
-c) 10 % de son actif en obligations d'État
-=a Le plafond de la poche solidaire a été porté à 15 % (fonds « 85/15 »).
+a) 90 % de son actif dans des associations
+b) 10 % de son actif en obligations d'État
+c) entre 5 et 10 % de son actif dans des entreprises solidaires agréées ESUS, le reste étant géré de façon classique
+=c Le plafond de la poche solidaire a été porté à 15 % (fonds « 85/15 »).
 
 ?? [8.7] Depuis la loi PACTE, un contrat d'assurance-vie multisupport doit proposer au moins :
-a) une unité de compte solidaire, une unité de compte verte et une unité de compte ISR
-b) un fonds en euros garanti à 100 % uniquement
-c) une unité de compte investie en crypto-actifs
-=a Les plans d'épargne entreprise et les PER d'entreprise collectifs doivent aussi proposer un fonds solidaire.
+a) une unité de compte investie en crypto-actifs
+b) une unité de compte solidaire, une unité de compte verte et une unité de compte ISR
+c) un fonds en euros garanti à 100 % uniquement
+=b Les plans d'épargne entreprise et les PER d'entreprise collectifs doivent aussi proposer un fonds solidaire.
 
 ?? [8.7] Les titres associatifs sont :
 a) des obligations émises par des associations, remboursables à l'initiative de l'association, à la rémunération plafonnée
@@ -493,7 +493,7 @@ c) des parts de fonds monétaires
 =a Ils permettent aux associations de renforcer leurs fonds propres.
 
 ?? [8.7] Le label Finansol distingue :
-a) les produits d'épargne solidaire
-b) les fonds indiciels
-c) les obligations d'État
-=a Il est attribué par un comité indépendant selon des critères de solidarité et de transparence.
+a) les obligations d'État
+b) les produits d'épargne solidaire
+c) les fonds indiciels
+=b Il est attribué par un comité indépendant selon des critères de solidarité et de transparence.

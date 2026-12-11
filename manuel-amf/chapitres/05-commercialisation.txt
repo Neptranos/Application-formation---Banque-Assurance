@@ -272,22 +272,22 @@ c) une affiche publicitaire dans une gare
 =a Pour le déplacement physique, l'initiative est indifférente.
 
 ?? [5.1] Ne constitue pas un acte de démarchage :
-a) un appel non sollicité à un prospect pour lui proposer un fonds
-b) la prise de contact avec un client existant pour lui proposer un produit de même nature que ceux qu'il a déjà souscrits
-c) une présentation de produits financiers dans les locaux d'une entreprise
-=b C'est une exception prévue par les textes.
+a) une présentation de produits financiers dans les locaux d'une entreprise
+b) un appel non sollicité à un prospect pour lui proposer un fonds
+c) la prise de contact avec un client existant pour lui proposer un produit de même nature que ceux qu'il a déjà souscrits
+=c C'est une exception prévue par les textes.
 
 ?? [5.1] Le mandant d'un démarcheur :
-a) n'est pas responsable des fautes de son démarcheur
-b) est civilement responsable des agissements de ses démarcheurs
+a) est civilement responsable des agissements de ses démarcheurs
+b) n'est pas responsable des fautes de son démarcheur
 c) n'est responsable que si le démarcheur est son salarié
-=b Il répond des démarcheurs qu'il a mandatés, agissant en cette qualité.
+=a Il répond des démarcheurs qu'il a mandatés, agissant en cette qualité.
 
 ?? [5.1] Lequel de ces produits ne peut pas faire l'objet d'un démarchage ?
-a) une part d'OPCVM actions
-b) un produit dont le risque de perte peut être supérieur au montant de l'apport initial
-c) une obligation d'État
-=b Sauf exceptions prévues par les textes.
+a) une obligation d'État
+b) une part d'OPCVM actions
+c) un produit dont le risque de perte peut être supérieur au montant de l'apport initial
+=c Sauf exceptions prévues par les textes.
 
 ?? [5.1] Après un démarchage, le délai de rétractation applicable à la souscription d'un contrat de service est de :
 a) 7 jours calendaires
@@ -302,15 +302,15 @@ c) peut passer des ordres immédiatement
 =b Il n'y a pas de rétractation pour ces services, mais un délai de réflexion.
 
 ?? [5.1] Le démarcheur doit notamment :
-a) s'enquérir de la situation financière, de l'expérience et des objectifs de la personne démarchée
-b) garantir la performance du produit
+a) garantir la performance du produit
+b) s'enquérir de la situation financière, de l'expérience et des objectifs de la personne démarchée
 c) encaisser les fonds en espèces
-=a Il communique aussi son identité et celle de son mandant.
+=b Il communique aussi son identité et celle de son mandant.
 
 ?? [5.1] Le non-respect des règles du démarchage peut entraîner :
-a) uniquement un avertissement
+a) aucune conséquence
 b) des sanctions pénales et la responsabilité civile du démarcheur et de son mandant
-c) aucune conséquence
+c) uniquement un avertissement
 =b Le démarchage est un domaine très encadré.
 
 ?? [5.1] En cas de vente à distance d'un contrat d'assurance-vie, le délai de rétractation est de :
@@ -320,46 +320,46 @@ c) 48 heures
 =b Il est de 14 jours pour la plupart des autres services financiers.
 
 ?? [5.1] Depuis le 19 juin 2026, un professionnel qui vend des services financiers en ligne doit notamment :
-a) proposer une fonctionnalité de rétractation facilement accessible sur son interface
-b) supprimer le droit de rétractation
-c) imposer une signature manuscrite
-=a Le consommateur peut aussi demander une intervention humaine face à un outil automatisé.
+a) imposer une signature manuscrite
+b) proposer une fonctionnalité de rétractation facilement accessible sur son interface
+c) supprimer le droit de rétractation
+=b Le consommateur peut aussi demander une intervention humaine face à un outil automatisé.
 
 ?? [5.1] Une communication publicitaire sur un fonds doit :
-a) mettre en avant les performances passées comme élément principal
-b) présenter les risques de façon aussi visible que les avantages
+a) présenter les risques de façon aussi visible que les avantages
+b) mettre en avant les performances passées comme élément principal
 c) garantir un rendement minimal
-=b Elle doit être claire, exacte et non trompeuse.
+=a Elle doit être claire, exacte et non trompeuse.
 
 ?? [5.1] Lorsqu'une publicité mentionne des performances passées, elle doit :
-a) préciser qu'elles ne préjugent pas des performances futures et porter, si possible, sur au moins 5 ans
-b) se limiter à la meilleure année
-c) ne jamais indiquer la source
-=a Elles ne doivent pas être l'élément le plus visible.
+a) se limiter à la meilleure année
+b) ne jamais indiquer la source
+c) préciser qu'elles ne préjugent pas des performances futures et porter, si possible, sur au moins 5 ans
+=c Elles ne doivent pas être l'élément le plus visible.
 
 ?? [6.9] La loi Sapin 2 a interdit :
 a) toute publicité pour les OPCVM
-b) la publicité par voie électronique pour certains contrats financiers très risqués comme les CFD et les options binaires
-c) le démarchage téléphonique pour les livrets d'épargne
-=b Les options binaires sont en outre interdites à la commercialisation auprès des particuliers.
+b) le démarchage téléphonique pour les livrets d'épargne
+c) la publicité par voie électronique pour certains contrats financiers très risqués comme les CFD et les options binaires
+=c Les options binaires sont en outre interdites à la commercialisation auprès des particuliers.
 
 ?? [5.2] Le DIC d'un produit d'investissement packagé :
-a) comporte au maximum 3 pages et un indicateur synthétique de risque de 1 à 7
+a) est facultatif pour les clients non professionnels
 b) est remis après la souscription
-c) est facultatif pour les clients non professionnels
-=a Il est remis gratuitement avant la souscription.
+c) comporte au maximum 3 pages et un indicateur synthétique de risque de 1 à 7
+=c Il est remis gratuitement avant la souscription.
 
 ?? [5.2] L'indicateur synthétique de risque (SRI) du DIC combine :
-a) le risque de marché et le risque de crédit
+a) les frais et la fiscalité
 b) uniquement la volatilité passée
-c) les frais et la fiscalité
-=a Un produit à capital protégé peut avoir un SRI élevé si l'émetteur est fragile.
+c) le risque de marché et le risque de crédit
+=c Un produit à capital protégé peut avoir un SRI élevé si l'émetteur est fragile.
 
 ?? [5.2] Depuis le 1er janvier 2023, les OPCVM proposés aux investisseurs de détail sont accompagnés :
-a) d'un DICI
-b) d'un DIC PRIIPs
+a) d'un DIC PRIIPs
+b) d'un DICI
 c) d'aucun document
-=b Le DIC PRIIPs a remplacé le DICI.
+=a Le DIC PRIIPs a remplacé le DICI.
 
 ?? [5.1] Dans le cadre de la gouvernance des produits, le marché cible est défini :
 a) par le producteur, puis affiné par le distributeur
@@ -374,10 +374,10 @@ c) pour la réception-transmission d'ordres uniquement
 =b Le test du caractère approprié s'applique aux autres services.
 
 ?? [6.3] Le test d'adéquation porte sur :
-a) les seules connaissances et expérience du client
-b) les connaissances et l'expérience, la situation financière (dont la capacité à subir des pertes) et les objectifs (dont la tolérance au risque et les préférences de durabilité)
-c) la seule situation fiscale du client
-=b Le test du caractère approprié ne porte que sur les connaissances et l'expérience.
+a) la seule situation fiscale du client
+b) les seules connaissances et expérience du client
+c) les connaissances et l'expérience, la situation financière (dont la capacité à subir des pertes) et les objectifs (dont la tolérance au risque et les préférences de durabilité)
+=c Le test du caractère approprié ne porte que sur les connaissances et l'expérience.
 
 ?? [6.3] Un client refuse de répondre au questionnaire d'adéquation. Le prestataire :
 a) peut lui fournir un conseil en investissement en l'avertissant
@@ -386,58 +386,58 @@ c) doit clôturer tous ses comptes
 =b Il peut en revanche lui fournir d'autres services.
 
 ?? [6.3] Dans le cadre d'une réception-transmission d'ordres, un produit complexe paraît inapproprié au client. Le prestataire :
-a) doit refuser l'ordre dans tous les cas
+a) exécute sans rien dire
 b) avertit le client et peut exécuter l'ordre s'il maintient sa demande
-c) exécute sans rien dire
+c) doit refuser l'ordre dans tous les cas
 =b L'avertissement est donné sur support durable.
 
 ?? [6.3] L'exécution simple (execution only) n'est possible que :
-a) pour des instruments non complexes, à l'initiative du client, qui est averti que le caractère approprié n'est pas évalué
-b) pour tous les instruments, sans condition
-c) pour les produits dérivés
-=a Les dérivés sont des instruments complexes.
+a) pour tous les instruments, sans condition
+b) pour les produits dérivés
+c) pour des instruments non complexes, à l'initiative du client, qui est averti que le caractère approprié n'est pas évalué
+=c Les dérivés sont des instruments complexes.
 
 ?? [6.3] Parmi ces instruments, lequel est en principe non complexe ?
 a) une part d'OPCVM non structuré
-b) un warrant
-c) un CFD
+b) un CFD
+c) un warrant
 =a Les dérivés sont complexes.
 
 ?? [6.2] Un prestataire qui fournit un conseil en investissement indépendant :
-a) peut conserver les rétrocessions des sociétés de gestion
-b) doit analyser une gamme suffisamment large d'instruments et reverser au client les rétrocessions perçues
+a) doit analyser une gamme suffisamment large d'instruments et reverser au client les rétrocessions perçues
+b) peut conserver les rétrocessions des sociétés de gestion
 c) ne peut conseiller que les produits de son groupe
-=b Seuls les avantages non monétaires mineurs restent admis.
+=a Seuls les avantages non monétaires mineurs restent admis.
 
 ?? [6.3] La déclaration d'adéquation remise au client non professionnel :
-a) explique en quoi la recommandation correspond à ses objectifs et à sa situation
-b) est facultative
+a) est facultative
+b) explique en quoi la recommandation correspond à ses objectifs et à sa situation
 c) est rédigée par l'AMF
-=a Elle est remise avant la transaction, sur support durable.
+=b Elle est remise avant la transaction, sur support durable.
 
 ?? [6.3] Les préférences du client en matière de durabilité sont recueillies :
-a) avant tout autre élément du test d'adéquation
-b) après l'évaluation des autres objectifs d'investissement, sans les influencer
-c) uniquement pour les clients professionnels
-=b Obligation en vigueur depuis le 2 août 2022.
+a) après l'évaluation des autres objectifs d'investissement, sans les influencer
+b) uniquement pour les clients professionnels
+c) avant tout autre élément du test d'adéquation
+=a Obligation en vigueur depuis le 2 août 2022.
 
 ?? [5.2] L'information sur les coûts et frais doit être fournie :
 a) uniquement à la demande du client
-b) avant la prestation et au moins une fois par an après
-c) seulement en cas de perte
-=b En montant et en pourcentage, avec l'effet cumulé sur le rendement.
+b) seulement en cas de perte
+c) avant la prestation et au moins une fois par an après
+=c En montant et en pourcentage, avec l'effet cumulé sur le rendement.
 
 ?? [1.3] Un conseiller en investissements financiers doit notamment :
 a) être agréé par l'ACPR
-b) être immatriculé à l'ORIAS et adhérer à une association professionnelle agréée par l'AMF
-c) détenir les fonds de ses clients
-=b Il remet un document d'entrée en relation et une lettre de mission.
+b) détenir les fonds de ses clients
+c) être immatriculé à l'ORIAS et adhérer à une association professionnelle agréée par l'AMF
+=c Il remet un document d'entrée en relation et une lettre de mission.
 
 ?? [1.3] Un CIF peut :
 a) recevoir les fonds que son client souhaite investir
-b) transmettre des ordres sur des parts d'OPC sur lesquelles il a fourni un conseil
-c) tenir des comptes-titres
-=b Il ne peut recevoir d'autres fonds que ceux destinés à rémunérer son activité.
+b) tenir des comptes-titres
+c) transmettre des ordres sur des parts d'OPC sur lesquelles il a fourni un conseil
+=c Il ne peut recevoir d'autres fonds que ceux destinés à rémunérer son activité.
 
 ?? [1.3] L'obligation de formation continue d'un CIF est d'au moins :
 a) 7 heures par an
@@ -447,8 +447,8 @@ c) 7 heures tous les cinq ans
 
 ?? [5.1] Les mesures d'intervention sur les produits de l'ESMA :
 a) sont temporaires (trois mois renouvelables) et s'appliquent dans toute l'Union
-b) sont permanentes et ne concernent que la France
-c) n'existent pas
+b) n'existent pas
+c) sont permanentes et ne concernent que la France
 =a Les autorités nationales, comme l'AMF, peuvent prendre des mesures permanentes sur leur territoire.
 
 ?? [5.1] L'AMF peut, pour protéger les investisseurs, interdire en France la commercialisation de certains instruments financiers auprès des particuliers :
@@ -458,10 +458,10 @@ c) seulement avec l'accord de chaque distributeur
 =a Elle l'a fait pour les options binaires et a restreint les CFD.
 
 ?? [5.2] Le prospectus d'une offre de titres et le document d'informations clés d'un produit packagé :
-a) sont deux documents distincts : le premier informe sur l'émetteur et l'offre, le second résume en 3 pages les caractéristiques, risques et coûts du produit
+a) sont facultatifs pour les particuliers
 b) sont le même document
-c) sont facultatifs pour les particuliers
-=a Les deux peuvent coexister pour un même produit.
+c) sont deux documents distincts : le premier informe sur l'émetteur et l'offre, le second résume en 3 pages les caractéristiques, risques et coûts du produit
+=c Les deux peuvent coexister pour un même produit.
 
 ?? [6.9] Parmi les mesures d'encadrement des CFD vendus aux clients non professionnels figure :
 a) la clôture automatique de la position lorsque la marge du client tombe à un certain niveau
@@ -470,7 +470,7 @@ c) l'obligation de détenir le sous-jacent
 =a S'y ajoutent le plafonnement de l'effet de levier, la protection contre le solde négatif et l'avertissement sur le pourcentage de comptes perdants.
 
 ?? [6.9] Un prestataire qui propose des CFD à des particuliers doit les avertir :
-a) du pourcentage de comptes de clients non professionnels qui perdent de l'argent sur ces produits
-b) de la notation de l'AMF
+a) de la notation de l'AMF
+b) du pourcentage de comptes de clients non professionnels qui perdent de l'argent sur ces produits
 c) du rendement garanti
-=a Ce pourcentage est souvent supérieur à 70 %.
+=b Ce pourcentage est souvent supérieur à 70 %.

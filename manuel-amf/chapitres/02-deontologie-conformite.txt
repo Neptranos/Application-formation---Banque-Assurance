@@ -280,15 +280,15 @@ Le paragraphe 2.3 du programme porte sur le **traitement des réclamations** et 
 
 ?? [2.1] Le principe général applicable aux prestataires de services d'investissement leur impose d'agir :
 a) dans l'intérêt de leurs actionnaires en priorité
-b) d'une manière honnête, loyale et professionnelle, qui sert au mieux les intérêts des clients
-c) conformément aux seules instructions écrites du client, sans autre obligation
-=b C'est l'article L. 533-11 du CMF, transposant l'article 24 de MIF 2.
+b) conformément aux seules instructions écrites du client, sans autre obligation
+c) d'une manière honnête, loyale et professionnelle, qui sert au mieux les intérêts des clients
+=c C'est l'article L. 533-11 du CMF, transposant l'article 24 de MIF 2.
 
 ?? [2.1] Le risque de non-conformité est :
-a) le risque de perte liée à la baisse des marchés
-b) le risque de sanction, de perte financière significative ou d'atteinte à la réputation résultant du non-respect des règles
-c) le risque de défaut d'une contrepartie
-=b La fonction conformité est chargée de l'identifier et de le maîtriser.
+a) le risque de défaut d'une contrepartie
+b) le risque de perte liée à la baisse des marchés
+c) le risque de sanction, de perte financière significative ou d'atteinte à la réputation résultant du non-respect des règles
+=c La fonction conformité est chargée de l'identifier et de le maîtriser.
 
 ?? [2.1] La fonction conformité doit notamment être :
 a) rattachée à la direction commerciale
@@ -297,10 +297,10 @@ c) rémunérée en fonction du chiffre d'affaires des activités contrôlées
 =b Sa rémunération ne doit pas compromettre son objectivité.
 
 ?? [2.1] Les personnes qui exercent la fonction conformité :
-a) peuvent participer à la vente des produits qu'elles contrôlent
-b) ne participent pas à la fourniture des services qu'elles contrôlent
+a) ne participent pas à la fourniture des services qu'elles contrôlent
+b) peuvent participer à la vente des produits qu'elles contrôlent
 c) doivent être des salariés de l'AMF
-=b C'est une condition de leur indépendance.
+=a C'est une condition de leur indépendance.
 
 ?? [2.1] Le responsable de la conformité rend compte de ses travaux aux dirigeants :
 a) au moins une fois par an, par un rapport écrit
@@ -309,9 +309,9 @@ c) tous les cinq ans
 =a Le rapport décrit les contrôles, les manquements constatés et les mesures correctrices.
 
 ?? [2.1] La carte professionnelle de RCSI est délivrée par :
-a) l'employeur
+a) l'ACPR
 b) l'AMF, à la demande de l'établissement
-c) l'ACPR
+c) l'employeur
 =b Il en va de même pour le RCCI des sociétés de gestion.
 
 ?? [2.1] Le RCCI est le responsable de la conformité :
@@ -321,33 +321,33 @@ c) des entreprises d'assurance
 =b Dans les PSI (banques, entreprises d'investissement), on parle de RCSI.
 
 ?? [2.1] Le contrôle périodique (troisième niveau) est réalisé par :
-a) les opérationnels eux-mêmes
-b) l'audit interne ou l'inspection générale
-c) le service commercial
-=b Il porte sur l'ensemble de l'organisation, y compris la conformité.
+a) le service commercial
+b) les opérationnels eux-mêmes
+c) l'audit interne ou l'inspection générale
+=c Il porte sur l'ensemble de l'organisation, y compris la conformité.
 
 ?? [2.1] Un prestataire qui externalise une fonction opérationnelle importante :
 a) transfère sa responsabilité au prestataire externe
-b) reste pleinement responsable du respect de ses obligations
-c) n'a plus à contrôler cette fonction
-=b On externalise une tâche, jamais la responsabilité.
+b) n'a plus à contrôler cette fonction
+c) reste pleinement responsable du respect de ses obligations
+=c On externalise une tâche, jamais la responsabilité.
 
 ?? [2.2] Face à un conflit d'intérêts, l'information du client intervient :
-a) en premier lieu, avant toute autre mesure
-b) en dernier recours, lorsque les mesures de prévention et de gestion ne suffisent pas
-c) jamais, car elle est interdite
-=b Elle doit alors être précise, sur support durable et préalable au service.
+a) en dernier recours, lorsque les mesures de prévention et de gestion ne suffisent pas
+b) jamais, car elle est interdite
+c) en premier lieu, avant toute autre mesure
+=a Elle doit alors être précise, sur support durable et préalable au service.
 
 ?? [2.2] Lorsqu'un conflit d'intérêts ne peut pas être géré de façon à protéger le client, même avec son information, l'établissement doit :
-a) réaliser l'opération en demandant une décharge au client
+a) demander l'autorisation de l'AMF
 b) renoncer à l'opération
-c) demander l'autorisation de l'AMF
+c) réaliser l'opération en demandant une décharge au client
 =b L'information ne règle pas le conflit ; si celui-ci n'est pas gérable, on s'abstient.
 
 ?? [2.2] Parmi ces situations, laquelle constitue un conflit d'intérêts ?
 a) un conseiller recommande un fonds de la filiale de son groupe parce qu'il lui rapporte davantage, alors qu'un fonds concurrent conviendrait mieux au client
-b) un conseiller refuse un cadeau d'un client
-c) un client compare les frais de plusieurs banques
+b) un client compare les frais de plusieurs banques
+c) un conseiller refuse un cadeau d'un client
 =a L'établissement est incité à privilégier son propre intérêt.
 
 ?? [2.2] Le registre des conflits d'intérêts :
@@ -357,58 +357,58 @@ c) est tenu par l'AMF
 =a Il est tenu et mis à jour par l'établissement.
 
 ?? [2.2] La liste de surveillance (watch list) :
-a) est diffusée à tous les collaborateurs et interdit toute opération
-b) est confidentielle et permet à la conformité de surveiller les opérations sur les valeurs concernées
-c) est publiée par l'AMF
-=b La liste d'interdiction (restricted list), elle, est diffusée en interne et restreint les opérations.
+a) est confidentielle et permet à la conformité de surveiller les opérations sur les valeurs concernées
+b) est publiée par l'AMF
+c) est diffusée à tous les collaborateurs et interdit toute opération
+=a La liste d'interdiction (restricted list), elle, est diffusée en interne et restreint les opérations.
 
 ?? [2.2] Le franchissement d'une barrière à l'information (wall crossing) :
-a) est libre si le collaborateur le juge utile
-b) doit être autorisé et tracé par la conformité
-c) est interdit dans tous les cas
-=b La personne franchie est soumise aux mêmes restrictions que les initiés.
+a) est interdit dans tous les cas
+b) est libre si le collaborateur le juge utile
+c) doit être autorisé et tracé par la conformité
+=c La personne franchie est soumise aux mêmes restrictions que les initiés.
 
 ?? [2.2] Un collaborateur qui passe un ordre pour son propre compte juste avant l'ordre important d'un client, pour profiter de son impact sur le cours, commet :
-a) un front running
-b) une opération de couverture licite
+a) une opération de couverture licite
+b) un front running
 c) un simple arbitrage
-=a C'est interdit et constitue aussi un abus de marché.
+=b C'est interdit et constitue aussi un abus de marché.
 
 ?? [2.2] Les transactions personnelles des personnes concernées doivent être :
-a) portées rapidement à la connaissance de l'établissement et enregistrées
-b) déclarées à l'AMF chaque jour
+a) déclarées à l'AMF chaque jour
+b) portées rapidement à la connaissance de l'établissement et enregistrées
 c) réalisées uniquement sur des valeurs étrangères
-=a L'établissement peut aussi imposer des autorisations préalables ou des durées de détention.
+=b L'établissement peut aussi imposer des autorisations préalables ou des durées de détention.
 
 ?? [2.2] Une rétrocession versée par une société de gestion à un distributeur au titre d'un conseil non indépendant est autorisée si elle :
-a) est supérieure aux frais de gestion du fonds
-b) améliore la qualité du service, ne nuit pas à l'intérêt du client et est portée à sa connaissance avant le service
-c) est tenue secrète pour ne pas influencer le client
-=b Les trois conditions sont cumulatives.
+a) améliore la qualité du service, ne nuit pas à l'intérêt du client et est portée à sa connaissance avant le service
+b) est tenue secrète pour ne pas influencer le client
+c) est supérieure aux frais de gestion du fonds
+=a Les trois conditions sont cumulatives.
 
 ?? [2.2] En gestion de portefeuille sous mandat, les rétrocessions reçues de tiers :
-a) peuvent être conservées si le client est informé
-b) doivent être intégralement reversées au client, sauf avantages non monétaires mineurs
+a) doivent être intégralement reversées au client, sauf avantages non monétaires mineurs
+b) peuvent être conservées si le client est informé
 c) sont versées à l'AMF
-=b Même règle pour le conseil en investissement indépendant.
+=a Même règle pour le conseil en investissement indépendant.
 
 ?? [2.2] Lequel de ces éléments est un avantage non monétaire mineur admissible ?
-a) un voyage d'agrément offert par une société de gestion
-b) la participation à une conférence de formation sur les caractéristiques d'un produit
+a) la participation à une conférence de formation sur les caractéristiques d'un produit
+b) un voyage d'agrément offert par une société de gestion
 c) une prime en espèces par part de fonds vendue
-=b L'hospitalité doit rester d'une valeur raisonnable.
+=a L'hospitalité doit rester d'une valeur raisonnable.
 
 ?? [2.2] Un collaborateur reçoit d'un fournisseur un cadeau de valeur significative. Il doit :
-a) l'accepter s'il n'en parle à personne
-b) le refuser ou le soumettre à la conformité, conformément à la politique de l'établissement
-c) le partager avec son équipe
-=b Un cadeau susceptible d'influencer son jugement crée un risque de conflit d'intérêts.
+a) le partager avec son équipe
+b) l'accepter s'il n'en parle à personne
+c) le refuser ou le soumettre à la conformité, conformément à la politique de l'établissement
+=c Un cadeau susceptible d'influencer son jugement crée un risque de conflit d'intérêts.
 
 ?? [2.2] Une politique de rémunération des conseillers fondée uniquement sur le volume de ventes d'un produit maison :
-a) est conforme à MIF 2
-b) est contraire aux règles, car elle peut inciter à recommander un produit inadapté
+a) est contraire aux règles, car elle peut inciter à recommander un produit inadapté
+b) est conforme à MIF 2
 c) est obligatoire
-=b Des critères qualitatifs doivent être intégrés.
+=a Des critères qualitatifs doivent être intégrés.
 
 ?? [2.2] Les conversations téléphoniques relatives à la réception et à la transmission d'ordres doivent être conservées :
 a) 1 an
@@ -435,10 +435,10 @@ c) 250 salariés
 =b Le seuil est de 50 salariés.
 
 ?? [2.2] Une recommandation d'investissement diffusée au public par un analyste doit notamment :
-a) mentionner les conflits d'intérêts et intérêts significatifs de l'analyste et de son établissement
-b) être validée par l'émetteur concerné, objectif de cours compris
-c) garantir la réalisation de l'objectif de cours
-=a L'émetteur ne peut relire qu'un projet sans recommandation ni objectif de cours, pour vérifier les faits.
+a) être validée par l'émetteur concerné, objectif de cours compris
+b) garantir la réalisation de l'objectif de cours
+c) mentionner les conflits d'intérêts et intérêts significatifs de l'analyste et de son établissement
+=c L'émetteur ne peut relire qu'un projet sans recommandation ni objectif de cours, pour vérifier les faits.
 
 ?? [2.2] Un analyste financier :
 a) peut vendre pour son compte un titre sur lequel il maintient une recommandation à l'achat
@@ -447,43 +447,43 @@ c) peut accepter un cadeau de l'émetteur en échange d'une recommandation favor
 =b Il ne peut pas non plus promettre une recommandation favorable.
 
 ?? [2.2] Le principe « appliquer ou expliquer » signifie qu'une société cotée :
-a) applique les recommandations du code de gouvernement d'entreprise auquel elle se réfère, ou explique pourquoi elle s'en écarte
+a) explique ses résultats chaque trimestre
 b) applique toutes les lois ou s'expose à une radiation
-c) explique ses résultats chaque trimestre
-=a Les codes de référence sont notamment le code AFEP-MEDEF et le code Middlenext.
+c) applique les recommandations du code de gouvernement d'entreprise auquel elle se réfère, ou explique pourquoi elle s'en écarte
+=c Les codes de référence sont notamment le code AFEP-MEDEF et le code Middlenext.
 
 ?? [2.2] Dans une société cotée, le vote des actionnaires sur la rémunération des dirigeants (say on pay) porte :
-a) sur la politique de rémunération et sur les rémunérations effectivement versées
+a) uniquement sur les dividendes
 b) uniquement sur le salaire des salariés
-c) uniquement sur les dividendes
-=a On parle de votes ex ante et ex post.
+c) sur la politique de rémunération et sur les rémunérations effectivement versées
+=c On parle de votes ex ante et ex post.
 
 ?? [2.3] Avant de saisir un médiateur de la consommation, le client doit en principe :
-a) avoir adressé une réclamation écrite au professionnel
+a) avoir obtenu l'accord de l'AMF
 b) avoir saisi un tribunal
-c) avoir obtenu l'accord de l'AMF
-=a La médiation intervient après l'échec de la réclamation.
+c) avoir adressé une réclamation écrite au professionnel
+=c La médiation intervient après l'échec de la réclamation.
 
 ?? [2.3] Le recours à un médiateur de la consommation est, pour le consommateur :
-a) gratuit
+a) réservé aux litiges de plus de 10 000 €
 b) facturé selon le montant du litige
-c) réservé aux litiges de plus de 10 000 €
-=a Le professionnel doit lui communiquer les coordonnées du médiateur compétent.
+c) gratuit
+=c Le professionnel doit lui communiquer les coordonnées du médiateur compétent.
 
 ?? [2.2] Un négociateur de la salle des marchés souhaite acheter des actions pour son propre compte. Il doit :
 a) respecter la procédure de l'établissement sur les transactions personnelles (déclaration, autorisation éventuelle)
-b) passer l'ordre par un courtier extérieur pour éviter tout contrôle
-c) attendre la fin de l'année civile
+b) attendre la fin de l'année civile
+c) passer l'ordre par un courtier extérieur pour éviter tout contrôle
 =a Les transactions personnelles des personnes concernées sont encadrées et enregistrées.
 
 ?? [2.2] La part variable de la rémunération des conseillers doit notamment tenir compte :
-a) de critères qualitatifs, comme le respect des règles et la satisfaction des clients
-b) uniquement du volume de ventes de produits maison
-c) du nombre de clients ayant renoncé à une réclamation
-=a Elle ne doit pas inciter à des ventes inadaptées.
+a) du nombre de clients ayant renoncé à une réclamation
+b) de critères qualitatifs, comme le respect des règles et la satisfaction des clients
+c) uniquement du volume de ventes de produits maison
+=b Elle ne doit pas inciter à des ventes inadaptées.
 
 ?? [2.3] Lorsqu'un établissement dispose de son propre médiateur conventionné, le client qui a un litige sur ses placements :
-a) choisit entre ce médiateur et le médiateur de l'AMF, sans pouvoir saisir les deux
-b) doit saisir les deux successivement
-c) ne peut saisir aucun médiateur
-=a Le choix est définitif pour le litige concerné.
+a) doit saisir les deux successivement
+b) ne peut saisir aucun médiateur
+c) choisit entre ce médiateur et le médiateur de l'AMF, sans pouvoir saisir les deux
+=c Le choix est définitif pour le litige concerné.
