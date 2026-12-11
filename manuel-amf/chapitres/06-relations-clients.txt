@@ -293,6 +293,68 @@ La **loi Eckert** du 13 juin 2014 (applicable depuis 2016) impose aux établisse
 
 i> M. Martin n'a fait aucune opération ni aucun contact sur son compte-titres depuis 2014. Le compte est devenu inactif au bout de 5 ans (2019). En 2024, après 10 ans d'inactivité, la banque a vendu ses titres et versé le produit à la Caisse des dépôts. M. Martin (ou ses héritiers) peut le récupérer en le demandant à la Caisse des dépôts (site Ciclade) jusqu'en 2044, date à laquelle il sera acquis à l'État.
 
+## 14. Compléments du programme officiel
+
+### Les produits complexes et le suivi dans le temps
+
+L'information du client porte en particulier sur les **produits complexes** : produits structurés, dérivés, et notamment les **certificats à gestion active** (*actively managed certificates*, **AMC**), titres de créance dont la performance dépend d'un panier géré de façon discrétionnaire par un gérant, sans les protections d'un OPC (pas de dépositaire ni de règles de diversification, risque de crédit de l'émetteur). Le prestataire explique leur fonctionnement, leurs risques et leurs coûts, y compris la **rémunération du distributeur**.
+
+Le **suivi dans le temps** porte à la fois sur les **clients** (mise à jour du profil, évaluation périodique de l'adéquation lorsqu'elle a été promise) et sur les **produits** (le distributeur vérifie que le produit reste adapté à son marché cible et fait remonter les informations au producteur).
+
+### Les offres groupées
+
+Lorsqu'un service d'investissement est proposé **avec** un autre service ou produit (par exemple un crédit et un placement, ou un compte et un mandat), le prestataire informe le client de la possibilité, ou non, d'acheter **séparément** chaque composante, et des **coûts** de chacune. Dans le cadre du conseil, il vérifie que l'ensemble de l'offre groupée est **adéquat**.
+
+### La compétence des vendeurs
+
+Les prestataires évaluent les **connaissances et compétences** des personnes qui fournissent des informations ou des conseils aux clients (orientations de l'ESMA, doctrine de l'AMF) : qualification initiale (examen certifié AMF ou vérification interne), **formation continue** et **revue au moins annuelle** de leurs compétences. Une personne qui ne remplit pas encore les critères ne peut exercer que sous la **supervision** d'une personne qualifiée, pendant une durée limitée.
+
+### Les charges et commissions
+
+| Frais | Principe |
+|---|---|
+| **Frais de bourse** (courtage) | Commission prélevée sur chaque ordre exécuté : montant fixe, pourcentage du montant de l'ordre, ou combinaison ; plus éventuellement des frais de marché |
+| **Droits de garde** | Frais de tenue du compte-titres et de conservation des titres, en général annuels (forfait, pourcentage de la valeur, frais par ligne) |
+| **Commission de souscription** (droits d'entrée) | Prélevée à la souscription de parts d'OPC ; acquise ou non au fonds (thème 8) |
+| **Commission de rachat** (droits de sortie) | Prélevée au rachat |
+| **Frais de gestion** et **commissions sur les frais de gestion** | Prélevés en continu sur l'actif du fonds ; une partie peut être **rétrocédée** au distributeur |
+| **Frais de surperformance** | Part de la performance au-delà d'un objectif, avec rattrapage des sous-performances passées |
+| Frais de **transfert** de compte, de **clôture** | Encadrés ; le transfert d'un PEA est plafonné réglementairement |
+
+Tous ces coûts sont présentés au client **avant** le service (information *ex ante* agrégée) et **chaque année** (*ex post*), en montant et en pourcentage, avec leur effet sur le rendement (thème 5). La **rétractation** (démarchage, vente à distance : 14 jours, 30 jours en assurance-vie) n'entraîne **aucune pénalité** ; le client peut seulement devoir le prix du service effectivement fourni avant la rétractation s'il a demandé son exécution immédiate. Un ordre de bourse ne peut plus être **annulé** une fois exécuté.
+
+### L'insolvabilité du client
+
+**Le client particulier surendetté.** Une personne physique de bonne foi qui ne peut manifestement plus faire face à ses dettes non professionnelles peut saisir la **commission de surendettement** (secrétariat assuré par la Banque de France).
+
+| Étape | Effets |
+|---|---|
+| **Recevabilité** du dossier | **Suspension** des procédures d'exécution engagées contre le débiteur (pour deux ans au plus) ; interdiction pour le débiteur d'aggraver son insolvabilité (nouveaux crédits, actes de disposition de ses biens) ; inscription au **fichier des incidents de remboursement des crédits aux particuliers** (FICP) |
+| **Mesures de traitement** | Plan de remboursement (réaménagement, report, réduction des taux, effacement partiel), d'une durée totale de **sept ans** au plus en principe |
+| **Rétablissement personnel** | En cas de situation **irrémédiablement compromise** : effacement des dettes, avec ou sans liquidation judiciaire des biens du débiteur |
+
+**La personne morale en cessation des paiements.** Une entreprise est en **cessation des paiements** lorsqu'elle ne peut plus faire face à son **passif exigible** avec son **actif disponible**. Le dirigeant doit la déclarer au tribunal dans un délai de **45 jours**.
+
+| Procédure collective | Situation |
+|---|---|
+| **Sauvegarde** | Entreprise en difficulté **avant** la cessation des paiements ; plan de sauvegarde |
+| **Redressement judiciaire** | Entreprise en **cessation des paiements** dont le redressement est possible ; plan de redressement |
+| **Liquidation judiciaire** | Redressement **manifestement impossible** ; vente des actifs et paiement des créanciers selon leur rang |
+
+Le jugement d'ouverture **gèle** le passif : les créanciers ne peuvent plus poursuivre individuellement le débiteur et doivent **déclarer leurs créances** au mandataire judiciaire. Pour le banquier, ces procédures ont des effets sur le fonctionnement des comptes (gel des comptes, restrictions sur les paiements) et sur la récupération de ses créances.
+
+### La protection des clients : droit commun et systèmes d'indemnisation
+
+Les services d'investissement s'inscrivent aussi dans un **environnement général** de protection : **droit de la consommation** (clauses abusives, pratiques commerciales trompeuses, contrats à distance, médiation), **droit de la concurrence** (interdiction des ententes et des abus de position dominante, contrôlé par l'Autorité de la concurrence), **protection des données** (RGPD, section 10).
+
+Dans l'environnement **spécifique** au secteur financier, des **systèmes d'indemnisation** protègent les avoirs des clients en cas de défaillance de leur établissement :
+
+| Niveau | Système |
+|---|---|
+| **France** | **FGDR** : garantie des dépôts (100 000 €), des titres (**70 000 €**) et des cautions (thème 1) ; FGAP pour l'assurance-vie (70 000 €) |
+| **Union européenne** | Directive sur les systèmes de **garantie des dépôts** (100 000 € harmonisés) ; directive **97/9/CE** sur les systèmes d'**indemnisation des investisseurs** : indemnisation minimale de **20 000 €** par investisseur, chaque État pouvant aller au-delà (la France a retenu 70 000 €) |
+| **International** | Systèmes nationaux, par exemple aux États-Unis la **SIPC** (*Securities Investor Protection Corporation*), qui protège les clients des courtiers défaillants jusqu'à 500 000 dollars, dont 250 000 dollars d'espèces |
+
 ## L'essentiel
 
 > - **Non professionnel** par défaut (protection maximale) ; **professionnel par nature** (institutionnels, grandes entreprises : 2 critères sur 3 parmi **bilan 20 M€, CA 40 M€, capitaux propres 2 M€**) ; **contrepartie éligible** (RTO, exécution, compte propre uniquement).
@@ -649,3 +711,75 @@ a) sont transférés tels quels
 b) sont liquidés et le produit de la vente est transféré
 c) sont détruits
 =b L'établissement n'est pas responsable de l'effet de la vente sur leur valeur.
+
+?? [6.2] Un certificat à gestion active (AMC) est :
+a) un titre de créance dont la performance dépend d'un panier géré de façon discrétionnaire, sans les protections d'un OPC
+b) un OPCVM coordonné
+c) un compte à terme garanti
+=a Le client supporte notamment le risque de crédit de l'émetteur : c'est un produit complexe.
+
+?? [6.3] Lorsqu'un service d'investissement est proposé dans une offre groupée avec un autre produit, le prestataire doit notamment :
+a) indiquer au client s'il peut acheter séparément chaque composante, et le coût de chacune
+b) imposer l'achat de l'ensemble
+c) dissimuler le coût du produit annexe
+=a En cas de conseil, il vérifie l'adéquation de l'ensemble de l'offre.
+
+?? [6.3] Les connaissances et compétences des collaborateurs qui informent ou conseillent les clients doivent être :
+a) évaluées initialement, puis revues au moins une fois par an
+b) vérifiées une seule fois, à l'embauche
+c) contrôlées par le client
+=a Une personne non encore qualifiée ne peut exercer que sous supervision.
+
+?? [6.5] Les droits de garde sont :
+a) les frais de tenue du compte-titres et de conservation des titres
+b) les commissions prélevées sur chaque ordre exécuté
+c) les frais de gestion d'un OPC
+=a Les commissions sur ordres sont les frais de courtage.
+
+?? [6.5] Les frais de courtage sont prélevés :
+a) sur chaque ordre de bourse exécuté
+b) une fois par an sur la valeur du portefeuille
+c) uniquement en cas de perte
+=a Ils peuvent être fixes, proportionnels ou combinés.
+
+?? [6.5] Un client qui exerce son droit de rétractation après un démarchage :
+a) ne supporte aucune pénalité
+b) paie une pénalité de 10 %
+c) perd les sommes versées
+=a Il peut seulement devoir le prix d'un service exécuté à sa demande avant la rétractation.
+
+?? [6.7] La recevabilité d'un dossier de surendettement entraîne notamment :
+a) la suspension des procédures d'exécution contre le débiteur et son inscription au FICP
+b) l'effacement immédiat de toutes ses dettes
+c) la clôture de tous ses comptes
+=a L'effacement n'intervient qu'en cas de rétablissement personnel.
+
+?? [6.7] Une entreprise en cessation des paiements doit être déclarée au tribunal dans un délai de :
+a) 15 jours
+b) 45 jours
+c) 6 mois
+=b La cessation des paiements est l'impossibilité de faire face au passif exigible avec l'actif disponible.
+
+?? [6.7] La procédure collective ouverte à une entreprise en difficulté qui n'est pas encore en cessation des paiements est :
+a) la sauvegarde
+b) le redressement judiciaire
+c) la liquidation judiciaire
+=a Le redressement suppose la cessation des paiements.
+
+?? [6.8] La directive européenne sur les systèmes d'indemnisation des investisseurs prévoit une indemnisation minimale par investisseur de :
+a) 20 000 €
+b) 70 000 €
+c) 100 000 €
+=a La France a retenu un plafond de 70 000 € pour la garantie des titres.
+
+?? [6.8] Aux États-Unis, les clients d'un courtier défaillant sont protégés par :
+a) la SIPC
+b) le FGDR
+c) l'ESMA
+=a Jusqu'à 500 000 dollars, dont 250 000 dollars d'espèces.
+
+?? [6.8] Le contrôle des ententes et des abus de position dominante entre établissements financiers relève :
+a) du droit de la concurrence et de l'Autorité de la concurrence
+b) du médiateur de l'AMF
+c) de Tracfin
+=a C'est l'un des volets de l'environnement général de protection des clients.

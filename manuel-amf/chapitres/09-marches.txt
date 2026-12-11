@@ -214,6 +214,39 @@ i> EUR/USD comptant = 1,10 ; taux d'intérêt à un an : 4 % sur le dollar, 2 % 
 Cours à terme à un an ≈ 1,10 × 1,04 / 1,02 = **1,1216**.
 L'euro, dont le taux est le plus faible, cote en **report** contre le dollar : à terme, il « vaut » plus de dollars. Un exportateur qui recevra des dollars dans un an peut vendre ces dollars à terme aujourd'hui pour fixer son cours et éliminer son risque de change.
 
+## 10. Compléments du programme officiel
+
+### Les marchés de matières premières
+
+Les **dérivés sur matières premières** (énergie, métaux, produits agricoles) sont encadrés par MIF 2 pour limiter la spéculation excessive et les abus : l'autorité compétente (l'AMF en France, pour les contrats négociés sur Euronext comme le blé ou le colza) fixe des **limites de position**, c'est-à-dire la taille maximale de la position nette qu'une personne peut détenir sur un contrat. Depuis la révision de 2021, ces limites ne s'appliquent plus qu'aux dérivés sur **produits agricoles** et aux contrats **critiques ou significatifs**. Les positions importantes font l'objet de **déclarations** régulières aux autorités.
+
+### L'identifiant d'entité juridique (LEI)
+
+d> Le **LEI** (*Legal Entity Identifier*) est un code unique et mondial de **20 caractères** (norme ISO 17442) qui identifie une entité juridique intervenant sur les marchés financiers (société, fonds, banque…). En France, il est attribué notamment par l'**INSEE**.
+
+Les prestataires doivent connaître le LEI de leurs clients **personnes morales** avant d'exécuter des ordres soumis à la déclaration des transactions : c'est la règle « **pas de LEI, pas de transaction** » (*no LEI, no trade*). Les personnes physiques sont identifiées par un identifiant national.
+
+### Le libre accès aux infrastructures
+
+MiFIR impose un **accès ouvert et non discriminatoire** entre les plateformes de négociation, les chambres de compensation et les fournisseurs d'indices de référence : une plateforme peut demander à faire compenser ses transactions par une CCP de son choix, et inversement, sauf si cet accès menace le bon fonctionnement des marchés. Ce principe favorise la concurrence entre infrastructures.
+
+### Les sources de données de marché
+
+| Source | Contenu |
+|---|---|
+| **Flux boursiers** | Cours, volumes, carnets d'ordres diffusés en temps réel par les plateformes et des fournisseurs de données (agences d'information financière) |
+| **Données financières** | Comptes des sociétés, communiqués, documents d'enregistrement universels |
+| **Statistiques économiques** | Instituts statistiques (INSEE, Eurostat), banques centrales |
+| **Agences de notation** | Notes de crédit (et notations ESG) |
+
+Les **prestataires de services de communication de données** (PSCD), agréés et supervisés (par l'ESMA pour la plupart), assurent la qualité de l'information de marché :
+
+| PSCD | Rôle |
+|---|---|
+| **APA** (dispositif de publication agréé) | Publie les transactions conclues hors plateforme, pour le compte des prestataires (transparence post-négociation) |
+| **ARM** (mécanisme de déclaration agréé) | Transmet aux autorités les **déclarations de transactions** pour le compte des prestataires |
+| **CTP** (fournisseur de système consolidé de publication) | Rassemble les données de toutes les plateformes en un **flux consolidé** (*consolidated tape*) |
+
 ## L'essentiel
 
 > - **Primaire** = émission (l'émetteur lève des fonds) ; **secondaire** = échange entre investisseurs (liquidité).
@@ -440,3 +473,33 @@ a) en report contre le dollar
 b) en déport contre le dollar
 c) au même cours qu'au comptant
 =a La devise dont le taux est le plus faible cote en report.
+
+?? [9.1] Les limites de position sur les dérivés de matières premières visent à :
+a) plafonner la taille des positions qu'une personne peut détenir sur un contrat, pour prévenir les abus et la spéculation excessive
+b) fixer le prix des matières premières
+c) interdire toute négociation sur le blé
+=a Depuis 2021, elles concernent surtout les dérivés agricoles et les contrats critiques ou significatifs.
+
+?? [9.3] Le LEI est :
+a) un identifiant unique et mondial de 20 caractères attribué aux entités juridiques intervenant sur les marchés
+b) un indice boursier européen
+c) un type d'ordre de bourse
+=a Sans LEI, un prestataire ne peut pas exécuter les ordres d'une personne morale soumis à déclaration.
+
+?? [9.4] Le principe de libre accès aux infrastructures de marché prévu par MiFIR permet notamment :
+a) à une plateforme de négociation de demander l'accès à une chambre de compensation de son choix, de façon non discriminatoire
+b) à tout particulier de devenir membre d'une chambre de compensation
+c) de supprimer les règles d'admission sur les marchés
+=a Il favorise la concurrence entre infrastructures.
+
+?? [9.5] Un dispositif de publication agréé (APA) :
+a) publie les transactions conclues hors plateforme pour le compte des prestataires
+b) compense les transactions
+c) note les émetteurs
+=a L'ARM transmet, lui, les déclarations de transactions aux autorités.
+
+?? [9.5] Le fournisseur de système consolidé de publication (CTP) :
+a) rassemble en un flux unique les données de transactions de toutes les plateformes
+b) conserve les titres des clients
+c) agrée les marchés réglementés
+=a C'est l'un des prestataires de services de communication de données.

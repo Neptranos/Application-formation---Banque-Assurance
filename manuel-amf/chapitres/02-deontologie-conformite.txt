@@ -236,6 +236,32 @@ Les règles à connaître :
 
 Depuis MIF 2, la **recherche** fournie aux gérants doit être payée **séparément** de l'exécution des ordres (*unbundling*), pour éviter qu'elle ne soit un avantage déguisé. Pour relancer la recherche sur les petites et moyennes valeurs, le **Listing Act** (2024) permet de nouveau de payer recherche et exécution **ensemble**, à condition d'avoir une politique en ce sens et d'en informer les clients.
 
+## 10. La gouvernance et la bonne conduite des émetteurs
+
+Le paragraphe 2.2 du programme vise aussi la **gouvernance**, la **rémunération** et la **bonne conduite des émetteurs** (les sociétés cotées) :
+
+- **gouvernance** : conseil d'administration (ou de surveillance) comprenant des administrateurs **indépendants**, comités spécialisés (**audit**, **rémunérations**, nominations), dissociation possible des fonctions de président et de directeur général, **parité** (au moins 40 % de chaque sexe au conseil des grandes sociétés) ; les sociétés cotées se réfèrent à un **code de gouvernement d'entreprise** (AFEP-MEDEF, Middlenext) selon le principe « **appliquer ou expliquer** » ;
+- **rémunération** des dirigeants : vote des actionnaires sur la **politique de rémunération** (vote *ex ante*) et sur les **rémunérations versées** (vote *ex post*), dit *say on pay* ; transparence sur leurs composantes ; intégration de critères extra-financiers ;
+- **bonne conduite** : publication rapide et sincère de l'information privilégiée, égalité d'information des actionnaires, prévention des abus de marché par les dirigeants (fenêtres négatives, déclarations des opérations : thème 4), gestion des conflits d'intérêts (conventions réglementées soumises à l'assemblée).
+
+## 11. Réclamations et médiation : les principes
+
+Le paragraphe 2.3 du programme porte sur le **traitement des réclamations** et la **médiation** (détails pratiques au thème 6) :
+
+| Principe de la médiation de la consommation | Contenu |
+|---|---|
+| **Droit du consommateur** | Tout consommateur a le droit de recourir **gratuitement** à un médiateur pour le règlement amiable d'un litige avec un professionnel ; le professionnel doit lui communiquer les coordonnées du médiateur compétent |
+| **Préalable** | Le consommateur doit d'abord avoir tenté de résoudre le litige par une **réclamation écrite** auprès du professionnel |
+| **Indépendance** | Le médiateur est indépendant, impartial, soumis à une obligation de confidentialité ; les médiateurs sont **référencés** par une commission d'évaluation et de contrôle de la médiation de la consommation |
+| **Délai** | Avis en principe dans les **90 jours** de la saisine complète |
+| **Portée** | L'avis ne s'impose pas : chaque partie reste libre de saisir la justice ; la médiation **suspend la prescription** |
+
+| Médiateur | Compétence |
+|---|---|
+| **Médiateur de l'AMF** (médiateur public) | Placements financiers, services d'investissement, épargne salariale, CIF |
+| **Médiateur bancaire** (de l'établissement ou de la Fédération bancaire française) | Comptes, crédits, moyens de paiement, épargne bancaire |
+| **Médiateur de l'assurance** | Contrats d'assurance, dont l'assurance-vie |
+
 ## L'essentiel
 
 > - Principe : agir de manière **honnête, loyale et professionnelle**, au mieux des **intérêts du client** (L. 533-11 CMF).
@@ -419,3 +445,27 @@ a) peut vendre pour son compte un titre sur lequel il maintient une recommandati
 b) ne peut pas réaliser de transaction personnelle contraire à ses recommandations en cours
 c) peut accepter un cadeau de l'émetteur en échange d'une recommandation favorable
 =b Il ne peut pas non plus promettre une recommandation favorable.
+
+?? [2.2] Le principe « appliquer ou expliquer » signifie qu'une société cotée :
+a) applique les recommandations du code de gouvernement d'entreprise auquel elle se réfère, ou explique pourquoi elle s'en écarte
+b) applique toutes les lois ou s'expose à une radiation
+c) explique ses résultats chaque trimestre
+=a Les codes de référence sont notamment le code AFEP-MEDEF et le code Middlenext.
+
+?? [2.2] Dans une société cotée, le vote des actionnaires sur la rémunération des dirigeants (say on pay) porte :
+a) sur la politique de rémunération et sur les rémunérations effectivement versées
+b) uniquement sur le salaire des salariés
+c) uniquement sur les dividendes
+=a On parle de votes ex ante et ex post.
+
+?? [2.3] Avant de saisir un médiateur de la consommation, le client doit en principe :
+a) avoir adressé une réclamation écrite au professionnel
+b) avoir saisi un tribunal
+c) avoir obtenu l'accord de l'AMF
+=a La médiation intervient après l'échec de la réclamation.
+
+?? [2.3] Le recours à un médiateur de la consommation est, pour le consommateur :
+a) gratuit
+b) facturé selon le montant du litige
+c) réservé aux litiges de plus de 10 000 €
+=a Le professionnel doit lui communiquer les coordonnées du médiateur compétent.

@@ -369,6 +369,60 @@ i> Un client détient dans la même banque, qui fait faillite : un compte couran
 - Titres : **70 000 €** au maximum.
 Total : 192 950 €. La perte non couverte est de 20 000 € sur les dépôts et 80 000 € sur les titres.
 
+## 10. Compléments du programme officiel
+
+### Le processus législatif européen et le trilogue
+
+La Commission européenne a l'**initiative** : elle propose les règlements et directives. Le **Parlement européen** et le **Conseil de l'Union européenne** (les ministres des États membres) les **adoptent** ensemble, selon la procédure législative ordinaire. En pratique, chacune des deux institutions arrête sa position, puis des **trilogues** — réunions informelles entre représentants du Parlement, du Conseil et de la Commission — permettent de trouver un compromis, qui est ensuite formellement adopté par le Parlement et le Conseil.
+
+i> La révision de SFDR (« SFDR 2.0 ») : proposition de la Commission en novembre 2025, positions du Conseil et du Parlement en 2026, accord provisoire en trilogue le 19 novembre 2026, adoption formelle ensuite (thème 8).
+
+### Le marché unique, l'union bancaire et l'équivalence
+
+- Le **marché unique des services financiers** repose sur la libre circulation des capitaux et des services : un prestataire agréé dans un État membre peut servir des clients dans toute l'Union grâce au **passeport** (section 7).
+- L'**union bancaire** comporte trois piliers : le **mécanisme de surveillance unique** (MSU, BCE), le **mécanisme de résolution unique** (MRU, Conseil de résolution unique) et un **système de garantie des dépôts** (SGD) harmonisé ; le projet de garantie des dépôts européenne commune (EDIS) n'a pas encore abouti : les fonds de garantie restent nationaux (en France, le FGDR).
+- Les acteurs établis **hors de l'Union** n'ont pas de passeport. Lorsque la Commission reconnaît que la réglementation et la supervision d'un pays tiers sont **équivalentes** à celles de l'Union (**décision d'équivalence**), certains acteurs de ce pays peuvent accéder au marché européen dans des conditions simplifiées (chambres de compensation, plateformes, certains services aux clients professionnels). Ces décisions peuvent être retirées.
+
+### Les institutions consultatives françaises
+
+| Institution | Rôle |
+|---|---|
+| **CCLRF** (Comité consultatif de la législation et de la réglementation financières) | Donne un **avis** sur les projets de textes (lois, ordonnances, décrets, règlements européens) concernant le secteur bancaire, financier et de l'assurance, à l'exception de ceux relevant de l'AMF |
+| **CCSF** (Comité consultatif du secteur financier) | Lieu de **concertation** entre les établissements financiers et les représentants de leurs clientèles (associations de consommateurs, salariés) sur les relations avec la clientèle |
+
+### Les indicateurs économiques et le rôle des marchés
+
+| Indicateur | Ce qu'il mesure | Lien avec les marchés |
+|---|---|---|
+| **PIB** (produit intérieur brut) et **croissance** | Richesse produite dans un pays et sa variation | Une croissance forte soutient les bénéfices des entreprises et les actions |
+| **Inflation** | Hausse générale des prix (indice des prix à la consommation) | Une inflation élevée pousse les banques centrales à relever leurs taux, ce qui pèse sur les obligations et souvent sur les actions |
+| **Taux directeurs** | Taux de la banque centrale | Ils orientent tous les taux d'intérêt de l'économie |
+| **Taux de change** | Prix d'une devise dans une autre | Ils affectent la compétitivité des exportateurs et la valeur des placements étrangers |
+| **Chômage**, **déficit et dette publics**, **balance commerciale** | Santé de l'économie et des finances publiques | Ils influencent la confiance des investisseurs et le coût de la dette des États |
+
+Les marchés financiers **financent** l'économie, assurent la **liquidité** des placements, **révèlent les prix** et permettent de **gérer les risques**. Leurs **fluctuations** reflètent les anticipations sur la croissance, l'inflation, les taux et les résultats des entreprises, mais aussi des facteurs de confiance (crises, événements géopolitiques, comportements moutonniers).
+
+d> La régulation **microprudentielle** veille à la solidité de **chaque** établissement (fonds propres, liquidité) ; la régulation **macroprudentielle** vise la stabilité du **système financier dans son ensemble** et la prévention du **risque systémique** (contagion des défaillances, bulles de crédit, interconnexions).
+
+### Les marchés internationaux de capitaux et les marchés émergents
+
+Les capitaux circulent librement entre les grandes places (New York, Londres, Tokyo, Paris, Francfort…). Investir à l'étranger permet de **diversifier**, mais expose à des risques supplémentaires : **risque de change**, risque **politique** et juridique, différences de **réglementation** et de **fiscalité**.
+
+Les **marchés émergents** (Chine, Inde, Brésil, pays d'Asie et d'Amérique latine…) offrent un potentiel de croissance plus élevé, mais présentent des risques accrus : **volatilité** forte, **liquidité** plus faible, risque **de change** et de **contrôle des capitaux**, instabilité **politique**, gouvernance d'entreprise et protection des actionnaires minoritaires parfois moins solides, sensibilité aux **taux américains** et au **dollar** (sorties de capitaux quand les taux américains montent).
+
+### Le cadre juridique des services d'investissement : compléments
+
+- **Agrément des produits** : les OPC de droit français sont agréés (ou déclarés) par l'AMF ; les offres au public de titres nécessitent un prospectus approuvé ; certains produits (offres de biens divers, crypto-actifs) ont un régime propre (thème 7).
+- **Fonctions réglementées** : certaines fonctions exigent une vérification des connaissances (vendeur, gérant, négociateur, responsable de la compensation et du post-marché, analyste) ou une carte professionnelle (RCSI, RCCI) ; les **dirigeants effectifs** sont soumis à des conditions d'honorabilité et de compétence.
+- **Responsabilité civile des établissements** : un prestataire qui manque à son **devoir d'information**, de **mise en garde** ou de **conseil** peut être condamné par le juge civil à indemniser son client (le préjudice est souvent apprécié comme une **perte de chance** de ne pas avoir investi) ; les CIF, intermédiaires en assurance et IOBSP doivent souscrire une **assurance de responsabilité civile professionnelle**.
+- **Typologie des sanctions** : **administratives** (AMF, ACPR : avertissement, blâme, interdiction, sanction pécuniaire), **pénales** (tribunal correctionnel : emprisonnement, amende, pour les délits boursiers, le blanchiment, l'exercice illégal…), **disciplinaires** (employeur, associations de CIF) et **civiles** (dommages et intérêts).
+
+### Le cumul des statuts d'intermédiaire
+
+Un même professionnel peut cumuler plusieurs statuts, chacun avec ses propres règles : **CIF**, **intermédiaire en assurance** (courtier, agent), **IOBSP** (intermédiaire en opérations de banque et services de paiement), **agent immobilier** (carte professionnelle délivrée par la chambre de commerce et d'industrie). C'est le cas fréquent des **conseillers en gestion de patrimoine**. Les trois premiers statuts sont immatriculés à l'**ORIAS** ; pour chaque prestation, le professionnel indique au client à quel titre il intervient.
+
+Le CIF exerce à titre habituel le **conseil en investissement**, le **conseil sur la fourniture de services d'investissement**, le conseil en opérations de haut de bilan et, s'il le souhaite, le **conseil portant sur des biens divers** (thème 7).
+
 ## L'essentiel
 
 > - Régulation **prudentielle** (solidité : ACPR, BCE) ≠ régulation **de marché et de bonne conduite** (AMF).
@@ -649,3 +703,69 @@ a) peut être poursuivie à la fois par l'AMF et au pénal pour les mêmes faits
 b) ne peut plus être poursuivie à la fois par l'AMF et par le parquet pour les mêmes faits
 c) ne peut être poursuivie que par l'AMF
 =b L'AMF et le PNF se concertent pour choisir une seule voie.
+
+?? [1.2.1] Dans la procédure législative européenne, le trilogue est :
+a) une négociation informelle entre le Parlement européen, le Conseil et la Commission pour trouver un compromis sur un texte
+b) le vote final des citoyens européens
+c) la procédure d'agrément des banques par la BCE
+=a Le compromis est ensuite formellement adopté par le Parlement et le Conseil.
+
+?? [1.2.1] Une décision d'équivalence de la Commission européenne permet :
+a) à certains acteurs d'un pays tiers dont la réglementation est jugée équivalente d'accéder au marché européen dans des conditions simplifiées
+b) à une banque européenne d'échapper à toute supervision
+c) d'harmoniser les impôts des États membres
+=a Les acteurs des pays tiers n'ont pas de passeport européen.
+
+?? [1.2.1] L'union bancaire repose sur :
+a) le mécanisme de surveillance unique, le mécanisme de résolution unique et un système de garantie des dépôts
+b) la seule ESMA
+c) le Pacte de stabilité et de croissance
+=a La garantie des dépôts européenne commune n'a pas encore abouti.
+
+?? [1.1] Le Comité consultatif de la législation et de la réglementation financières (CCLRF) :
+a) donne un avis sur les projets de textes concernant le secteur bancaire, financier et de l'assurance
+b) sanctionne les banques
+c) agrée les sociétés de gestion
+=a Le CCSF est, lui, un lieu de concertation avec les représentants des clientèles.
+
+?? [1.5.1] Une forte hausse de l'inflation conduit en général la banque centrale à :
+a) relever ses taux directeurs
+b) baisser ses taux directeurs
+c) supprimer les réserves obligatoires
+=a Ce qui pèse sur le prix des obligations.
+
+?? [1.5.1] La régulation macroprudentielle vise :
+a) la stabilité du système financier dans son ensemble et la prévention du risque systémique
+b) la solidité de chaque établissement pris isolément
+c) la protection individuelle de chaque client
+=a La régulation microprudentielle porte sur chaque établissement.
+
+?? [1.5.2] Parmi ces risques, lequel est particulièrement marqué sur les marchés émergents ?
+a) une volatilité et un risque politique plus élevés
+b) l'absence de tout risque de change
+c) une liquidité toujours supérieure à celle des marchés développés
+=a Ils offrent un potentiel de croissance en contrepartie de risques accrus.
+
+?? [1.5.2] Une hausse des taux d'intérêt américains a souvent pour effet, sur les marchés émergents :
+a) des sorties de capitaux et une baisse de leurs devises
+b) un afflux massif de capitaux
+c) aucun effet
+=a Les capitaux se tournent vers les placements en dollars mieux rémunérés.
+
+?? [1.8] Un prestataire qui a manqué à son devoir de conseil peut être condamné par le juge civil à indemniser son client, le préjudice étant souvent apprécié comme :
+a) une perte de chance
+b) une amende pénale
+c) un avertissement
+=a C'est la responsabilité civile, distincte des sanctions administratives et pénales.
+
+?? [1.8] Un blâme prononcé par la Commission des sanctions de l'AMF est une sanction :
+a) administrative
+b) pénale
+c) civile
+=a Les sanctions pénales sont prononcées par le juge pénal.
+
+?? [1.3] Un conseiller en gestion de patrimoine qui exerce à la fois comme CIF et comme courtier en assurance :
+a) cumule deux statuts, chacun avec ses propres règles, et indique au client à quel titre il intervient
+b) n'a besoin d'aucune immatriculation
+c) doit choisir un seul statut
+=a Les deux statuts sont immatriculés à l'ORIAS.

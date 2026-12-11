@@ -341,6 +341,58 @@ MiCA prévoit aussi un **régime d'abus de marché** propre aux crypto-actifs (o
 
 > Le couple **rendement / risque** est indissociable : aucun placement n'offre durablement un rendement élevé sans risque élevé. Un rendement promis très supérieur à celui du marché, « sans risque », est le signal d'alerte classique d'une **escroquerie**.
 
+## 9. Compléments du programme officiel
+
+### Le risque opérationnel
+
+Le **risque opérationnel** est le risque de pertes dues à des **défaillances** de procédures, de personnes ou de systèmes, ou à des événements extérieurs. Pour l'investisseur, il prend notamment la forme :
+
+- d'incidents de **règlement-livraison** (titres non livrés, paiements bloqués : thème 10) ;
+- d'erreurs de calcul de la **valeur liquidative** d'un fonds ;
+- de risques **informatiques** : indisponibilité des systèmes d'information (impossibilité de passer un ordre), cyberattaques (règlement DORA, thème 2) ;
+- de **fraudes**, dont la **cybercriminalité** : faux conseillers, usurpation de l'identité de professionnels autorisés, sites frauduleux de placements, piratage de comptes.
+
+### Les biens divers et placements atypiques
+
+d> Un **intermédiaire en biens divers** propose au public d'acquérir des **droits sur des biens** (vins, œuvres d'art, objets de collection, cheptel, forêts hors fonds, terres rares, diamants, places de parking…) avec la promesse d'un **rendement financier direct ou indirect** ou d'un effet économique similaire, ou dont l'intermédiaire assure la **gestion** pour le compte de l'acquéreur. Ces offres ne sont pas des instruments financiers mais relèvent d'un régime de protection spécifique (articles L. 551-1 et suivants du CMF, renforcé par la loi Sapin 2 de 2016).
+
+| Obligation | Contenu |
+|---|---|
+| **Enregistrement** | L'intermédiaire doit être **enregistré auprès de l'AMF** |
+| **Document d'information** | Avant toute communication promotionnelle ou démarchage, un **document d'information** (caractéristiques de l'offre, risques, frais, modalités de revente) est déposé auprès de l'AMF, qui l'**enregistre** après examen ; il est remis aux investisseurs |
+| **Comptes** | Les comptes de l'intermédiaire sont certifiés et publiés |
+| **Interdictions** | Publicité et démarchage interdits sans document enregistré |
+
+!> L'enregistrement par l'AMF n'est **ni un agrément** de l'intermédiaire **ni une garantie** de la qualité de l'investissement. Les placements atypiques présentent des risques spécifiques : **valorisation** incertaine (absence de marché organisé), **liquidité** très faible (revente difficile), **dépendance** à l'égard de l'intermédiaire (gestion, conservation des biens), risque d'**escroquerie**. L'AMF publie des **listes noires** de sites proposant ces offres sans autorisation.
+
+### Les produits structurés à indice « à décrément »
+
+De nombreux produits structurés sont indexés non pas sur un indice classique, mais sur un **indice à décrément** : un indice **dividendes réinvestis** duquel on retranche chaque année un **dividende forfaitaire** fixe (par exemple 50 points d'indice ou 5 % par an).
+
+- Avantage pour l'émetteur : la volatilité et les dividendes futurs étant mieux maîtrisés, il peut proposer une formule plus attractive en apparence (coupon plus élevé, barrière plus basse).
+- Risque pour l'investisseur : si les dividendes réellement versés sont **inférieurs** au décrément, l'indice à décrément **sous-performe** l'indice dividendes réinvestis ; en cas de marché baissier, le prélèvement d'un montant fixe en **points** pèse proportionnellement de plus en plus lourd. Le risque de franchir la barrière de protection augmente.
+
+!> L'AMF demande que le recours à un indice à décrément soit clairement expliqué et que ses risques soient présentés de façon équilibrée : un client peut croire suivre le CAC 40 alors qu'il est exposé à un indice qui peut s'en écarter durablement.
+
+### Les autres placements
+
+| Placement | Caractéristiques |
+|---|---|
+| **Assurance-vie** | **Contrat d'assurance** (et non instrument financier) : fonds en euros (capital garanti par l'assureur, net de frais) et/ou unités de compte (OPC, titres, SCPI… sans garantie) ; fiscalité et transmission spécifiques (thème 12) ; contrôlée par l'ACPR |
+| **Compte à terme** | **Dépôt** bloqué pour une durée déterminée, à taux fixe ou progressif ; retrait anticipé possible avec pénalités ; garanti par le FGDR (100 000 €) |
+| **Produits de bilan** | Produits émis par la banque elle-même et inscrits à son bilan (comptes à terme, certificats de dépôt, titres de créance émis par la banque) : le client est exposé au **risque de crédit de la banque** |
+| **Titres hybrides** | Titres présentant à la fois des caractéristiques d'obligation et d'action : obligations subordonnées perpétuelles, obligations convertibles ou contingentes (CoCo), titres participatifs |
+| **Parts sociales** des banques coopératives et mutualistes | Titres de capital d'une banque coopérative (Crédit Agricole, Banque Populaire, Caisse d'Épargne, Crédit Mutuel) : le sociétaire vote en assemblée selon le principe « **une personne, une voix** », perçoit un intérêt annuel plafonné, et ne peut revendre ses parts qu'à la banque, à leur **valeur nominale**, sous réserve de son accord ; elles ne sont **pas garanties** par le FGDR |
+| **Parts ou actions d'organismes de titrisation** | Titres adossés à des portefeuilles de créances (thème 7, section 6), en général réservés aux investisseurs avertis |
+
+### Les dérivés : sous-jacents
+
+Les produits dérivés portent sur des **actions**, des **indices**, des **taux d'intérêt**, des **devises**, du **crédit** (CDS), des **matières premières** (pétrole, métaux, produits agricoles) et désormais des **crypto-actifs** (futures sur bitcoin cotés notamment aux États-Unis). Les dérivés sur matières premières font l'objet de **limites de position** (thème 9).
+
+### Les offres de jetons (ICO) : du visa AMF à MiCA
+
+Une **ICO** (*initial coin offering*) est une levée de fonds par émission de **jetons** sur une blockchain : c'est le **marché primaire** des crypto-actifs. La loi PACTE de 2019 avait créé en France un **visa optionnel** de l'AMF pour les offres au public de jetons. Ce régime national a été remplacé par **MiCA** : toute offre au public d'un crypto-actif (hors EMT et ART, soumis à des règles propres) suppose désormais un **livre blanc** notifié à l'autorité compétente. Le **marché secondaire** est assuré par les plateformes de négociation exploitées par des **PSCA** (anciennement les PSAN), et la **commercialisation** est encadrée (publicité réservée aux acteurs autorisés, règles de bonne conduite des PSCA).
+
 ## L'essentiel
 
 > - Instruments financiers (L. 211-1) = **titres financiers** (actions, obligations, TCN, parts d'OPC) + **contrats financiers** (dérivés). Pas les effets de commerce, bons de caisse, dépôts, assurance-vie, crypto-actifs MiCA.
@@ -658,3 +710,69 @@ a) la perte sur un mois ne dépassera pas 10 000 € dans 99 % des cas
 b) le gain sur un mois atteindra 10 000 € dans 99 % des cas
 c) la perte maximale possible est de 10 000 €
 =a Dans 1 % des cas, la perte peut être supérieure.
+
+?? [7.1] Un site frauduleux usurpant l'identité d'un prestataire autorisé pour collecter l'épargne de particuliers illustre :
+a) un risque opérationnel de fraude et de cybercriminalité
+b) un risque de taux
+c) un risque de change
+=a Le risque opérationnel inclut aussi les incidents de règlement-livraison et les pannes informatiques.
+
+?? [7.9] Un intermédiaire qui propose au public d'investir dans des bouteilles de grands vins avec une promesse de rendement :
+a) relève du régime des intermédiaires en biens divers et doit être enregistré auprès de l'AMF avec un document d'information
+b) n'est soumis à aucune règle
+c) doit être agréé comme société de gestion
+=a Le document d'information doit être enregistré avant toute publicité ou démarchage.
+
+?? [7.9] L'enregistrement par l'AMF du document d'information d'une offre de biens divers :
+a) n'est ni un agrément de l'intermédiaire ni une garantie de la qualité de l'investissement
+b) garantit le rendement promis
+c) vaut agrément de prestataire de services d'investissement
+=a L'AMF vérifie la cohérence et la compréhensibilité de l'information.
+
+?? [7.1] Parmi ces risques, lequel est caractéristique des placements atypiques (objets de collection, diamants…) ?
+a) une liquidité très faible et une valorisation incertaine
+b) une garantie du FGDR
+c) une cotation en continu
+=a Il n'existe en général pas de marché organisé pour les revendre.
+
+?? [7.5] Un indice « à décrément » est :
+a) un indice dividendes réinvestis duquel on retranche chaque année un dividende forfaitaire fixe
+b) un indice de prix classique comme le CAC 40
+c) un indice d'obligations d'État
+=a Si les dividendes réels sont inférieurs au décrément, il sous-performe l'indice dividendes réinvestis.
+
+?? [7.5] Pour un produit structuré indexé sur un indice à décrément exprimé en points, un marché baissier :
+a) alourdit proportionnellement le poids du décrément et augmente le risque de franchir la barrière
+b) supprime le décrément
+c) garantit le capital
+=a Un montant fixe en points représente un pourcentage croissant d'un indice qui baisse.
+
+?? [7.6] Les parts sociales d'une banque coopérative :
+a) confèrent un droit de vote selon le principe « une personne, une voix » et ne sont remboursables qu'à leur valeur nominale
+b) sont cotées en bourse et garanties par le FGDR
+c) sont des dépôts à vue
+=a Leur remboursement suppose l'accord de la banque et elles ne sont pas garanties.
+
+?? [7.6] Un compte à terme est :
+a) un dépôt bloqué pour une durée déterminée, garanti par le FGDR dans la limite de 100 000 €
+b) un instrument financier coté
+c) une part de fonds monétaire
+=a Un retrait anticipé est en général possible moyennant des pénalités.
+
+?? [7.6] Un client qui souscrit un titre de créance émis par sa propre banque (produit de bilan) est exposé notamment :
+a) au risque de crédit de la banque
+b) à aucun risque
+c) au seul risque de change
+=a Ce titre n'est pas couvert par la garantie des dépôts.
+
+?? [7.10] La levée de fonds par émission de jetons sur une blockchain, appelée ICO, correspond :
+a) au marché primaire des crypto-actifs
+b) au marché secondaire des crypto-actifs
+c) à une introduction en bourse sur Euronext
+=a Elle suppose désormais un livre blanc au titre de MiCA.
+
+?? [7.10] Le visa optionnel de l'AMF pour les offres au public de jetons, créé par la loi PACTE :
+a) a été remplacé par le régime européen MiCA
+b) est obligatoire depuis 2024
+c) s'applique aux actions cotées
+=a MiCA impose la notification d'un livre blanc.

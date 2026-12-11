@@ -204,6 +204,17 @@ Ces déclarations relèvent de la **transparence** des marchés (code de commerc
 
 i> Un fonds détient 9,2 % du capital d'une société cotée sur Euronext Paris. Le lundi, il achète 1,1 % supplémentaire : il détient 10,3 %. Il franchit le seuil de 10 % : il doit le déclarer à la société et à l'AMF avant la clôture du jeudi (4e jour de négociation), et préciser ses intentions pour les six mois à venir.
 
+## 10. D'autres pratiques interdites : late trading et market timing
+
+Le programme cite, parmi les exemples de pratiques interdites, le **front running** (thème 2), le **late trading** et le **market timing**, deux abus propres aux **OPC** :
+
+| Pratique | Description | Parade |
+|---|---|---|
+| **Late trading** | Passer ou accepter un ordre de souscription ou de rachat **après l'heure limite** de centralisation (*cut-off*), tout en le faisant exécuter sur la valeur liquidative du jour, alors que des informations nouvelles (clôture des marchés étrangers, nouvelles économiques) permettent de connaître son évolution probable | Respect strict de l'heure limite, horodatage et contrôle des ordres par le centralisateur et le dépositaire |
+| **Market timing** | Réaliser des **allers-retours rapides** sur un OPC pour profiter de décalages entre la valeur liquidative et la valeur réelle des actifs (par exemple des actions asiatiques valorisées à des cours de clôture anciens) ; cette pratique dilue la performance des autres porteurs | Exécution **à cours inconnu**, droits d'entrée ou de sortie acquis au fonds, *swing pricing*, surveillance des opérations fréquentes |
+
+!> Le late trading est **toujours** interdit, car il viole la règle de l'heure limite et du cours inconnu. Le market timing est une pratique abusive que les sociétés de gestion doivent prévenir et détecter, car elle lèse les porteurs de long terme.
+
 ## L'essentiel
 
 > - **MAR** (règlement, 3 juillet 2016) : marchés réglementés, SMN, SON et instruments liés, **même hors marché** ; aussi indices de référence et quotas d'émission.
@@ -380,3 +391,15 @@ a) la nullité des achats
 b) la privation des droits de vote excédant la fraction non déclarée pendant deux ans
 c) la radiation de la société de la cote
 =b L'AMF peut aussi prononcer des sanctions.
+
+?? [4] Accepter l'ordre de souscription d'un client après l'heure limite de centralisation, tout en l'exécutant sur la valeur liquidative du jour, constitue :
+a) du late trading
+b) une pratique de marché admise
+c) une opération de stabilisation
+=a Cette pratique est interdite.
+
+?? [4] Les allers-retours rapides sur un OPC visant à profiter de décalages entre sa valeur liquidative et la valeur réelle de ses actifs constituent :
+a) du market timing
+b) un contrat de liquidité
+c) une gestion indicielle
+=a L'exécution à cours inconnu et les droits acquis au fonds permettent de le décourager.

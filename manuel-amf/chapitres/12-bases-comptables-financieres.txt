@@ -212,6 +212,12 @@ c> Pourquoi ces régimes ? Pour éviter qu'un même bénéfice soit imposé plus
 
 La **taxe sur les transactions financières** (TTF) frappe les **achats** d'actions de sociétés françaises dont la capitalisation dépasse **1 milliard d'euros** ; son taux a été porté de 0,3 % à **0,4 %** au 1er avril 2025.
 
+### La fiscalité des placements des entreprises
+
+Les entreprises soumises à l'**impôt sur les sociétés** placent leur trésorerie (comptes à terme, titres de créances négociables, OPC monétaires ou obligataires, obligations) ; les revenus de ces placements sont intégrés au **résultat imposable** à l'IS, au taux de droit commun.
+
+Particularité à connaître pour les **parts d'OPC** détenues par une entreprise soumise à l'IS : sauf exceptions (notamment les OPC investis majoritairement en actions), l'**écart de valeur liquidative** constaté en fin d'exercice est imposé **chaque année**, même sans cession (article 209-0 A du CGI), pour éviter qu'une entreprise ne diffère indéfiniment son imposition en logeant sa trésorerie dans un fonds de capitalisation. Les dividendes reçus de participations bénéficient, sous conditions, du **régime mère-fille** (section précédente).
+
 ## 8. La fiscalité des placements des particuliers
 
 ### L'impôt sur le revenu : le barème progressif
@@ -529,3 +535,15 @@ a) l'ensemble du patrimoine, y compris les actions
 b) le seul patrimoine immobilier net, au-delà de 1,3 million d'euros
 c) les seuls comptes bancaires
 =b Les placements financiers non immobiliers n'y sont pas soumis.
+
+?? [12.4] Une entreprise soumise à l'IS qui détient des parts d'un OPC monétaire de capitalisation est en principe imposée :
+a) chaque année sur l'écart de valeur liquidative constaté, même sans cession
+b) uniquement lors de la cession des parts
+c) jamais
+=a C'est le régime de l'article 209-0 A du CGI, qui comporte des exceptions pour les OPC investis majoritairement en actions.
+
+?? [12.2] Le document d'enregistrement universel (ancien « document de référence ») d'une société cotée :
+a) présente de façon complète son activité, ses comptes, ses risques et sa gouvernance, et peut tenir lieu de rapport financier annuel
+b) est un document obligatoire pour toutes les PME
+c) remplace le prospectus pour toutes les opérations sans autre document
+=a Il facilite et accélère les approbations de prospectus.

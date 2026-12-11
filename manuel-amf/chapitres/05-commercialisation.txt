@@ -233,6 +233,18 @@ Le CIF peut exercer un **conseil indépendant** (rémunéré par ses honoraires,
 | **Plateformes de financement participatif** (PSFP) | Règlement européen 2020/1503 : test de connaissances et simulation de capacité à supporter des pertes pour les investisseurs non avertis, **délai de réflexion de 4 jours**, avertissement renforcé (voir thème 11) |
 | **Crypto-actifs** | Règlement MiCA : prestataires agréés (PSCA), règles de bonne conduite, livre blanc (voir thème 7) |
 
+## 10. Les pouvoirs d'intervention sur les produits
+
+Le règlement **MiFIR** (articles 40 et 42) et le règlement **PRIIPs** donnent aux autorités des **pouvoirs d'intervention sur les produits** :
+
+| Autorité | Pouvoir |
+|---|---|
+| **AMF** (autorité nationale) | Interdire ou restreindre, en France, la commercialisation, la distribution ou la vente de certains instruments financiers, ou certains types d'activités, s'ils suscitent des préoccupations importantes pour la protection des investisseurs ou l'intégrité des marchés ; les mesures peuvent être permanentes |
+| **ESMA** | Mêmes pouvoirs au niveau de l'**Union**, à titre **temporaire** (trois mois renouvelables), lorsque les autorités nationales n'ont pas agi ou insuffisamment |
+| **EIOPA** et autorités nationales des assurances | Pouvoirs équivalents pour les produits d'investissement fondés sur l'assurance |
+
+i> En 2018, l'ESMA a interdit temporairement la commercialisation des **options binaires** auprès des clients non professionnels et restreint celle des **CFD** ; l'AMF a ensuite pris des mesures nationales permanentes reprenant ces règles (thèmes 6 et 7).
+
 ## L'essentiel
 
 > - **Démarchage** : prise de contact **non sollicitée** avec une personne déterminée, ou **déplacement physique** au domicile, sur le lieu de travail ou dans un lieu non dédié, **quelle que soit l'initiative**.
@@ -432,3 +444,21 @@ a) 7 heures par an
 b) 35 heures par an
 c) 7 heures tous les cinq ans
 =a Sa compétence et son honorabilité sont vérifiées par son association.
+
+?? [5.1] Les mesures d'intervention sur les produits de l'ESMA :
+a) sont temporaires (trois mois renouvelables) et s'appliquent dans toute l'Union
+b) sont permanentes et ne concernent que la France
+c) n'existent pas
+=a Les autorités nationales, comme l'AMF, peuvent prendre des mesures permanentes sur leur territoire.
+
+?? [5.1] L'AMF peut, pour protéger les investisseurs, interdire en France la commercialisation de certains instruments financiers auprès des particuliers :
+a) oui, au titre de ses pouvoirs d'intervention sur les produits
+b) non, seule l'ESMA le peut
+c) seulement avec l'accord de chaque distributeur
+=a Elle l'a fait pour les options binaires et a restreint les CFD.
+
+?? [5.2] Le prospectus d'une offre de titres et le document d'informations clés d'un produit packagé :
+a) sont deux documents distincts : le premier informe sur l'émetteur et l'offre, le second résume en 3 pages les caractéristiques, risques et coûts du produit
+b) sont le même document
+c) sont facultatifs pour les particuliers
+=a Les deux peuvent coexister pour un même produit.

@@ -166,6 +166,29 @@ Le TCC :
 
 Ces opérations sont déclarées à des **référentiels centraux** en application du règlement **SFTR** (2015/2365), pour permettre aux autorités de surveiller les risques de levier et d'interconnexion.
 
+## 8. Compléments du programme officiel
+
+### Les autres acteurs du post-marché
+
+| Acteur | Rôle |
+|---|---|
+| **Dépositaires centraux internationaux** (ICSD) | **Euroclear Bank** (Bruxelles) et **Clearstream Banking** (Luxembourg) : règlement-livraison et conservation des titres internationaux, notamment des **euro-obligations** émises sur plusieurs marchés |
+| **Sous-dépositaires** (*local custodians*) | Conservateurs locaux par l'intermédiaire desquels un conservateur détient les titres de ses clients sur un marché étranger |
+| **Dépositaires de fonds** | Conservent les actifs des OPC et contrôlent la société de gestion (thème 8) |
+| **Transporteurs de messages** | Réseaux sécurisés qui acheminent les instructions entre établissements ; le principal est **SWIFT** |
+| **Agents de transfert** | Tiennent le registre des porteurs de parts d'un fonds et traitent les souscriptions et rachats |
+| **Brokers** (courtiers) / négociateurs | Exécutent les ordres et transmettent les opérations au post-marché |
+
+### Les services aux émetteurs et la gestion du passif des fonds
+
+- Les **teneurs de registre** tiennent le **registre des actionnaires nominatifs** (nominatif pur et administré) pour le compte de l'émetteur et assurent d'autres **services émetteurs** : organisation et **administration des assemblées générales** (convocations, votes par correspondance, feuilles de présence), paiement des dividendes, services aux actionnaires salariés.
+- La **gestion du passif** d'un fonds consiste à recevoir les ordres de souscription et de rachat, à appliquer les **heures limites** de centralisation (*cut-off*) et à les **centraliser** avant l'exécution sur la valeur liquidative (thème 8).
+- En **épargne salariale**, un **teneur de compte-conservateur** spécialisé tient le compte individuel de chaque salarié (avoirs dans les FCPE, dates de disponibilité), traite les versements, arbitrages et déblocages.
+
+### La discipline de règlement
+
+Le régime de **discipline de règlement** du règlement CSDR (*settlement discipline regime*) comprend des mesures de **prévention** des suspens (confirmation rapide, allocation des opérations), le **suivi** des suspens et les **pénalités en espèces** (section 4).
+
 ## L'essentiel
 
 > - Chaîne : **négociation → confirmation → compensation (CCP) → règlement-livraison (CSD, T2S) → conservation (TCC)** ; séparation **front / back office**.
@@ -350,3 +373,27 @@ a) SFTR
 b) SFDR
 c) PRIIPs
 =a SFDR concerne la finance durable.
+
+?? [10.1] Euroclear Bank et Clearstream Banking sont :
+a) des dépositaires centraux internationaux, notamment pour les euro-obligations
+b) des chambres de compensation d'Euronext
+c) des agences de notation
+=a Euroclear France est, lui, le dépositaire central national.
+
+?? [10.1] Le réseau SWIFT est :
+a) un transporteur de messages sécurisés entre établissements financiers
+b) une chambre de compensation
+c) un marché réglementé
+=a Il achemine notamment les instructions de règlement.
+
+?? [10.1] L'organisation des assemblées générales et la tenue du registre des actionnaires nominatifs pour le compte d'un émetteur relèvent :
+a) des services émetteurs d'un teneur de registre
+b) de l'AMF
+c) de la chambre de compensation
+=a Ils assurent aussi le paiement des dividendes.
+
+?? [10.1] En épargne salariale, le compte individuel de chaque salarié est tenu par :
+a) un teneur de compte-conservateur spécialisé
+b) l'URSSAF
+c) l'AMF
+=a Il enregistre les versements, arbitrages et déblocages.
