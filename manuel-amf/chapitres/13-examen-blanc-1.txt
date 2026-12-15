@@ -30,7 +30,7 @@ c) 16 membres
 a) la Banque de France
 b) l'AMF, après avis de l'ACPR
 c) l'ACPR seule
-=b Thème 1 et 7. Le PSCA bénéficie ensuite d'un passeport européen.
+=b Le PSCA bénéficie ensuite d'un passeport européen.
 
 ?! [1.2.1] Les règlements et directives européens en matière financière sont adoptés, sur proposition de la Commission, par :
 a) la Banque centrale européenne
@@ -730,7 +730,7 @@ c) est obligatoire pour toutes les PME non cotées
 a) 150 000 €
 b) 225 000 €
 c) 300 000 €
-=b Thème 6 et 12. Le PEA seul est plafonné à 150 000 €.
+=b Le PEA seul est plafonné à 150 000 €.
 
 ?! [12.3] En 2026, des intérêts de 1 000 € perçus sur un compte à terme et soumis au PFU supportent au total :
 a) 128 €

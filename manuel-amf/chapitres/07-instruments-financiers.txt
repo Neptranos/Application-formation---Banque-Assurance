@@ -46,7 +46,7 @@ d> Une **action** est un **titre de capital** représentant une fraction du capi
 | **Action ordinaire** | Une action = une voix, dividende proportionnel |
 | **Action à droit de vote double** | De **droit** dans les sociétés cotées pour les actions entièrement libérées inscrites **au nominatif depuis au moins deux ans** au nom du même actionnaire, sauf clause contraire des statuts (loi Florange, 2014) |
 | **Action de préférence** | Droits particuliers (dividende majoré, droit de vote renforcé ou supprimé, droits d'information…) |
-| **Action de préférence à droits de vote multiples** | Admises depuis la loi « Attractivité » du **13 juin 2024** lors d'une **première introduction** en bourse, pour une durée limitée (dix ans au plus, renouvelable) : elles permettent aux fondateurs de garder le contrôle |
+| **Action de préférence à droits de vote multiples** | Admises depuis la loi « Attractivité » du **13 juin 2024** lors d'une **première introduction** en bourse, pour une durée limitée (dix ans au plus, prorogeable une seule fois pour cinq ans au plus ; 25 voix par action au maximum) : elles permettent aux fondateurs de garder le contrôle |
 | **Bons de souscription d'actions** (BSA) | Droit de souscrire des actions nouvelles à un prix fixé, pendant une période donnée (proche d'un call) |
 
 ### Les indicateurs de valorisation
@@ -384,6 +384,14 @@ De nombreux produits structurés sont indexés non pas sur un indice classique, 
 | **Titres hybrides** | Titres présentant à la fois des caractéristiques d'obligation et d'action : obligations subordonnées perpétuelles, obligations convertibles ou contingentes (CoCo), titres participatifs |
 | **Parts sociales** des banques coopératives et mutualistes | Titres de capital d'une banque coopérative (Crédit Agricole, Banque Populaire, Caisse d'Épargne, Crédit Mutuel) : le sociétaire vote en assemblée selon le principe « **une personne, une voix** », perçoit un intérêt annuel plafonné, et ne peut revendre ses parts qu'à la banque, à leur **valeur nominale**, sous réserve de son accord ; elles ne sont **pas garanties** par le FGDR |
 | **Parts ou actions d'organismes de titrisation** | Titres adossés à des portefeuilles de créances (thème 7, section 6), en général réservés aux investisseurs avertis |
+| **Produits substituables** | Produits de natures juridiques différentes qui répondent au **même besoin** et peuvent être proposés à la place l'un de l'autre (voir ci-dessous) |
+
+c> **Les produits substituables.** Une même exposition économique peut être offerte sous plusieurs « enveloppes » juridiques. Par exemple, une exposition à l'indice CAC 40 avec protection partielle du capital à 8 ans peut prendre la forme :
+- d'un **titre de créance structuré** (EMTN) : instrument financier, régi par MIF 2, exposé au **risque de crédit de l'émetteur** ;
+- d'un **fonds à formule** : OPC, régi par la réglementation des fonds, dont l'actif est **ségrégué** et confié à un dépositaire ;
+- d'une **unité de compte** d'un contrat d'**assurance-vie** : contrat d'assurance, régi par la directive sur la distribution d'assurances (DDA), avec la fiscalité de l'assurance-vie ;
+- d'un **produit de bilan** de la banque (dépôt ou titre émis par la banque elle-même).
+Ces produits sont **substituables** : ils se concurrencent auprès du même client. C'est pourquoi le règlement **PRIIPS** impose un **document d'informations clés** de même format pour tous (titres structurés, fonds, contrats d'assurance-vie), afin que le client puisse les **comparer**. Le conseiller doit savoir expliquer ce qui les distingue : risque de contrepartie, liquidité, frais, fiscalité, régime de protection.
 
 ### Les dérivés : sous-jacents
 
@@ -902,3 +910,15 @@ a) illimitée
 b) le prix payé pour le warrant
 c) le double de sa mise
 =b Comme pour l'achat d'une option.
+
+?? [7.6] Un titre de créance structuré, un fonds à formule et une unité de compte d'assurance-vie offrant la même exposition à un indice sont des produits dits :
+a) indépendants
+b) substituables
+c) coordonnés
+=b Ils répondent au même besoin sous des formes juridiques différentes ; le DIC PRIIPS permet de les comparer.
+
+?? [7.6] Entre un EMTN structuré et un fonds à formule offrant la même formule de remboursement, une différence essentielle pour le client est que :
+a) seul le fonds à formule comporte un risque de perte en capital
+b) seul l'EMTN est soumis à un document d'informations clés
+c) l'EMTN expose au risque de crédit de son émetteur, alors que l'actif du fonds est ségrégué
+=c Les deux produits doivent être accompagnés d'un DIC.

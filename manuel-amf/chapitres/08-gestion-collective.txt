@@ -232,12 +232,18 @@ Les **FCPE** sont des FIA dotés d'un **conseil de surveillance** (représentant
 | **Alpha** | Surperformance non expliquée par l'exposition au marché (bêta) | Valeur ajoutée du gérant |
 | **Écart de suivi** (*tracking error*) | Écart-type de la différence de performance entre le fonds et son indice | Faible pour une gestion indicielle, plus élevé pour une gestion active |
 | **Ratio d'information** | (Rendement du fonds − rendement de l'indice) / tracking error | Régularité de la surperformance |
+| **Indice de référence** (*benchmark*) | Indice auquel le fonds se compare (ex. : CAC 40 dividendes réinvestis) | Permet de mesurer la **performance relative** |
+| **Horizon de placement** | Durée minimale de placement recommandée, indiquée dans le DIC (« période de détention recommandée ») | Plus le fonds est volatil, plus l'horizon est long |
 
 i> Un fonds a réalisé 8 % sur un an, avec une volatilité de 12 %, quand le taux sans risque était de 2 %.
 Ratio de Sharpe = (8 − 2) / 12 = **0,5**.
 Son indice a fait 6 %, avec une tracking error de 4 % : ratio d'information = (8 − 6) / 4 = **0,5**.
 
-## 8. La finance durable
+> **Performance absolue et performance relative.** La performance **absolue** est la variation de la valeur du fonds (+ 5 %) ; la performance **relative** la compare à l'indice de référence (fonds + 5 %, indice + 7 % : performance relative de − 2 points). Un fonds de gestion active se juge sur sa performance relative ; un fonds à « performance absolue » cherche un rendement positif quelle que soit l'évolution des marchés.
+
+c> **L'horizon de placement.** Chaque fonds indique une **durée de placement recommandée** : quelques jours à trois mois pour un fonds monétaire, deux à trois ans pour un fonds obligataire, cinq ans ou plus pour un fonds actions, huit à dix ans pour un fonds de capital-investissement. Elle découle de la **volatilité** : plus les variations sont fortes, plus il faut de temps pour que la probabilité de perte diminue. Le conseiller vérifie que l'horizon du produit est **compatible avec celui du client** (test d'adéquation) ; un client qui aura besoin de ses fonds dans un an ne doit pas être orienté vers un fonds actions. La performance d'un fonds s'apprécie elle aussi sur une durée cohérente avec son horizon, jamais sur quelques semaines.
+
+
 
 La finance durable représente à elle seule **15 questions** de l'examen (paragraphe 8.7 du programme officiel) : elle fait l'objet du chapitre suivant, « Thème 8 (suite) — Finance durable ».
 
@@ -539,3 +545,15 @@ a) à titre temporaire, dans la limite de 10 % de son actif
 b) jamais
 c) sans limite
 =a Les emprunts ne servent pas à faire levier.
+
+?? [8.2.2] La durée de placement recommandée d'un fonds actions est en général :
+a) de quelques jours
+b) d'environ un an
+c) d'au moins cinq ans
+=c Elle figure dans le DIC ; plus le fonds est volatil, plus elle est longue.
+
+?? [8.2.2] Un client aura besoin de son capital dans dix mois pour un achat immobilier. Le placement le plus cohérent avec son horizon est :
+a) un fonds monétaire
+b) un fonds actions de pays émergents
+c) un FCPR
+=a Les deux autres ont un horizon de placement de plusieurs années.

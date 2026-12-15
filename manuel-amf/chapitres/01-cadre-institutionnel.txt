@@ -377,6 +377,23 @@ La Commission européenne a l'**initiative** : elle propose les règlements et d
 
 i> La révision de SFDR (« SFDR 2.0 ») : proposition de la Commission en novembre 2025, positions du Conseil et du Parlement en 2026, accord provisoire en trilogue le 19 novembre 2026, adoption formelle ensuite (thème 8).
 
+### La coopération internationale entre autorités
+
+Les marchés financiers sont mondiaux, les autorités restent nationales : un abus de marché peut être commis depuis l'étranger sur un titre coté à Paris, un groupe bancaire opère dans des dizaines de pays. Les autorités coopèrent donc étroitement.
+
+| Domaine | Mécanisme de coopération |
+|---|---|
+| **Marchés financiers (monde)** | **Accord multilatéral d'échange d'informations de l'OICV** (*MMoU*, 2002), renforcé par l'*EMMoU* (2016) : les autorités signataires, dont l'AMF, s'échangent des informations et s'assistent dans leurs enquêtes |
+| **Marchés financiers (Union)** | Les directives et règlements (MIF 2, MAR, OPCVM…) imposent aux autorités nationales de **coopérer et d'échanger des informations** ; l'**ESMA** coordonne, organise les échanges et peut régler les différends entre autorités (médiation contraignante) |
+| **Banques** | Au sein de la zone euro, le **MSU** (BCE et autorités nationales) ; pour les groupes internationaux, des **collèges de superviseurs** réunissant les autorités des pays où le groupe est implanté |
+| **Infrastructures** | Collèges d'autorités pour les chambres de compensation (EMIR) |
+| **Anti-blanchiment** | **Tracfin** échange avec les cellules de renseignement financier étrangères (groupe **Egmont**) ; l'AMLA coordonnera les autorités européennes |
+| **Fiscalité** | **Échange automatique d'informations** sur les comptes financiers (norme **CRS** de l'OCDE, accord **FATCA** avec les États-Unis, directives européennes DAC) |
+
+Le code monétaire et financier permet à l'AMF de communiquer des informations à une autorité étrangère et de mener des enquêtes pour son compte, à condition que cette autorité soit tenue au **secret professionnel** avec les mêmes garanties et, pour les pays hors Union, sous réserve de **réciprocité**.
+
+!> La coopération internationale **ne donne pas** à l'AMF le pouvoir de sanctionner une personne à l'étranger, ni à une autorité étrangère celui d'agir directement en France : chaque autorité agit sur son territoire, avec ses propres pouvoirs, en échangeant les informations utiles.
+
 ### Le marché unique, l'union bancaire et l'équivalence
 
 - Le **marché unique des services financiers** repose sur la libre circulation des capitaux et des services : un prestataire agréé dans un État membre peut servir des clients dans toute l'Union grâce au **passeport** (section 7).
@@ -853,3 +870,15 @@ a) garantir les dépôts jusqu'à 100 000 €
 b) disposer de fonds propres et de dettes capables d'absorber les pertes en cas de résolution
 c) limiter les frais bancaires
 =b Elle rend possible le renflouement interne sans argent public.
+
+?? [1.2.2] L'accord multilatéral d'échange d'informations (MMoU) de l'OICV permet notamment :
+a) à l'OICV de sanctionner les prestataires de tous les pays
+b) aux autorités de marché signataires d'échanger des informations et de s'assister dans leurs enquêtes
+c) à l'AMF d'agréer des prestataires étrangers sans autre formalité
+=b L'AMF en est signataire ; l'EMMoU de 2016 a renforcé les pouvoirs d'enquête couverts.
+
+?? [1.2.2] Tracfin coopère avec les cellules de renseignement financier étrangères principalement dans le cadre :
+a) du groupe Egmont
+b) du Comité de Bâle
+c) de l'OICV
+=a Le Comité de Bâle traite du prudentiel bancaire ; l'OICV, des marchés de titres.

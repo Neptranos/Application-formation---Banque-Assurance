@@ -71,7 +71,7 @@ En pratique, une grande introduction combine un **placement global** (institutio
 - **Option de surallocation** (*greenshoe*) : permet d'augmenter la taille de l'offre de **15 %** au plus en cas de forte demande ; elle est liée à la stabilisation ;
 - **stabilisation** : pendant au plus **30 jours** après le début des négociations, la banque stabilisatrice peut acheter des titres pour soutenir le cours, sans dépasser le prix de l'offre, dans les conditions de la dérogation prévue par MAR (thème 4) ;
 - **engagement de conservation** (*lock-up*) : les dirigeants et actionnaires historiques s'engagent à ne pas céder leurs titres pendant une durée déterminée (souvent 6 à 12 mois), pour rassurer le marché ;
-- **actions à droits de vote multiples** : depuis la loi « Attractivité » du 13 juin 2024, une société peut émettre, lors de son introduction, des actions de préférence à droits de vote multiples (pour dix ans au plus, renouvelables), afin de permettre aux fondateurs de garder le contrôle (thème 7).
+- **actions à droits de vote multiples** : depuis la loi « Attractivité » du 13 juin 2024, une société peut émettre, lors de son introduction, des actions de préférence à droits de vote multiples (pour dix ans au plus, prorogeables une seule fois pour cinq ans au plus), afin de permettre aux fondateurs de garder le contrôle (thème 7).
 
 ## 3. Le prospectus
 

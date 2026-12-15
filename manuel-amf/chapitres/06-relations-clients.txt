@@ -214,6 +214,20 @@ Le secret **n'est pas opposable** notamment :
 
 !> Le secret professionnel est opposable au **juge civil** (par exemple dans un divorce, sauf exceptions) et aux tiers, y compris aux **membres de la famille** du client. Un conjoint ne peut pas obtenir le solde du compte personnel de l'autre époux sans son accord.
 
+### Secret bancaire, secret professionnel et secret des affaires
+
+| Notion | Ce qui est protégé | Au profit de qui |
+|---|---|---|
+| **Secret bancaire** (secret professionnel du banquier) | Les informations sur les **clients** : soldes, opérations, patrimoine | Du **client** |
+| **Secret professionnel** (plus large) | Les informations confidentielles obtenues dans l'exercice de la profession (banques, PSI, CIF, mais aussi membres des autorités de contrôle) | Des clients et des personnes concernées |
+| **Secret des affaires** (loi du 30 juillet 2018, art. L. 151-1 du code de commerce) | Les informations de l'**entreprise elle-même** : stratégie, procédés, algorithmes, fichiers, tarifs négociés | De l'**entreprise** qui les détient |
+
+d> Une information est protégée par le **secret des affaires** si elle n'est **pas généralement connue** des personnes du secteur, si elle a une **valeur commerciale** du fait de son caractère secret, et si son détenteur a pris des **mesures raisonnables de protection** (clauses de confidentialité, accès restreint).
+
+Un collaborateur qui emporte le fichier clients ou les modèles de tarification de son employeur chez un concurrent porte atteinte au secret des affaires : l'entreprise peut obtenir réparation et faire cesser l'atteinte devant le juge civil.
+
+!> Le secret des affaires **n'est pas opposable** aux autorités dans l'exercice de leurs pouvoirs, ni au **lanceur d'alerte** qui révèle de bonne foi une activité illégale, ni aux journalistes dans l'exercice de la liberté d'information.
+
 ## 10. La protection des données personnelles
 
 Le **règlement général sur la protection des données** (RGPD, applicable depuis le **25 mai 2018**) encadre tout traitement de données personnelles des clients.
@@ -915,3 +929,15 @@ a) les achats d'actions par les héritiers
 b) les frais d'obsèques
 c) les dépenses courantes du conjoint
 =b Les comptes individuels sont en principe bloqués jusqu'au règlement de la succession.
+
+?? [6.1.2] Le secret des affaires protège principalement :
+a) les informations confidentielles de l'entreprise elle-même (stratégie, procédés, fichiers)
+b) le solde des comptes des clients
+c) les informations publiées dans le rapport annuel
+=a Le solde des comptes des clients relève du secret bancaire, qui protège le client.
+
+?? [6.1.2] Un salarié révèle de bonne foi à l'AMF des documents internes montrant une pratique illégale de son employeur. L'employeur :
+a) peut le poursuivre pour atteinte au secret des affaires
+b) ne peut pas lui opposer le secret des affaires
+c) peut exiger que l'AMF lui restitue les documents sans les exploiter
+=b Le secret des affaires n'est pas opposable au lanceur d'alerte.

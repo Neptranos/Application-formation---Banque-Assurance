@@ -205,7 +205,24 @@ Les objectifs commerciaux purement **quantitatifs** (volume de ventes d'un produ
 
 c> Ces enregistrements protègent tout le monde : le client, qui peut prouver ce qu'il a demandé ; l'établissement, qui peut prouver ce qu'il a fait ; l'AMF, qui peut enquêter sur les abus de marché.
 
-## 8. Les lanceurs d'alerte
+## 8. Le devoir d'alerte et les lanceurs d'alerte
+
+### Le devoir d'alerte du professionnel
+
+Le collaborateur d'un établissement financier n'est pas un simple exécutant : lorsqu'il constate une anomalie, il doit **alerter**. Ce devoir prend plusieurs formes, à ne pas confondre :
+
+| Situation constatée | Qui alerter ? | Fondement |
+|---|---|---|
+| Dysfonctionnement, manquement à la réglementation, conflit d'intérêts non géré | Sa **hiérarchie** et la **conformité** (RCSI) | Procédures internes, que MIF 2 et MAR imposent d'organiser |
+| Ordre ou transaction pouvant constituer un **abus de marché** | La conformité, qui **déclare sans délai à l'AMF** les ordres et transactions suspects | Règlement MAR (déclaration d'ordres et de transactions suspects) |
+| Opération pouvant provenir du **blanchiment** ou financer le terrorisme | Le service LCB-FT, qui fait une **déclaration de soupçon à Tracfin** | Code monétaire et financier (thème 3) |
+| Manquements graves dans l'organisation | Le RCSI alerte les **dirigeants** ; ses rapports leur sont transmis | Règlement général de l'AMF |
+
+Le devoir d'alerte est une **obligation professionnelle** : ne pas signaler un ordre suspect ou un soupçon de blanchiment peut être sanctionné. Le collaborateur qui alerte de bonne foi par les canaux prévus ne peut pas être sanctionné pour l'avoir fait.
+
+!> Dans tous ces cas, le **client ne doit pas être prévenu** : avertir un client qu'il fait l'objet d'une déclaration de soupçon ou d'une déclaration d'ordre suspect est interdit.
+
+### Le statut de lanceur d'alerte
 
 La **loi Sapin 2** du 9 décembre 2016, renforcée par la **loi Waserman** du 21 mars 2022 (transposant la directive européenne de 2019), protège les lanceurs d'alerte.
 
@@ -487,3 +504,15 @@ a) doit saisir les deux successivement
 b) ne peut saisir aucun médiateur
 c) choisit entre ce médiateur et le médiateur de l'AMF, sans pouvoir saisir les deux
 =c Le choix est définitif pour le litige concerné.
+
+?? [2.2] Un collaborateur constate qu'un client passe régulièrement des ordres importants juste avant la publication d'informations sur l'émetteur. Il doit :
+a) demander des explications écrites au client avant toute démarche
+b) bloquer lui-même le compte du client
+c) alerter la conformité, qui déclarera sans délai à l'AMF les ordres suspects
+=c Le client n'est pas informé de la déclaration.
+
+?? [2.2] Le devoir d'alerte d'un collaborateur qui constate un manquement à la réglementation s'exerce en premier lieu auprès :
+a) de sa hiérarchie et de la conformité, selon les procédures internes
+b) des clients concernés
+c) de la presse
+=a Le statut de lanceur d'alerte permet aussi, sous conditions, un signalement externe direct.

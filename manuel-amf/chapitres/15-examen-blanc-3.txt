@@ -16,7 +16,7 @@ c) la fixation des taux directeurs
 a) fixe le prix des actions
 b) garantit le succès de l'opération
 c) approuve le prospectus
-=c Thème 1 et 11. L'approbation ne porte pas sur l'opportunité d'investir.
+=c L'approbation ne porte pas sur l'opportunité d'investir.
 
 ?! [1.2.1] Le niveau 4 du processus Lamfalussy correspond :
 a) aux orientations de l'ESMA
@@ -40,7 +40,7 @@ c) du G20
 a) interdite
 b) facultative
 c) obligatoire
-=c Thème 1 et 5. L'association vérifie la compétence de ses membres et les contrôle.
+=c L'association vérifie la compétence de ses membres et les contrôle.
 
 ?! [1.3] Un agent immobilier qui souhaite conseiller ses clients sur des placements financiers doit :
 a) obtenir le statut correspondant (par exemple celui de conseiller en investissements financiers) et s'immatriculer à l'ORIAS
@@ -366,15 +366,15 @@ c) au risque de pertes dues aux variations des cours
 
 ?! [7.2] Les actions de préférence à droits de vote multiples émises lors d'une introduction en bourse ont une durée maximale de :
 a) 2 ans
-b) 10 ans, renouvelable
+b) 10 ans, prorogeable une seule fois pour 5 ans au plus
 c) 99 ans
-=b Loi « Attractivité » du 13 juin 2024.
+=b Loi « Attractivité » du 13 juin 2024 ; chaque action peut porter au plus 25 voix.
 
 ?! [7.2] Le multiple VE/EBITDA présente l'avantage :
 a) d'être indépendant de la structure de financement de l'entreprise
 b) de ne dépendre que du cours de bourse
 c) de tenir compte des dividendes versés
-=a Thème 7 et 12. La valeur d'entreprise inclut la dette nette.
+=a La valeur d'entreprise inclut la dette nette.
 
 ?! [7.2] Une société a un résultat net de 30 M€ et 12 millions d'actions. Son BPA est de :
 a) 0,40 €

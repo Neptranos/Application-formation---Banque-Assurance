@@ -99,6 +99,20 @@ d> La **capacité d'autofinancement** (CAF) mesure les ressources internes déga
 
 i> Avec les chiffres précédents : CAF = 68 + 60 = **128**.
 
+### Cash-flow et capacité de remboursement
+
+La CAF est une ressource **potentielle** : une partie peut rester bloquée dans le cycle d'exploitation (stocks, créances clients). Les **flux de trésorerie** (*cash-flows*) mesurent ce qui entre et sort réellement de la caisse.
+
+| Notion | Calcul simplifié | Lecture |
+|---|---|---|
+| **Flux de trésorerie d'exploitation** | CAF − augmentation du BFR | Trésorerie réellement dégagée par l'activité |
+| **Flux de trésorerie disponible** (*free cash-flow*) | Flux d'exploitation − investissements nets | Ce qui reste pour rembourser les prêteurs et rémunérer les actionnaires |
+| **Capacité de remboursement** | Dettes financières / CAF | Nombre d'années de CAF nécessaires pour rembourser les dettes ; les banques la souhaitent en général **inférieure à 3 ou 4 ans** |
+
+i> Une entreprise a 400 de dettes financières et une CAF de 128 : capacité de remboursement = 400 / 128 ≈ **3,1 années**. Si son BFR augmente de 30 dans l'année, son flux de trésorerie d'exploitation est de 128 − 30 = **98**.
+
+!> Une entreprise **bénéficiaire** peut manquer de trésorerie (croissance rapide qui gonfle le BFR, clients qui paient tard) : c'est la trésorerie, non le bénéfice, qui permet de payer les échéances. À l'inverse, une perte comptable due à de lourds amortissements n'empêche pas de dégager une CAF positive.
+
 ## 3. L'analyse financière
 
 ### Fonds de roulement, BFR et trésorerie
@@ -552,7 +566,7 @@ c) est un document obligatoire pour toutes les PME
 a) est transformé en assurance-vie
 b) est transmis aux héritiers avec son antériorité fiscale
 c) est clôturé
-=c Thème 6 et 12. Un PEA ne peut avoir qu'un titulaire vivant.
+=c Un PEA ne peut avoir qu'un titulaire vivant.
 
 ?? [12.3] Le transfert d'un PEA vers un autre établissement :
 a) entraîne sa clôture
@@ -594,13 +608,13 @@ c) au résultat d'exploitation augmenté du résultat financier
 a) un seul PEA
 b) un PEA par établissement bancaire
 c) autant de PEA qu'il le souhaite
-=a Thème 6 et 12. Un couple marié ou pacsé peut détenir deux PEA, un par conjoint.
+=a Un couple marié ou pacsé peut détenir deux PEA, un par conjoint.
 
 ?? [12.3] Le compte-titres ordinaire :
 a) n'est soumis à aucun plafond de versements
 b) est réservé aux actions européennes
 c) est plafonné à 150 000 €
-=a Thème 6 et 12. Il accepte tous les instruments financiers.
+=a Il accepte tous les instruments financiers.
 
 ?? [12.1] 50 000 € placés à 3 % en intérêts simples pendant 120 jours (base 360) rapportent :
 a) 450 €
@@ -613,3 +627,15 @@ a) 12 ans
 b) 18 ans
 c) 25 ans
 =b 72 / 4 = 18.
+
+?? [12.1] Une entreprise a 600 de dettes financières et une CAF de 200. Sa capacité de remboursement est de :
+a) 0,33 année
+b) 3 années
+c) 800
+=b Dettes financières / CAF = 600 / 200 = 3 années de CAF.
+
+?? [12.1] Une entreprise dégage une CAF de 150, son BFR augmente de 40 et elle investit 70. Son flux de trésorerie disponible est de :
+a) 40
+b) 110
+c) 260
+=a Flux d'exploitation = 150 − 40 = 110 ; flux disponible = 110 − 70 = 40.
