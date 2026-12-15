@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="62" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 62" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="62"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-62)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="2" width="109.9724409448819" height="58" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="0.0" y="42" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="32.66786109744095" y="48.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,97) scale(1,-1)">Négociation</text>
+			<text x="24.549208753690948" y="24.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,48) scale(1,-1)">exécution de l'ordre</text>
+			<text x="25.803603284940948" y="15.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,31) scale(1,-1)">sur une plateforme</text>
+			<path d="M 110.972441,23 L 122.972441,23 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="122.9724 23, 117.4461 25.33651, 117.4461 20.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="123.9724409448819" y="2" width="109.9724409448819" height="58" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="123.9724409448819" y="42" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="151.87384696419784" y="48.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,97) scale(1,-1)">Compensation</text>
+			<text x="154.44669852669784" y="24.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,48) scale(1,-1)">CCP : novation,</text>
+			<text x="154.83463797982284" y="15.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,31) scale(1,-1)">netting, marges</text>
+			<path d="M 234.944882,23 L 246.944882,23 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="246.9449 23, 241.4185 25.33651, 241.4185 20.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="247.9448818897638" y="2" width="109.9724409448819" height="58" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="247.9448818897638" y="42" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="265.65449103407974" y="48.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,97) scale(1,-1)">Règlement-livraison</text>
+			<text x="283.18891486220474" y="28.45" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,56) scale(1,-1)">CSD + T2S :</text>
+			<text x="279.39326056532974" y="19.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,39) scale(1,-1)">livraison contre</text>
+			<text x="278.61738165907974" y="11.25" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,22) scale(1,-1)">paiement (DvP)</text>
+			<path d="M 358.917323,23 L 370.917323,23 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="370.9173 23, 365.391 25.33651, 365.391 20.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="371.9173228346457" y="2" width="109.9724409448819" height="58" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="371.9173228346457" y="42" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="401.9820101039616" y="48.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,97) scale(1,-1)">Conservation</text>
+			<text x="398.49851401021164" y="28.45" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,56) scale(1,-1)">teneur de compte-</text>
+			<text x="404.72605307271164" y="19.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,39) scale(1,-1)">conservateur :</text>
+			<text x="408.81223471333664" y="11.25" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,22) scale(1,-1)">garde, OST</text>
+		</g>
+	</g>
+</svg>

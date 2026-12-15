@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="60" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 60" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="60"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-60)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="2" width="85.17795275590552" height="56" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="0.0" y="40" width="85.17795275590552" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="26.120617002952763" y="46.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,93) scale(1,-1)">Identifier</text>
+			<text x="14.573595518577761" y="23.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">client, bénéficiaire</text>
+			<text x="12.823595518577761" y="14.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">effectif, mandataire</text>
+			<path d="M 86.177953,22 L 98.177953,22 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="98.17795 22, 92.65159 24.33651, 92.65159 19.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="99.17795275590552" y="2" width="85.17795275590552" height="56" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="99.17795275590552" y="40" width="85.17795275590552" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="123.56565960260829" y="46.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,93) scale(1,-1)">Connaître</text>
+			<text x="112.1912455401083" y="27.45" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,54) scale(1,-1)">objet de la relation,</text>
+			<text x="114.1377787432333" y="18.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,37) scale(1,-1)">origine des fonds,</text>
+			<text x="118.8101420244833" y="10.25" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,20) scale(1,-1)">profil de risque</text>
+			<path d="M 185.355906,22 L 197.355906,22 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="197.3559 22, 191.8295 24.33651, 191.8295 19.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="198.35590551181105" y="2" width="85.17795275590555" height="56" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="198.35590551181105" y="40" width="85.17795275590555" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="223.1682705616388" y="46.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,93) scale(1,-1)">Surveiller</text>
+			<text x="210.2036709522638" y="23.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">vigilance constante,</text>
+			<text x="208.6450772022638" y="14.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">opérations atypiques</text>
+			<path d="M 284.533858,22 L 296.533858,22 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="296.5339 22, 291.0075 24.33651, 291.0075 19.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="297.5338582677166" y="2" width="85.1779527559055" height="56" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="297.5338582677166" y="40" width="85.1779527559055" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="324.51140886441937" y="46.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,93) scale(1,-1)">Déclarer</text>
+			<text x="310.74881120816934" y="27.45" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,54) scale(1,-1)">soupçon → Tracfin</text>
+			<text x="317.94705339566934" y="18.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,37) scale(1,-1)">(sans prévenir</text>
+			<text x="327.09011980191934" y="10.25" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,20) scale(1,-1)">le client)</text>
+			<path d="M 383.711811,22 L 395.711811,22 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="395.7118 22, 390.1854 24.33651, 390.1854 19.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="396.7118110236221" y="2" width="85.1779527559055" height="56" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="396.7118110236221" y="40" width="85.1779527559055" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="420.0083557609498" y="46.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,93) scale(1,-1)">Conserver</text>
+			<text x="410.70093388594984" y="18.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,37) scale(1,-1)">documents : 5 ans</text>
+		</g>
+	</g>
+</svg>

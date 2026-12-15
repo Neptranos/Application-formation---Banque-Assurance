@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="58" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 58" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="58"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-58)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="2" width="151.2965879265092" height="54" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="0.0" y="38" width="151.2965879265092" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="41.4128447445046" y="44.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,89) scale(1,-1)">Non professionnel</text>
+			<text x="42.3846220882546" y="26.45" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,52) scale(1,-1)">protection maximale :</text>
+			<text x="50.1622099788796" y="17.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,35) scale(1,-1)">toutes les règles</text>
+			<text x="46.8450713070046" y="9.25" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,18) scale(1,-1)">de bonne conduite</text>
+			<path d="M 152.296588,21 L 164.296588,21 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="164.2966 21, 158.7702 23.33651, 158.7702 18.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="165.2965879265092" y="2" width="151.2965879265092" height="54" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="165.2965879265092" y="38" width="151.2965879265092" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="215.1549893116388" y="44.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,89) scale(1,-1)">Professionnel</text>
+			<text x="208.0674404835138" y="22.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,44) scale(1,-1)">présumé compétent :</text>
+			<text x="213.3140225147638" y="13.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,27) scale(1,-1)">protection allégée</text>
+			<path d="M 317.593176,21 L 329.593176,21 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="329.5932 21, 324.0668 23.33651, 324.0668 18.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="330.5931758530184" y="2" width="151.29658792650918" height="54" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="330.5931758530184" y="38" width="151.29658792650918" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="368.534487394398" y="44.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,89) scale(1,-1)">Contrepartie éligible</text>
+			<text x="375.895034269398" y="26.45" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,52) scale(1,-1)">protection minimale</text>
+			<text x="372.697524503773" y="17.85" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,35) scale(1,-1)">(services d'exécution,</text>
+			<text x="377.839858488148" y="9.25" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,18) scale(1,-1)">RTO, négociation)</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,9 @@
+<resources>
+    <!-- Thème sombre : la WebView annonce alors « prefers-color-scheme: dark » à l'application. -->
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/bleu</item>
+        <item name="android:navigationBarColor">@color/fond</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

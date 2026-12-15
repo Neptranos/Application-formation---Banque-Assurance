@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="58" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 58" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="58"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-58)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="16" width="106.01574803149607" height="34" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="30.998303703248034" y="35.2" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">Pré-ouverture</text>
+			<text x="29.398694328248034" y="26.4" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,52) scale(1,-1)">(accumulation)</text>
+			<text x="1" y="5" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,10) scale(1,-1)">7 h 15</text>
+			<rect x="106.01574803149607" y="16" width="240.9448818897638" height="34" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="195.46631397637796" y="30.8" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,61) scale(1,-1)">Cotation en continu</text>
+			<text x="107.01574803149607" y="5" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,10) scale(1,-1)">9 h 00</text>
+			<rect x="346.96062992125985" y="16" width="67.46456692913387" height="34" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="373.8919368233268" y="35.2" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">Pré-</text>
+			<text x="369.8876399483268" y="26.4" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,52) scale(1,-1)">clôture</text>
+			<text x="347.96062992125985" y="5" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,10) scale(1,-1)">17 h 30</text>
+			<rect x="414.4251968503937" y="16" width="67.46456692913387" height="34" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,95%,93%); fill-rule: evenodd;"/>
+			<text x="435.95123031496064" y="35.2" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">Trading</text>
+			<text x="438.55279281496064" y="26.4" style="font-family: Roboto, Arial, sans-serif; font-size: 7.2px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,52) scale(1,-1)">at last</text>
+			<text x="415.4251968503937" y="5" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,10) scale(1,-1)">17 h 35</text>
+			<text x="457.1519708107776" y="5" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,10) scale(1,-1)">17 h 40</text>
+			<path d="M 106.015748,14 L 106.015748,52 Z" style="stroke: rgb(70%,32%,10%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="108.01574803149607" y="53" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 6.6px;fill: rgb(70%,32%,10%); stroke:none;" transform="translate(0,106) scale(1,-1)">fixing d'ouverture</text>
+			<path d="M 414.425197,14 L 414.425197,52 Z" style="stroke: rgb(70%,32%,10%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="416.4251968503937" y="53" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 6.6px;fill: rgb(70%,32%,10%); stroke:none;" transform="translate(0,106) scale(1,-1)">fixing de clôture</text>
+		</g>
+	</g>
+</svg>

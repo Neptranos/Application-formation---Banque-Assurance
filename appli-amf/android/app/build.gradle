@@ -1,0 +1,42 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'fr.certifamf.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'fr.certifamf.app'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        release {
+            // Clé fournie par variables d'environnement (jamais versionnée).
+            storeFile file(System.getenv('CERTIFAMF_KEYSTORE') ?: 'absent.jks')
+            storePassword System.getenv('CERTIFAMF_KEYSTORE_PASSWORD') ?: ''
+            keyAlias 'certifamf'
+            keyPassword System.getenv('CERTIFAMF_KEYSTORE_PASSWORD') ?: ''
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    androidResources { noCompress += ['js', 'json', 'html', 'css', 'svg'] }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}

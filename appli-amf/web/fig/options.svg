@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="110" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 110" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="110"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-110)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="0" width="115.9724409448819" height="110" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 6,55 L 109.972441,55 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 57.98622,6 L 57.98622,94 Z" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.4; stroke-dasharray: 2, 2;"/>
+			<text x="34.54422828494095" y="99.7" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.6px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,199) scale(1,-1)">Achat de call</text>
+			<polyline points="10 47.25, 57.98622 47.25, 105.9724 78.25" style="stroke: rgb(11%,47%,35%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<text x="59.98622047244095" y="8" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,16) scale(1,-1)">K</text>
+			<text x="85.9724409448819" y="58.0" style="font-family: Roboto, Arial, sans-serif; font-size: 6.5px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,116) scale(1,-1)">cours</text>
+			<rect x="121.9724409448819" y="0" width="115.9724409448819" height="110" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 127.972441,55 L 231.944882,55 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 179.958661,6 L 179.958661,94 Z" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.4; stroke-dasharray: 2, 2;"/>
+			<text x="156.72633719857285" y="99.7" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.6px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,199) scale(1,-1)">Vente de call</text>
+			<polyline points="131.9724 62.75, 179.9587 62.75, 227.9449 31.75" style="stroke: rgb(70%,32%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<text x="181.95866141732284" y="8" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,16) scale(1,-1)">K</text>
+			<text x="207.9448818897638" y="58.0" style="font-family: Roboto, Arial, sans-serif; font-size: 6.5px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,116) scale(1,-1)">cours</text>
+			<rect x="243.9448818897638" y="0" width="115.9724409448819" height="110" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 249.944882,55 L 353.917323,55 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 301.931102,6 L 301.931102,94 Z" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.4; stroke-dasharray: 2, 2;"/>
+			<text x="278.91957892470475" y="99.7" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.6px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,199) scale(1,-1)">Achat de put</text>
+			<polyline points="253.9449 78.25, 301.9311 47.25, 349.9173 47.25" style="stroke: rgb(11%,47%,35%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<text x="303.93110236220474" y="8" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,16) scale(1,-1)">K</text>
+			<text x="329.9173228346457" y="58.0" style="font-family: Roboto, Arial, sans-serif; font-size: 6.5px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,116) scale(1,-1)">cours</text>
+			<rect x="365.9173228346457" y="0" width="115.9724409448819" height="110" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 371.917323,55 L 475.889764,55 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 423.903543,6 L 423.903543,94 Z" style="stroke: rgb(78%,81%,86%); stroke-linecap: butt; stroke-width: 0.4; stroke-dasharray: 2, 2;"/>
+			<text x="401.10168783833666" y="99.7" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.6px;fill: rgb(12%,22%,37%); stroke:none;" transform="translate(0,199) scale(1,-1)">Vente de put</text>
+			<polyline points="375.9173 31.75, 423.9035 62.75, 471.8898 62.75" style="stroke: rgb(70%,32%,10%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<text x="425.90354330708664" y="8" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,16) scale(1,-1)">K</text>
+			<text x="451.8897637795276" y="58.0" style="font-family: Roboto, Arial, sans-serif; font-size: 6.5px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,116) scale(1,-1)">cours</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="132" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 132" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="132"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-132)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="92" width="70" height="34" rx="3" ry="3" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="19.890625" y="106.6" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,213) scale(1,-1)">Mondial</text>
+			<rect x="78.0" y="92" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="90.66329278420275" y="111.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,222) scale(1,-1)">G20 / Conseil de</text>
+			<text x="88.77403497170275" y="102.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,205) scale(1,-1)">stabilité financière</text>
+			<rect x="159.9779527559055" y="92" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="174.72142132135826" y="111.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,222) scale(1,-1)">Comité de Bâle</text>
+			<text x="182.65696819635826" y="102.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,205) scale(1,-1)">(banques)</text>
+			<rect x="241.95590551181104" y="92" width="75.97795275590553" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="259.5432217335138" y="111.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,222) scale(1,-1)">OICV-IOSCO</text>
+			<text x="264.64322173351377" y="102.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,205) scale(1,-1)">(marchés)</text>
+			<rect x="323.9338582677166" y="92" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="346.43025652066933" y="111.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,222) scale(1,-1)">AICA-IAIS</text>
+			<text x="343.9715651144194" y="102.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,205) scale(1,-1)">(assurance)</text>
+			<rect x="405.9118110236221" y="92" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="435.96690068282487" y="111.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,222) scale(1,-1)">GAFI</text>
+			<text x="423.30322880782484" y="102.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,205) scale(1,-1)">(blanchiment)</text>
+			<rect x="0" y="48" width="70" height="34" rx="3" ry="3" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="23.669921875" y="67.4" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,134) scale(1,-1)">Union</text>
+			<text x="12.328125" y="57.8" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,115) scale(1,-1)">européenne</text>
+			<rect x="78.0" y="48" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="78.95587090920276" y="67.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,134) scale(1,-1)">Commission, Parlement,</text>
+			<text x="92.36993340920276" y="58.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,117) scale(1,-1)">Conseil (textes)</text>
+			<rect x="159.9779527559055" y="48" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="165.09251507135826" y="67.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,134) scale(1,-1)">ESMA · EBA · EIOPA</text>
+			<text x="188.89915569635826" y="58.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,117) scale(1,-1)">(AES)</text>
+			<rect x="241.95590551181104" y="48" width="75.97795275590553" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="270.4985928272638" y="67.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,134) scale(1,-1)">CERS</text>
+			<text x="250.2795498585138" y="58.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,117) scale(1,-1)">(risque systémique)</text>
+			<rect x="323.9338582677166" y="48" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="335.85672136441934" y="67.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,134) scale(1,-1)">BCE-MSU · CRU</text>
+			<text x="337.35252214566935" y="58.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,117) scale(1,-1)">(union bancaire)</text>
+			<rect x="405.9118110236221" y="48" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="434.64209599532484" y="67.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,134) scale(1,-1)">AMLA</text>
+			<text x="423.30322880782484" y="58.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,117) scale(1,-1)">(blanchiment)</text>
+			<rect x="0" y="4" width="70" height="34" rx="3" ry="3" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="21.8828125" y="18.6" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,37) scale(1,-1)">France</text>
+			<rect x="78.0" y="4" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="98.41622247170275" y="23.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">Parlement ·</text>
+			<text x="85.01046075295275" y="14.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">ministre (DG Trésor)</text>
+			<rect x="159.9779527559055" y="4" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="190.79007366510825" y="23.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">AMF</text>
+			<text x="182.66526897760826" y="14.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">(marchés)</text>
+			<rect x="241.95590551181104" y="4" width="75.97795275590553" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="270.4985928272638" y="23.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">ACPR</text>
+			<text x="245.3588467335138" y="14.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">(banques, assurances)</text>
+			<rect x="323.9338582677166" y="4" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="333.94754167691934" y="23.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">Banque de France</text>
+			<text x="350.59060808316934" y="14.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">· HCSF</text>
+			<rect x="405.9118110236221" y="4" width="75.9779527559055" height="34" rx="3" ry="3" style="stroke: rgb(23%,41%,61%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="423.87598271407484" y="23.1" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">Tracfin · AFA</text>
+			<text x="434.07764287032484" y="14.7" style="font-family: Roboto, Arial, sans-serif; font-size: 6.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,29) scale(1,-1)">· CNIL</text>
+		</g>
+	</g>
+</svg>

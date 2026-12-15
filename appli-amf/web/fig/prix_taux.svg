@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="120" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 120" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="120"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-120)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 60,14 L 320,14 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 60,14 L 60,106 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="60 104.6645, 66.5 101.4202, 73 98.24251, 79.5 95.12988, 86 92.08082, 92.5 89.09388, 99 86.16766, 105.5 83.30078, 112 80.49188, 118.5 77.73966, 125 75.04284, 131.5 72.40018, 138 69.81044, 144.5 67.27246, 151 64.78507, 157.5 62.34714, 164 59.95756, 170.5 57.61528, 177 55.31923, 183.5 53.06839, 190 50.86177, 196.5 48.69839, 203 46.57729, 209.5 44.49756, 216 42.45828, 222.5 40.45858, 229 38.49758, 235.5 36.57445, 242 34.68837, 248.5 32.83852, 255 31.02414, 261.5 29.24445, 268 27.4987, 274.5 25.78617, 281 24.10615, 287.5 22.45794, 294 20.84085, 300.5 19.25424, 307 17.69744, 313.5 16.16984, 320 14.6708" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<text x="280" y="4" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,8) scale(1,-1)">taux du marché</text>
+			<text x="44.720703125" y="102" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(35%,39%,45%); stroke:none;" transform="translate(0,204) scale(1,-1)">prix</text>
+			<text x="345" y="98" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,196) scale(1,-1)">Obligation 10 ans, coupon 4 % :</text>
+			<text x="345" y="86" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,172) scale(1,-1)">à 4 %, elle cote 100 (au pair) ;</text>
+			<text x="345" y="74" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,148) scale(1,-1)">si les taux montent, le prix baisse,</text>
+			<text x="345" y="62" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,124) scale(1,-1)">et la courbe est convexe :</text>
+			<text x="345" y="50" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,100) scale(1,-1)">la hausse de prix quand les taux</text>
+			<text x="345" y="38" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,76) scale(1,-1)">baissent dépasse la baisse de prix</text>
+			<text x="345" y="26" style="font-family: Roboto, Arial, sans-serif; font-size: 7.6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,52) scale(1,-1)">quand ils montent d'autant.</text>
+		</g>
+	</g>
+</svg>

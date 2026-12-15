@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="481.8897637795276" height="56" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481 56" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="481.8897637795276" height="56"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-56)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="2" width="109.9724409448819" height="52" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="0.0" y="36" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="38.51786109744095" y="42.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,85) scale(1,-1)">Identifier</text>
+			<text x="28.913954847440948" y="21.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">cartographie des</text>
+			<text x="25.219130628690948" y="12.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,25) scale(1,-1)">situations de conflit</text>
+			<path d="M 110.972441,20 L 122.972441,20 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="122.9724 20, 117.4461 22.33651, 117.4461 17.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="123.9724409448819" y="2" width="109.9724409448819" height="52" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="123.9724409448819" y="36" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="163.34913993294785" y="42.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,85) scale(1,-1)">Prévenir</text>
+			<text x="158.91740165169784" y="21.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">organisation,</text>
+			<text x="148.22257743294784" y="12.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,25) scale(1,-1)">murailles, politiques</text>
+			<path d="M 234.944882,20 L 246.944882,20 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="246.9449 20, 241.4185 22.33651, 241.4185 17.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="247.9448818897638" y="2" width="109.9724409448819" height="52" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="247.9448818897638" y="36" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="292.52411994032974" y="42.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,85) scale(1,-1)">Gérer</text>
+			<text x="270.05195197157974" y="21.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">procédures, contrôle,</text>
+			<text x="272.77949103407974" y="12.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,25) scale(1,-1)">registre des conflits</text>
+			<path d="M 358.917323,20 L 370.917323,20 Z" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="370.9173 20, 365.391 22.33651, 365.391 17.66349" style="stroke: rgb(35%,39%,45%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(35%,39%,45%); fill-rule: evenodd;"/>
+			<rect x="371.9173228346457" y="2" width="109.9724409448819" height="52" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="371.9173228346457" y="36" width="109.9724409448819" height="18" rx="4" ry="4" style="stroke: rgb(12%,22%,37%); stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,22%,37%); fill-rule: evenodd;"/>
+			<text x="411.0845491664616" y="42.65" style="font-family: Roboto, Arial, sans-serif; font-weight: bold; font-size: 7.8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,85) scale(1,-1)">Informer</text>
+			<text x="397.52781088521164" y="21.15" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">en dernier recours,</text>
+			<text x="396.74680502583664" y="12.55" style="font-family: Roboto, Arial, sans-serif; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,25) scale(1,-1)">sur support durable</text>
+		</g>
+	</g>
+</svg>
