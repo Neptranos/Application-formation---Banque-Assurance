@@ -21,6 +21,7 @@ sys.path.insert(0, str(MANUEL))
 
 import build  # noqa: E402  (polices, schémas, grille)
 from programme import PROGRAMME  # noqa: E402
+import sigles as SG  # noqa: E402
 from reportlab.graphics import renderSVG  # noqa: E402
 
 ENCADRES = {  # préfixe : (classe, titre)
@@ -37,6 +38,105 @@ THEMES = {
     12: "Bases comptables, financières et fiscales",
 }
 erreurs = []
+
+# ---------------------------------------------------------------- sigles
+MAX_DEVELOPPES = 5  # développements en clair par sigle et par chapitre
+_noms = sorted((k for k in SG.SIGLES if k not in SG.SANS_DEVELOPPEMENT), key=len, reverse=True)
+RE_SIGLE = re.compile(r"(?<![\w/€.-])(" + "|".join(re.escape(k) for k in _noms) + r")(?![\w-])")
+AVEC_NOMBRE = {"CAC", "SBF"}  # « CAC 40 », « SBF 120 » : le nombre fait partie du nom
+
+
+def cle_sigle(sigle, contexte):
+    """Clé du sens retenu (« PER#0 ») et développé, selon le contexte."""
+    e = SG.SIGLES[sigle]
+    if isinstance(e, tuple):
+        return sigle, e[0]
+    for i, (motif, dev, _) in enumerate(e):
+        if motif is None or re.search(motif, contexte):
+            return f"{sigle}#{i}", dev
+    return f"{sigle}#{len(e) - 1}", e[-1][1]
+
+
+VIDES = set("dans pour avec des les une sur par aux est sont qui que ses leur leurs entre".split())
+
+
+def mots(t):
+    return {w for w in re.findall(r"[a-zà-ÿ]{4,}", t.lower()) if w not in VIDES}
+
+
+def deja_explique(dev, texte):
+    """Vrai si le texte voisin reprend déjà des mots du développé."""
+    m = mots(dev)
+    return len(m & mots(texte)) >= min(2, len(m))
+
+
+def alias(a, b):
+    """Vrai si deux sigles désignent la même chose (« AICA / IAIS », « CSF / FSB »)."""
+    texte = lambda k: " ".join(str(x) for x in (SG.SIGLES[k] if isinstance(SG.SIGLES[k], tuple)
+                                                else [y for e in SG.SIGLES[k] for y in e[1:]]))
+    return re.search(rf"\b{re.escape(b)}\b", texte(a)) or re.search(rf"\b{re.escape(a)}\b", texte(b))
+
+
+def sigles_html(h, compteur=None, developper=True, maximum=MAX_DEVELOPPES):
+    """Rend les sigles touchables ; développe en clair les MAX_DEVELOPPES premiers du chapitre.
+
+    Pas de développement dans les titres, ni quand le sens est déjà donné à côté :
+    « nom complet (SIGLE) » ou « SIGLE (…) ».
+    """
+    morceaux = re.split(r"(<[^>]+>)", h)
+    textes = [i for i, m in enumerate(morceaux) if not m.startswith("<")]
+    brut = lambda idx: html.unescape(" ".join(re.sub(r"<[^>]+>", "", morceaux[j]) for j in idx))
+    dans_titre = 0
+    for i in range(len(morceaux)):
+        m = morceaux[i]
+        if m.startswith("<"):
+            if re.match(r"<h\d", m):
+                dans_titre += 1
+            elif re.match(r"</h\d", m):
+                dans_titre -= 1
+            continue
+        pos = textes.index(i)
+        avant_glob = brut(textes[max(0, pos - 3):pos])
+        apres_glob = brut(textes[pos + 1:pos + 4])
+        sortie, dernier = [], 0
+        for t in RE_SIGLE.finditer(m):
+            sigle = t.group(1)
+            fin = t.end()
+            if sigle in AVEC_NOMBRE:
+                num = re.match(r"\s\d+", m[fin:])
+                fin += num.end() if num else 0
+            avant = avant_glob + " " + html.unescape(m[:t.start()]) if avant_glob else html.unescape(m[:t.start()])
+            apres = html.unescape(m[fin:]) + " " + apres_glob
+            contexte = avant[-160:] + " " + sigle + " " + apres[:160]
+            cle, dev = cle_sigle(sigle, contexte)
+            # Sens déjà donné à côté : « nom complet (SIGLE) » ou « SIGLE (nom complet) ».
+            entoure = False
+            dans_par = re.match(r"\s*\(([^)]*)\)?", apres)
+            if dans_par and deja_explique(dev, dans_par.group(1)):
+                entoure = True
+            prec = re.search(r"([A-Za-z0-9€-]+)\s*\(\s*$", avant)
+            if prec and (deja_explique(dev, avant[-70:])
+                         or prec.group(1) in SG.SIGLES and alias(sigle, prec.group(1))):
+                entoure = True  # « OICV (IOSCO) » : le développement suit OICV
+            paire = re.match(r"\s*/\s*([A-Za-z0-9€-]+)", apres)
+            if paire and paire.group(1) in SG.SIGLES and alias(sigle, paire.group(1)):
+                entoure = True  # « CSF / FSB » : un seul développement, après le second
+            rendu = f'<abbr class="sigle" data-s="{cle}">{m[t.start():fin]}</abbr>'
+            if developper and compteur is not None and not dans_titre and not entoure \
+                    and compteur.get(cle, 0) < maximum:
+                compteur[cle] = compteur.get(cle, 0) + 1
+                rendu += f'<span class="dev"> ({html.escape(dev, quote=False)})</span>'
+            sortie += [m[dernier:t.start()], rendu]
+            dernier = fin
+        morceaux[i] = "".join(sortie) + m[dernier:]
+    return "".join(morceaux)
+
+
+def dictionnaire_sigles():
+    d = {}
+    for s, cle, dev, expl in SG.entrees():
+        d[cle] = [s, dev, expl]
+    return d
 
 
 def inline(t):
@@ -96,8 +196,10 @@ def qcm(lignes, chap, examen):
         erreurs.append(question)
     return {
         "id": id_question(question), "c": chap, "p": par, "k": PROGRAMME[par][1],
-        "q": inline(question), "o": [inline(r) for r in reps], "a": "abc".index(lettre.strip()),
-        "e": inline(expl.strip()), "x": examen,
+        "q": inline(question) if re.search(r"signifi|désign|sigle", question)
+        else sigles_html(inline(question), developper=False),
+        "o": [inline(r) for r in reps], "a": "abc".index(lettre.strip()),
+        "e": sigles_html(inline(expl.strip()), {}, maximum=1), "x": examen,
     }
 
 
@@ -167,7 +269,10 @@ def chapitre(fichier):
         else:
             h = f"<p>{inline(' '.join(lignes))}</p>"
         courante["h"].append(h)
-    sections = [{"id": f"{cid}-{i}", "t": s["t"], "h": "".join(s["h"])}
+    compteur = {}
+    sections = [{"id": f"{cid}-{i}", "t": s["t"],
+                 "h": "".join(s["h"]) if "Glossaire des sigles" in s["t"]
+                 else sigles_html("".join(s["h"]), compteur)}
                 for i, s in enumerate(x for x in sections if x["h"])]
     return {"id": cid, "n": num, "th": theme, "ex": examen, "t": titre, "s": sections}, questions, correspondre
 
@@ -202,7 +307,8 @@ def fiches_annexes(texte):
                                "r": f"Ne pas confondre : {inline(r[0])} et {inline(r[1])}",
                                "v": inline(r[2])})
             elif "Annexe 3" in partie:
-                fiches.append({"g": "sigles", "th": None, "r": inline(r[0]), "v": inline(r[1])})
+                fiches.append({"g": "sigles", "th": None, "r": inline(r[0].strip("*")),
+                               "v": f'<b>{inline(r[1])}</b><br><span class="fexpl">{inline(r[2])}</span>'})
     for f in fiches:
         f["id"] = "f" + hashlib.sha1((f["r"] + f["v"]).encode()).hexdigest()[:9]
     return fiches
@@ -217,7 +323,7 @@ def main():
         qcms += q
         if corr:
             a_correspondance.append(c)
-    table = correspondance(qcms)
+    table = sigles_html(correspondance(qcms), developper=False)
     for c in a_correspondance:
         for s in c["s"]:
             s["h"] = s["h"].replace("@@CORRESPONDANCE@@", table)
@@ -233,7 +339,7 @@ def main():
     if erreurs:
         sys.exit("Erreurs : " + "; ".join(erreurs[:10]))
     data = {"chapitres": chapitres, "qcm": qcms, "fiches": fiches, "grille": grille,
-            "themes": THEMES}
+            "themes": THEMES, "sigles": dictionnaire_sigles()}
     (WEB / "data").mkdir(parents=True, exist_ok=True)
     (WEB / "data" / "contenu.js").write_text(
         "window.CONTENU=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n",

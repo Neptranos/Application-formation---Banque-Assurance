@@ -218,7 +218,15 @@
     if (r.apres) r.apres();
   }
 
+  // Sigles : un toucher affiche la forme développée et l'explication.
+  function montrerSigle(cle) {
+    const d = (C.sigles || {})[cle];
+    if (!d) return;
+    modale(`<div class="sigle-t">${esc(d[0])}</div><p class="sigle-dev">${esc(d[1])}</p><p class="petit">${esc(d[2])}</p><div class="btns"><button class="btn" data-act="annuler">Fermer</button></div>`);
+  }
   document.addEventListener('click', e => {
+    const a = e.target.closest('abbr.sigle');
+    if (a && !a.closest('button')) { e.preventDefault(); montrerSigle(a.dataset.s); return; }
     const t = e.target.closest('[data-go],[data-act],[data-tab]');
     if (!t || t.disabled) return;
     if (t.dataset.tab) { pile.length = 0; if (routeCourante === 'session' || routeCourante === 'fichesSession') { retour(); return; } if (routeCourante === 'examen') { retour(); return; } afficher(t.dataset.tab); return; }

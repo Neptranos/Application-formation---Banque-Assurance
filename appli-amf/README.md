@@ -1,7 +1,7 @@
 # Certif AMF — application Android d'entraînement
 
 `Certif-AMF.apk` : application Android (Android 7 et plus), entièrement hors ligne, tirée du
-manuel `manuel-amf/` : cours complet, 678 QCM d'entraînement, 3 examens blancs, 250 fiches.
+manuel `manuel-amf/` : cours complet, 678 QCM d'entraînement, 3 examens blancs, 461 fiches (dont 304 sigles). Les sigles sont développés en clair dans le cours (5 premières apparitions par chapitre) et touchables partout pour afficher leur explication.
 
 ## Installation sur le téléphone
 

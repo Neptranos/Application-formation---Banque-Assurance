@@ -239,3 +239,11 @@ table.simple td.n, table.simple th.n { text-align: right; font-variant-numeric: 
 .methode h3 { color: var(--bleu-2); }
 .sep { height: 1px; background: var(--trait); margin: 14px 0; }
 @media (min-width: 600px) { #vue { padding: 20px 24px 40px; } }
+
+/* Sigles : soulignés en pointillé, touchables ; développement en clair à côté */
+abbr.sigle { text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: pointer; }
+.dev { font-weight: 400; font-style: normal; color: var(--doux); }
+.vedette .dev { color: rgba(255,255,255,.8); }
+.fexpl { display: block; margin-top: 8px; font-size: .9rem; font-weight: 400; color: var(--doux); }
+.sigle-t { font-size: 1.5rem; font-weight: 700; color: var(--bleu-2); }
+.sigle-dev { font-weight: 600; margin: 6px 0; }
