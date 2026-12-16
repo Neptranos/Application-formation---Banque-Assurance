@@ -661,6 +661,112 @@ SIGLES = {
 SANS_DEVELOPPEMENT = {"DG", "EUR", "USD", "PDF", "SMS", "QCM", "DOC", "UE", "CO2", "ISO"}
 
 
+import re  # noqa: E402
+
+MAX_DEVELOPPES = 5  # développements en clair par sigle et par chapitre
+_noms = sorted((k for k in SIGLES if k not in SANS_DEVELOPPEMENT), key=len, reverse=True)
+RE_SIGLE = re.compile(r"(?<![\w/€.-])(" + "|".join(re.escape(k) for k in _noms) + r")(?![\w-])")
+AVEC_NOMBRE = {"CAC", "SBF"}  # « CAC 40 », « SBF 120 » : le nombre fait partie du nom
+
+
+def cle_sigle(sigle, contexte):
+    """Clé du sens retenu (« PER#0 ») et développé, selon le contexte."""
+    e = SIGLES[sigle]
+    if isinstance(e, tuple):
+        return sigle, e[0]
+    for i, (motif, dev, _) in enumerate(e):
+        if motif is None or re.search(motif, contexte):
+            return f"{sigle}#{i}", dev
+    return f"{sigle}#{len(e) - 1}", e[-1][1]
+
+
+VIDES = set("dans pour avec des les une sur par aux est sont qui que ses leur leurs entre".split())
+
+
+def mots(t):
+    return {w for w in re.findall(r"[a-zà-ÿ]{4,}", t.lower()) if w not in VIDES}
+
+
+def deja_explique(dev, texte):
+    """Vrai si le texte voisin reprend déjà des mots du développé."""
+    m = mots(dev)
+    return len(m & mots(texte)) >= min(2, len(m))
+
+
+def alias(a, b):
+    """Vrai si deux sigles désignent la même chose (« AICA / IAIS », « CSF / FSB »)."""
+    texte = lambda k: " ".join(str(x) for x in (SIGLES[k] if isinstance(SIGLES[k], tuple)
+                                                else [y for e in SIGLES[k] for y in e[1:]]))
+    return re.search(rf"\b{re.escape(b)}\b", texte(a)) or re.search(rf"\b{re.escape(a)}\b", texte(b))
+
+
+def developper_html(h, compteur=None, developper=True, maximum=MAX_DEVELOPPES,
+                    sigle=lambda cle, texte: texte, dev=lambda texte: f" ({texte})"):
+    """Développe en clair les premiers emplois des sigles dans un texte balisé (HTML ou ReportLab).
+
+    compteur : développements déjà faits dans le chapitre ({clé: nombre}) ; None = aucun.
+    sigle(clé, texte) et dev(texte) fabriquent le rendu du sigle et de son développement.
+    Pas de développement dans les titres, ni quand le sens est déjà donné à côté :
+    « nom complet (SIGLE) », « SIGLE (nom complet) », « CSF / FSB », « OICV (IOSCO) ».
+    Un sigle en fin de passage gras ou italique reçoit son développement après la balise fermante.
+    """
+    import html
+    morceaux = re.split(r"(<[^>]+>)", h)
+    origine = list(morceaux)
+    textes = [i for i, m in enumerate(morceaux) if not m.startswith("<")]
+    brut = lambda idx: html.unescape(" ".join(origine[j] for j in idx))
+    apres_balise = {}
+    dans_titre = 0
+    for i in range(len(morceaux)):
+        m = morceaux[i]
+        if m.startswith("<"):
+            if re.match(r"<h\d", m):
+                dans_titre += 1
+            elif re.match(r"</h\d", m):
+                dans_titre -= 1
+            continue
+        pos = textes.index(i)
+        avant_glob = brut(textes[max(0, pos - 3):pos])
+        apres_glob = brut(textes[pos + 1:pos + 4])
+        sortie, dernier = [], 0
+        for t in RE_SIGLE.finditer(m):
+            s = t.group(1)
+            fin = t.end()
+            if s in AVEC_NOMBRE:
+                num = re.match(r"\s\d+", m[fin:])
+                fin += num.end() if num else 0
+            avant = (avant_glob + " " if avant_glob else "") + html.unescape(m[:t.start()])
+            apres = html.unescape(m[fin:]) + " " + apres_glob
+            contexte = avant[-160:] + " " + s + " " + apres[:160]
+            cle, d = cle_sigle(s, contexte)
+            entoure = False
+            dans_par = re.match(r"\s*\(([^)]*)\)?", apres)
+            if dans_par and deja_explique(d, dans_par.group(1)):
+                entoure = True
+            prec = re.search(r"([A-Za-z0-9€-]+)\s*\(\s*$", avant)
+            if prec and (deja_explique(d, avant[-70:])
+                         or prec.group(1) in SIGLES and alias(s, prec.group(1))):
+                entoure = True
+            paire = re.match(r"\s*/\s*([A-Za-z0-9€-]+)", apres)
+            if paire and paire.group(1) in SIGLES and alias(s, paire.group(1)):
+                entoure = True
+            rendu = sigle(cle, m[t.start():fin])
+            if developper and compteur is not None and not dans_titre and not entoure \
+                    and compteur.get(cle, 0) < maximum:
+                compteur[cle] = compteur.get(cle, 0) + 1
+                ajout = dev(html.escape(d, quote=False))
+                if not m[fin:].strip() and i + 1 < len(morceaux) and re.match(r"</(b|i|strong|em)>", morceaux[i + 1]):
+                    apres_balise[i + 1] = apres_balise.get(i + 1, "") + ajout
+                else:
+                    rendu += ajout
+            sortie += [m[dernier:t.start()], rendu]
+            dernier = fin
+        morceaux[i] = "".join(sortie) + m[dernier:]
+    for j, ajout in apres_balise.items():
+        morceaux[j] += ajout
+    return "".join(morceaux)
+
+
 def choisir(sigle, contexte=""):
     """Renvoie (développé, explication) pour ce sigle, selon le contexte s'il est ambigu."""
     import re

@@ -101,6 +101,8 @@ Chaque chapitre correspond à un thème officiel et suit la même structure :
 
 Chaque QCM porte une étiquette **A** ou **C** suivie du **paragraphe du programme officiel** auquel il se rattache (par exemple « A § 6.3 »). La catégorie découle directement de ce paragraphe, tel que l'AMF le classe dans sa grille : vous savez ainsi, pour chaque question, si elle relève des connaissances « indispensables ».
 
+**Les sigles** : la finance en est remplie. Dans chaque chapitre, les cinq premiers emplois de chaque sigle sont suivis de leur forme développée, en gris et entre parenthèses, par exemple « OICV (Organisation internationale des commissions de valeurs) ». Au-delà, ou en cas de doute, l'annexe 3 donne pour chacun des 304 sigles sa signification et une phrase qui explique ce que c'est.
+
 ## Méthode de travail recommandée
 
 ### Le plan de révision en six semaines

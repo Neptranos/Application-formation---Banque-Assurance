@@ -113,6 +113,20 @@ ENCADRES = {
 }
 
 
+import sigles as SIG  # noqa: E402
+
+# Développement des sigles dans le cours : 5 premiers emplois de chaque sigle par chapitre.
+DEV = {"compteur": {}, "actif": False}
+
+
+def inline_cours(texte: str) -> str:
+    h = inline(texte)
+    if not DEV["actif"]:
+        return h
+    return SIG.developper_html(h, DEV["compteur"],
+                               dev=lambda t: f' <font color="#5A6472">({t})</font>')
+
+
 def inline(texte: str) -> str:
     texte = texte.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     for indice, lettre in zip("₀₁₂₃ₐₘₙ", "0123amn"):
@@ -127,9 +141,9 @@ def encadre(titre, couleur, fond, lignes):
         "bt", parent=S["box"], textColor=couleur, spaceAfter=3))]
     for ligne in lignes:
         if ligne.startswith("- "):
-            contenu.append(Paragraph(inline(ligne[2:]), S["box"], bulletText="•"))
+            contenu.append(Paragraph(inline_cours(ligne[2:]), S["box"], bulletText="•"))
         else:
-            contenu.append(Paragraph(inline(ligne), S["box"]))
+            contenu.append(Paragraph(inline_cours(ligne), S["box"]))
     t = Table([[contenu]], colWidths=[LARGEUR])
     t.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, -1), fond),
@@ -147,7 +161,7 @@ def tableau(lignes):
     for r in rangs:
         if len(r) != n:
             raise ValueError(f"Tableau mal formé : {r}")
-    data = [[Paragraph(inline(c), S["cellh"] if i == 0 else S["cell"]) for c in r]
+    data = [[Paragraph(inline_cours(c) if i else inline(c), S["cellh"] if i == 0 else S["cell"]) for c in r]
             for i, r in enumerate(rangs)]
     poids = [max(min(max(len(r[i]) for r in rangs), 70), 16) + 6 for i in range(n)]
     total = sum(poids)
@@ -526,12 +540,14 @@ def parser(texte, contexte):
         prefixe = next((p for p in ENCADRES if tete.startswith(p)), None)
         if tete.startswith("# "):
             Compteur.qcm = 0
+            DEV["compteur"], DEV["actif"] = {}, True
             titre = tete[2:].strip()
             p = Paragraph(inline(titre), S["h1"])
             p._toc = (0, titre)
             flux.append(p)
         elif tete.startswith("## "):
             titre = tete[3:].strip()
+            DEV["actif"] = "Glossaire des sigles" not in titre
             p = Paragraph(inline(titre), S["h2"])
             p._toc = (1, titre)
             flux += [CondPageBreak(40 * mm), p]
@@ -551,21 +567,23 @@ def parser(texte, contexte):
         elif tete.strip() == "[[CORRIGE]]":
             flux += corrige_examen(contexte)
         elif tete.strip() == "[[CORRESPONDANCE]]":
+            actif, DEV["actif"] = DEV["actif"], False
             flux += correspondance()
+            DEV["actif"] = actif
         elif tete.strip() == "[[SAUT]]":
             flux.append(PageBreak())
         elif tete.startswith("[[FIG:"):
             flux += figure(tete.strip()[6:-2])
         elif all(l.startswith("- ") for l in lignes):
-            flux += [Paragraph(inline(l[2:]), S["puce"], bulletText="•") for l in lignes]
+            flux += [Paragraph(inline_cours(l[2:]), S["puce"], bulletText="•") for l in lignes]
             flux.append(Spacer(1, 4))
         elif all(re.match(r"^\d+\. ", l) for l in lignes):
             for l in lignes:
                 num, _, reste = l.partition(" ")
-                flux.append(Paragraph(inline(reste), S["num"], bulletText=num))
+                flux.append(Paragraph(inline_cours(reste), S["num"], bulletText=num))
             flux.append(Spacer(1, 4))
         else:
-            flux.append(Paragraph(inline(" ".join(lignes)), S["corps"]))
+            flux.append(Paragraph(inline_cours(" ".join(lignes)), S["corps"]))
     return flux
 
 

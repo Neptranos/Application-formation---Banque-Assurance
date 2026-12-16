@@ -40,96 +40,15 @@ THEMES = {
 erreurs = []
 
 # ---------------------------------------------------------------- sigles
-MAX_DEVELOPPES = 5  # développements en clair par sigle et par chapitre
-_noms = sorted((k for k in SG.SIGLES if k not in SG.SANS_DEVELOPPEMENT), key=len, reverse=True)
-RE_SIGLE = re.compile(r"(?<![\w/€.-])(" + "|".join(re.escape(k) for k in _noms) + r")(?![\w-])")
-AVEC_NOMBRE = {"CAC", "SBF"}  # « CAC 40 », « SBF 120 » : le nombre fait partie du nom
-
-
-def cle_sigle(sigle, contexte):
-    """Clé du sens retenu (« PER#0 ») et développé, selon le contexte."""
-    e = SG.SIGLES[sigle]
-    if isinstance(e, tuple):
-        return sigle, e[0]
-    for i, (motif, dev, _) in enumerate(e):
-        if motif is None or re.search(motif, contexte):
-            return f"{sigle}#{i}", dev
-    return f"{sigle}#{len(e) - 1}", e[-1][1]
-
-
-VIDES = set("dans pour avec des les une sur par aux est sont qui que ses leur leurs entre".split())
-
-
-def mots(t):
-    return {w for w in re.findall(r"[a-zà-ÿ]{4,}", t.lower()) if w not in VIDES}
-
-
-def deja_explique(dev, texte):
-    """Vrai si le texte voisin reprend déjà des mots du développé."""
-    m = mots(dev)
-    return len(m & mots(texte)) >= min(2, len(m))
-
-
-def alias(a, b):
-    """Vrai si deux sigles désignent la même chose (« AICA / IAIS », « CSF / FSB »)."""
-    texte = lambda k: " ".join(str(x) for x in (SG.SIGLES[k] if isinstance(SG.SIGLES[k], tuple)
-                                                else [y for e in SG.SIGLES[k] for y in e[1:]]))
-    return re.search(rf"\b{re.escape(b)}\b", texte(a)) or re.search(rf"\b{re.escape(a)}\b", texte(b))
+MAX_DEVELOPPES = SG.MAX_DEVELOPPES
 
 
 def sigles_html(h, compteur=None, developper=True, maximum=MAX_DEVELOPPES):
-    """Rend les sigles touchables ; développe en clair les MAX_DEVELOPPES premiers du chapitre.
-
-    Pas de développement dans les titres, ni quand le sens est déjà donné à côté :
-    « nom complet (SIGLE) » ou « SIGLE (…) ».
-    """
-    morceaux = re.split(r"(<[^>]+>)", h)
-    textes = [i for i, m in enumerate(morceaux) if not m.startswith("<")]
-    brut = lambda idx: html.unescape(" ".join(re.sub(r"<[^>]+>", "", morceaux[j]) for j in idx))
-    dans_titre = 0
-    for i in range(len(morceaux)):
-        m = morceaux[i]
-        if m.startswith("<"):
-            if re.match(r"<h\d", m):
-                dans_titre += 1
-            elif re.match(r"</h\d", m):
-                dans_titre -= 1
-            continue
-        pos = textes.index(i)
-        avant_glob = brut(textes[max(0, pos - 3):pos])
-        apres_glob = brut(textes[pos + 1:pos + 4])
-        sortie, dernier = [], 0
-        for t in RE_SIGLE.finditer(m):
-            sigle = t.group(1)
-            fin = t.end()
-            if sigle in AVEC_NOMBRE:
-                num = re.match(r"\s\d+", m[fin:])
-                fin += num.end() if num else 0
-            avant = avant_glob + " " + html.unescape(m[:t.start()]) if avant_glob else html.unescape(m[:t.start()])
-            apres = html.unescape(m[fin:]) + " " + apres_glob
-            contexte = avant[-160:] + " " + sigle + " " + apres[:160]
-            cle, dev = cle_sigle(sigle, contexte)
-            # Sens déjà donné à côté : « nom complet (SIGLE) » ou « SIGLE (nom complet) ».
-            entoure = False
-            dans_par = re.match(r"\s*\(([^)]*)\)?", apres)
-            if dans_par and deja_explique(dev, dans_par.group(1)):
-                entoure = True
-            prec = re.search(r"([A-Za-z0-9€-]+)\s*\(\s*$", avant)
-            if prec and (deja_explique(dev, avant[-70:])
-                         or prec.group(1) in SG.SIGLES and alias(sigle, prec.group(1))):
-                entoure = True  # « OICV (IOSCO) » : le développement suit OICV
-            paire = re.match(r"\s*/\s*([A-Za-z0-9€-]+)", apres)
-            if paire and paire.group(1) in SG.SIGLES and alias(sigle, paire.group(1)):
-                entoure = True  # « CSF / FSB » : un seul développement, après le second
-            rendu = f'<abbr class="sigle" data-s="{cle}">{m[t.start():fin]}</abbr>'
-            if developper and compteur is not None and not dans_titre and not entoure \
-                    and compteur.get(cle, 0) < maximum:
-                compteur[cle] = compteur.get(cle, 0) + 1
-                rendu += f'<span class="dev"> ({html.escape(dev, quote=False)})</span>'
-            sortie += [m[dernier:t.start()], rendu]
-            dernier = fin
-        morceaux[i] = "".join(sortie) + m[dernier:]
-    return "".join(morceaux)
+    """Sigles touchables (<abbr>) ; développe en clair les premiers emplois du chapitre."""
+    return SG.developper_html(
+        h, compteur, developper, maximum,
+        sigle=lambda cle, texte: f'<abbr class="sigle" data-s="{cle}">{texte}</abbr>',
+        dev=lambda texte: f'<span class="dev"> ({texte})</span>')
 
 
 def dictionnaire_sigles():
